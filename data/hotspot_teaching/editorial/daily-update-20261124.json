@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-24",
+  "status": "published_online_counts_unverified",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261124.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 95,
+    "stored": 80,
+    "excluded": 15
+  },
+  "new_paper_articles": 80,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 6,
+  "coverage": {
+    "app_until": "2026-11-24",
+    "app_count": 2721,
+    "paper_until": "2026-11-24",
+    "paper_count": 21022,
+    "curated_until": "2026-11-19",
+    "fresh_count": 4458,
+    "paper_latest_complete_issue": "2026-11-24",
+    "paper_known_missing_dates": [],
+    "fresh_app_count": 937,
+    "fresh_paper_count": 3521,
+    "source_feed_since": "2026-09-06",
+    "original_topics": 49,
+    "original_lessons": 49,
+    "supplemental_lessons": 57,
+    "lesson_count": 106,
+    "teaching_until": "2026-11-24",
+    "fresh_with_lessons": 97,
+    "image_references": 1,
+    "corrected_sources": 1
+  },
+  "historical_gap_dates": 0,
+  "historical_gap_check": "核心库2025-01-01至2026-11-24逐日有记录，与登记缺口为空一致。",
+  "new_lessons": [
+    {
+      "key": "D20261124A",
+      "title": "内需贡献率74.8%，是哪一笔账的74.8%",
+      "source_ids": [
+        "peopleapp_opinion_20261124_30053621695_500007799432"
+      ]
+    }
+  ],
+  "revised_lessons": 0,
+  "counts": {
+    "topics": 49,
+    "sources": 375,
+    "links": 379,
+    "cards": 49,
+    "daily_editions": 24,
+    "weekly_editions": 15,
+    "lesson_packages": 106,
+    "fresh_articles": 4458,
+    "supplemental_topics": 57,
+    "site_topics": 106,
+    "handouts": 318
+  },
+  "validation": [
+    "旧105套指纹未变",
+    "编译、网页生成、讲义导出成功",
+    "10项资料检查和导出隔离检查通过",
+    "必须改写0处；语境复核1处为统计术语“绝对数”，保留。"
+  ],
+  "publication": {
+    "status": "published",
+    "url": "https://xw3elgcbph.feishuapp.com/app/app_17bwxbh4hnq",
+    "published_at": "2026-11-24T11:05:43+08:00",
+    "online_verified": false,
+    "note": "妙搭覆盖发布回执成功，应用更新于11:05:43（北京时间）。站点要求登录，网页回读跳转飞书登录页，未读取页面数量；数据为本地发布包核验值。"
+  }
+}

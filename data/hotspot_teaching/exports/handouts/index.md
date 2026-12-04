@@ -1,6 +1,6 @@
 # 热点授课资料目录
 
-共 102 套；原有 49 个热点、新增 53 个主题。资料截至 2026-11-19。
+共 113 套；原有 49 个热点、新增 64 个主题。资料截至 2026-12-03。
 
 每套包含教师详稿、学生练习单和课件提纲。学生版不含答案；教师稿含参考答案与课堂追问。均为教研稿，授课前请结合班型试讲。
 
@@ -16,6 +16,8 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 蓝莓集中上市，这批果子今天往哪送 | [打开](peopleapp_hotspot_lesson_8493f4a10b-teacher.md) | [打开](peopleapp_hotspot_lesson_8493f4a10b-student.md) | [打开](peopleapp_hotspot_lesson_8493f4a10b-slides.md) |
+| 自贴运费卖老灯，要算哪几笔账 | [打开](peopleapp_hotspot_lesson_80031a709d-teacher.md) | [打开](peopleapp_hotspot_lesson_80031a709d-student.md) | [打开](peopleapp_hotspot_lesson_80031a709d-slides.md) |
 | 前沿科技与动态标准 | [打开](peopleapp_hotspot_lesson_75ce5dcb4c-teacher.md) | [打开](peopleapp_hotspot_lesson_75ce5dcb4c-student.md) | [打开](peopleapp_hotspot_lesson_75ce5dcb4c-slides.md) |
 | 制造出海与需求适配 | [打开](peopleapp_hotspot_1edada9e7f-teacher.md) | [打开](peopleapp_hotspot_1edada9e7f-student.md) | [打开](peopleapp_hotspot_1edada9e7f-slides.md) |
 | 农业现代化与全链条增值 | [打开](peopleapp_hotspot_5b43a3a1d8-teacher.md) | [打开](peopleapp_hotspot_5b43a3a1d8-student.md) | [打开](peopleapp_hotspot_5b43a3a1d8-slides.md) |
@@ -58,6 +60,9 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 夜校一开课就满员，下一期该加什么班 | [打开](peopleapp_hotspot_lesson_65bdcaa3fd-teacher.md) | [打开](peopleapp_hotspot_lesson_65bdcaa3fd-student.md) | [打开](peopleapp_hotspot_lesson_65bdcaa3fd-slides.md) |
+| 图书馆的乘车指南，读者能照着走吗 | [打开](peopleapp_hotspot_lesson_73a0a39161-teacher.md) | [打开](peopleapp_hotspot_lesson_73a0a39161-student.md) | [打开](peopleapp_hotspot_lesson_73a0a39161-slides.md) |
+| 白天是马路，晚上能不能摆摊 | [打开](peopleapp_hotspot_lesson_e934c84195-teacher.md) | [打开](peopleapp_hotspot_lesson_e934c84195-student.md) | [打开](peopleapp_hotspot_lesson_e934c84195-slides.md) |
 | 劳动者休息权与组织安排 | [打开](peopleapp_hotspot_ed7e5d1097-teacher.md) | [打开](peopleapp_hotspot_ed7e5d1097-student.md) | [打开](peopleapp_hotspot_ed7e5d1097-slides.md) |
 | 正确政绩观与长期治理 | [打开](peopleapp_hotspot_081c4dee6f-teacher.md) | [打开](peopleapp_hotspot_081c4dee6f-student.md) | [打开](peopleapp_hotspot_081c4dee6f-slides.md) |
 | 善意救助与调解边界 | [打开](peopleapp_hotspot_a742c1981d-teacher.md) | [打开](peopleapp_hotspot_a742c1981d-student.md) | [打开](peopleapp_hotspot_a742c1981d-slides.md) |
@@ -76,6 +81,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 新房交了钥匙，农具放在哪里 | [打开](peopleapp_hotspot_lesson_44a745256d-teacher.md) | [打开](peopleapp_hotspot_lesson_44a745256d-student.md) | [打开](peopleapp_hotspot_lesson_44a745256d-slides.md) |
 | 热线考核怎样避免数字好看问题未解 | [打开](peopleapp_hotspot_lesson_0c9b6b6968-teacher.md) | [打开](peopleapp_hotspot_lesson_0c9b6b6968-student.md) | [打开](peopleapp_hotspot_lesson_0c9b6b6968-slides.md) |
 
 ## 基层治理与履职能力
@@ -92,6 +98,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 专家不常驻，怎样验收留下的本领 | [打开](peopleapp_hotspot_lesson_a30fe02c6a-teacher.md) | [打开](peopleapp_hotspot_lesson_a30fe02c6a-student.md) | [打开](peopleapp_hotspot_lesson_a30fe02c6a-slides.md) |
 | 养老服务怎样留住青年人才 | [打开](peopleapp_hotspot_lesson_1efac834d9-teacher.md) | [打开](peopleapp_hotspot_lesson_1efac834d9-student.md) | [打开](peopleapp_hotspot_lesson_1efac834d9-slides.md) |
 
 ## 市场监管与消费权益
@@ -115,6 +122,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 第一节课晚了，早到的孩子去哪儿 | [打开](peopleapp_hotspot_lesson_909a66875f-teacher.md) | [打开](peopleapp_hotspot_lesson_909a66875f-student.md) | [打开](peopleapp_hotspot_lesson_909a66875f-slides.md) |
 | 校园菜单与有边界的参与 | [打开](peopleapp_hotspot_lesson_fa8edb9fca-teacher.md) | [打开](peopleapp_hotspot_lesson_fa8edb9fca-student.md) | [打开](peopleapp_hotspot_lesson_fa8edb9fca-slides.md) |
 | 高校考核与教师专业自主 | [打开](peopleapp_hotspot_lesson_546dcbd26a-teacher.md) | [打开](peopleapp_hotspot_lesson_546dcbd26a-student.md) | [打开](peopleapp_hotspot_lesson_546dcbd26a-slides.md) |
 | 儿童零食营销与安全底线 | [打开](peopleapp_hotspot_lesson_46fe1aaa41-teacher.md) | [打开](peopleapp_hotspot_lesson_46fe1aaa41-student.md) | [打开](peopleapp_hotspot_lesson_46fe1aaa41-slides.md) |
@@ -166,6 +174,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 中餐入了非遗名录，这道菜就有独家认证吗 | [打开](peopleapp_hotspot_lesson_1764101277-teacher.md) | [打开](peopleapp_hotspot_lesson_1764101277-student.md) | [打开](peopleapp_hotspot_lesson_1764101277-slides.md) |
 | 科学家走上大屏与科学精神 | [打开](peopleapp_hotspot_lesson_eabca191a8-teacher.md) | [打开](peopleapp_hotspot_lesson_eabca191a8-student.md) | [打开](peopleapp_hotspot_lesson_eabca191a8-slides.md) |
 | 历史记忆与文化表达边界 | [打开](peopleapp_hotspot_lesson_aaf4780359-teacher.md) | [打开](peopleapp_hotspot_lesson_aaf4780359-student.md) | [打开](peopleapp_hotspot_lesson_aaf4780359-slides.md) |
 | 地方文化传承与生活现场 | [打开](peopleapp_hotspot_lesson_94c23d18b0-teacher.md) | [打开](peopleapp_hotspot_lesson_94c23d18b0-student.md) | [打开](peopleapp_hotspot_lesson_94c23d18b0-slides.md) |
@@ -185,6 +194,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 一张外地社保卡，到宁波能享什么待遇 | [打开](peopleapp_hotspot_lesson_03f353cc35-teacher.md) | [打开](peopleapp_hotspot_lesson_03f353cc35-student.md) | [打开](peopleapp_hotspot_lesson_03f353cc35-slides.md) |
 | 社会救助与贫困刻板印象 | [打开](peopleapp_hotspot_lesson_fc7ba35635-teacher.md) | [打开](peopleapp_hotspot_lesson_fc7ba35635-student.md) | [打开](peopleapp_hotspot_lesson_fc7ba35635-slides.md) |
 | 善意救助与组织保障 | [打开](peopleapp_hotspot_lesson_3f3f61a7d2-teacher.md) | [打开](peopleapp_hotspot_lesson_3f3f61a7d2-student.md) | [打开](peopleapp_hotspot_lesson_3f3f61a7d2-slides.md) |
 | 公共场所冲突与幼童保护 | [打开](peopleapp_hotspot_lesson_08f28f0282-teacher.md) | [打开](peopleapp_hotspot_lesson_08f28f0282-student.md) | [打开](peopleapp_hotspot_lesson_08f28f0282-slides.md) |
@@ -220,6 +230,7 @@
 
 | 课程 | 教师稿 | 学生练习 | 课件提纲 |
 | --- | --- | --- | --- |
+| 内需贡献率74.8%，是哪一笔账的74.8% | [打开](peopleapp_hotspot_lesson_412ee9d3fc-teacher.md) | [打开](peopleapp_hotspot_lesson_412ee9d3fc-student.md) | [打开](peopleapp_hotspot_lesson_412ee9d3fc-slides.md) |
 | 居民用电负增长如何读数 | [打开](peopleapp_hotspot_lesson_30ce850d98-teacher.md) | [打开](peopleapp_hotspot_lesson_30ce850d98-student.md) | [打开](peopleapp_hotspot_lesson_30ce850d98-slides.md) |
 
 ## 绿色发展与交通治理

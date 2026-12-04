@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-22",
+  "status": "local_complete_online_not_synced",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261122.json",
+  "paper_issue": {"status": "complete", "sections": 8, "directory_links": 37, "stored": 32, "excluded": 5},
+  "new_paper_articles": 32,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 0,
+  "coverage": {"paper_until": "2026-11-22", "paper_count": 20866, "app_until": "2026-11-21", "app_count": 2666},
+  "historical_gap_dates": 0,
+  "historical_gap_check": "核心库2025-01-01至2026-11-22逐日均有记录，与登记缺口为空一致。",
+  "new_lessons": [{"key": "D20261122A", "title": "一张外地社保卡，到宁波能享什么待遇", "source_ids": ["people_daily_20261122_30192474", "people_daily_20261122_30192473"]}],
+  "revised_lessons": 0,
+  "counts": {"lesson_packages": 105, "handouts": 315, "fresh_articles": 4247, "fresh_paper_count": 3365, "fresh_app_count": 882, "fresh_with_lessons": 96},
+  "validation": ["编译课程、生成站点、导出讲义成功", "原有104套课程内容指纹未变", "10项资料检查及学生答案隔离检查通过", "公开用语：0处必须改写，1处语境复核。‘指定了地点’指游客说明具体景区，不是政策已定，保留。"],
+  "publication": {"status": "not_synced", "error": "token_missing", "exit_code": 3, "online_verified": false, "note": "缺少飞书用户授权。授权后续传并核对线上两库日期、课程数、来源数，未更改上次成功发布记录。"}
+}

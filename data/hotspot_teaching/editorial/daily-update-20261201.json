@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "executed_on": "2026-12-02",
+  "status": "collected_in_next_update",
+  "paper_issue_report": "data/exports/people_daily_issue_20261201.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 95,
+    "stored": 79,
+    "excluded": 16
+  },
+  "separate_build": false,
+  "separate_publication": false,
+  "included_in": "daily-update-20261202.json"
+}

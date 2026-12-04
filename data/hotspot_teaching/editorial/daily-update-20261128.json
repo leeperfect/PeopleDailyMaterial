@@ -1,0 +1,10 @@
+{
+  "date":"2026-11-28", "status":"local_complete_online_not_synced", "app_id":"app_17bwxbh4hnq",
+  "paper_issue_report":"data/exports/people_daily_issue_20261128.json", "paper_issue":{"status":"complete","sections":8,"directory_links":53,"stored":48,"excluded":5}, "new_paper_articles":48,
+  "app_collection":"read_only_local", "app_articles_dated_today":3,
+  "coverage":{"paper_until":"2026-11-28","paper_count":21300,"app_until":"2026-11-28","app_count":2840}, "historical_gap_dates":0,"historical_gap_check":"2025-01-01至2026-11-28核心库逐日有记录，与登记缺口为空一致。",
+  "new_lessons":[{"key":"D20261128A","title":"新房交了钥匙，农具放在哪里","source_ids":["peopleapp_opinion_20261128_30053652616_500007806530"]}],"revised_lessons":0,
+  "counts":{"lesson_packages":110,"handouts":330,"fresh_articles":4855,"fresh_paper_count":3799,"fresh_app_count":1056,"fresh_with_lessons":101},
+  "validation":["原有109套课程内容指纹未变","编译、网页生成及讲义导出成功","10项资料检查及学生答案隔离检查通过","新课必须改写0处、语境复核0处"],
+  "publication":{"status":"not_synced","error":"token_missing","exit_code":3,"online_verified":false,"note":"缺少飞书用户授权。保留11月26日最近一次成功发布记录，授权后覆盖同步并核对线上日期与数量。"}
+}

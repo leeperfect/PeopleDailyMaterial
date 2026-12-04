@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "status": "published_online_counts_unverified",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261202.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 84,
+    "stored": 67,
+    "excluded": 17
+  },
+  "new_paper_articles": 67,
+  "catchup_issue": "2026-12-01",
+  "catchup_articles": 79,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 2,
+  "coverage": {
+    "app_until": "2026-12-02",
+    "app_count": 2911,
+    "paper_until": "2026-12-02",
+    "paper_count": 21520,
+    "curated_until": "2026-11-30",
+    "fresh_count": 5146,
+    "paper_latest_complete_issue": "2026-12-02",
+    "paper_known_missing_dates": [
+      "2026-11-29"
+    ],
+    "fresh_app_count": 1127,
+    "fresh_paper_count": 4019,
+    "source_feed_since": "2026-09-06",
+    "original_topics": 49,
+    "original_lessons": 49,
+    "supplemental_lessons": 63,
+    "lesson_count": 112,
+    "teaching_until": "2026-12-02",
+    "fresh_with_lessons": 103,
+    "image_references": 1,
+    "corrected_sources": 1
+  },
+  "historical_gap_dates": 1,
+  "historical_gap_check": "核心库2025-01-01至2026-12-02逐日核实，只有11月29日整日无文章。",
+  "new_lessons": [
+    {
+      "key": "D20261202A",
+      "title": "中餐入了非遗名录，这道菜就有独家认证吗",
+      "source_ids": [
+        "peopleapp_opinion_20261202_30053678482_500007811896"
+      ]
+    }
+  ],
+  "revised_lessons": 0,
+  "counts": {
+    "topics": 49,
+    "sources": 376,
+    "links": 380,
+    "cards": 49,
+    "daily_editions": 22,
+    "weekly_editions": 15,
+    "lesson_packages": 112,
+    "fresh_articles": 5146,
+    "supplemental_topics": 63,
+    "site_topics": 112,
+    "handouts": 336
+  },
+  "validation": [
+    "111套旧课内容指纹未变",
+    "课程编译、网页生成与导出成功",
+    "10项资料检查及学生答案隔离检查通过",
+    "新课用语必须改写0处、语境复核0处"
+  ],
+  "publication": {
+    "status": "published",
+    "url": "https://xw3elgcbph.feishuapp.com/app/app_17bwxbh4hnq",
+    "published_at": "2026-12-02T11:08:03+08:00",
+    "online_verified": false,
+    "note": "平台确认覆盖发布，回读跳转登录页；两库截止日期及数量为已上传包核验值，未在登录后的页面实测。"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-26",
+  "status": "published_online_counts_unverified",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261126.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 106,
+    "stored": 87,
+    "excluded": 19
+  },
+  "new_paper_articles": 87,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 5,
+  "coverage": {
+    "app_until": "2026-11-26",
+    "app_count": 2781,
+    "paper_until": "2026-11-26",
+    "paper_count": 21182,
+    "curated_until": "2026-11-19",
+    "fresh_count": 4678,
+    "paper_latest_complete_issue": "2026-11-26",
+    "paper_known_missing_dates": [],
+    "fresh_app_count": 997,
+    "fresh_paper_count": 3681,
+    "source_feed_since": "2026-09-06",
+    "original_topics": 49,
+    "original_lessons": 49,
+    "supplemental_lessons": 59,
+    "lesson_count": 108,
+    "teaching_until": "2026-11-26",
+    "fresh_with_lessons": 99,
+    "image_references": 1,
+    "corrected_sources": 1
+  },
+  "historical_gap_dates": 0,
+  "historical_gap_check": "核心库2025-01-01至2026-11-26逐日有记录，与登记缺口为空一致。",
+  "new_lessons": [
+    {
+      "key": "D20261126A",
+      "title": "专家不常驻，怎样验收留下的本领",
+      "source_ids": [
+        "peopleapp_opinion_20261126_30053637039_500007803169"
+      ]
+    }
+  ],
+  "revised_lessons": 0,
+  "counts": {
+    "topics": 49,
+    "sources": 375,
+    "links": 379,
+    "cards": 49,
+    "daily_editions": 24,
+    "weekly_editions": 15,
+    "lesson_packages": 108,
+    "fresh_articles": 4678,
+    "supplemental_topics": 59,
+    "site_topics": 108,
+    "handouts": 324
+  },
+  "validation": [
+    "原有107套课程内容指纹不变",
+    "课程编译、网页生成及讲义导出成功",
+    "10项资料检查及学生答案隔离检查通过",
+    "新课必须改写、语境复核均为0处"
+  ],
+  "publication": {
+    "status": "published",
+    "url": "https://xw3elgcbph.feishuapp.com/app/app_17bwxbh4hnq",
+    "published_at": "2026-11-26T11:05:40+08:00",
+    "online_verified": false,
+    "note": "覆盖发布成功，平台更新时间为北京时间11:05:40。回读跳转飞书登录页，日期与数量仅在已上传包中核验。"
+  }
+}

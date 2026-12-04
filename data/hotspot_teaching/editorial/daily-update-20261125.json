@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-25",
+  "status": "published_online_counts_unverified",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261125.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 92,
+    "stored": 73,
+    "excluded": 19
+  },
+  "new_paper_articles": 73,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 3,
+  "coverage": {
+    "app_until": "2026-11-25",
+    "app_count": 2748,
+    "paper_until": "2026-11-25",
+    "paper_count": 21095,
+    "curated_until": "2026-11-19",
+    "fresh_count": 4558,
+    "paper_latest_complete_issue": "2026-11-25",
+    "paper_known_missing_dates": [],
+    "fresh_app_count": 964,
+    "fresh_paper_count": 3594,
+    "source_feed_since": "2026-09-06",
+    "original_topics": 49,
+    "original_lessons": 49,
+    "supplemental_lessons": 58,
+    "lesson_count": 107,
+    "teaching_until": "2026-11-25",
+    "fresh_with_lessons": 98,
+    "image_references": 1,
+    "corrected_sources": 1
+  },
+  "historical_gap_dates": 0,
+  "historical_gap_check": "2025-01-01至本期逐日有记录，与登记缺口为空一致。",
+  "new_lessons": [
+    {
+      "key": "D20261125A",
+      "title": "白天是马路，晚上能不能摆摊",
+      "source_ids": [
+        "peopleapp_opinion_20261125_30053629350_500007801267"
+      ]
+    }
+  ],
+  "revised_lessons": 0,
+  "counts": {
+    "topics": 49,
+    "sources": 375,
+    "links": 379,
+    "cards": 49,
+    "daily_editions": 24,
+    "weekly_editions": 15,
+    "lesson_packages": 107,
+    "fresh_articles": 4558,
+    "supplemental_topics": 58,
+    "site_topics": 107,
+    "handouts": 321
+  },
+  "validation": [
+    "旧106套课程逐项未变",
+    "编译、网页生成、讲义导出成功",
+    "10项资料检查与学生答案隔离检查通过",
+    "新增课稿必须改写、语境复核均为0处"
+  ],
+  "publication": {
+    "status": "published",
+    "url": "https://xw3elgcbph.feishuapp.com/app/app_17bwxbh4hnq",
+    "published_at": "2026-11-25T11:05:29+08:00",
+    "online_verified": false,
+    "note": "覆盖发布成功。应用更新于北京时间11:05:29，回读跳转飞书登录页，未读取线上数量；统计为已上传包的本地核验值。"
+  }
+}

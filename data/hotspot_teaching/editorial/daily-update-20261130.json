@@ -1,0 +1,10 @@
+{
+  "date":"2026-11-30", "status":"local_complete_online_not_synced", "app_id":"app_17bwxbh4hnq",
+  "paper_issue_report":"data/exports/people_daily_issue_20261130.json", "paper_issue":{"status":"complete","sections":20,"directory_links":89,"stored":74,"excluded":15}, "new_paper_articles":74,
+  "app_collection":"read_only_local", "app_articles_dated_today":0,
+  "coverage":{"paper_until":"2026-11-30","paper_count":21374,"app_until":"2026-11-28","app_count":2840}, "historical_gap_dates":1,"paper_known_missing_dates":["2026-11-29"],"historical_gap_check":"核心库2025-01-01至2026-11-30逐日核实：11月29日无文章，与状态记录一致。本轮未补采历史期次。",
+  "new_lessons":[{"key":"D20261130A","title":"第一节课晚了，早到的孩子去哪儿","source_ids":["people_daily_20261130_30193746"]}],"revised_lessons":0,
+  "counts":{"lesson_packages":111,"handouts":333,"fresh_articles":4929,"fresh_paper_count":3873,"fresh_app_count":1056,"fresh_with_lessons":102},
+  "validation":["原有110套课程内容指纹未变","编译、网页生成及讲义导出成功","10项资料检查及学生答案隔离检查通过","新课必须改写0处、语境复核0处"],
+  "publication":{"status":"not_synced","error":"token_missing","exit_code":3,"online_verified":false,"note":"用户授权刷新失败。未覆盖原应用；重新授权后同步并核对线上两库日期、课程及来源数量。"}
+}

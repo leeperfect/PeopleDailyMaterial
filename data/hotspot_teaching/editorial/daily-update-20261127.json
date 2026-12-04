@@ -1,0 +1,10 @@
+{
+  "date":"2026-11-27", "status":"local_complete_online_not_synced", "app_id":"app_17bwxbh4hnq",
+  "paper_issue_report":"data/exports/people_daily_issue_20261127.json", "paper_issue":{"status":"complete","sections":20,"directory_links":85,"stored":70,"excluded":15}, "new_paper_articles":70,
+  "app_collection":"read_only_local", "app_articles_dated_today":6,
+  "coverage":{"paper_until":"2026-11-27","paper_count":21252,"app_until":"2026-11-27","app_count":2813}, "historical_gap_dates":0,"historical_gap_check":"核心库2025-01-01至2026-11-27逐日均有记录，与登记缺口为空一致。",
+  "new_lessons":[{"key":"D20261127A","title":"图书馆的乘车指南，读者能照着走吗","source_ids":["peopleapp_opinion_20261127_30053645268_500007805126"]}],"revised_lessons":0,
+  "counts":{"lesson_packages":109,"handouts":327,"fresh_articles":4780,"fresh_paper_count":3751,"fresh_app_count":1029,"fresh_with_lessons":100},
+  "validation":["108套原课内容指纹未变","编译、网页生成、讲义导出成功","10项资料检查及学生答案隔离检查通过","新课用语检查必须改写0处、语境复核0处"],
+  "publication":{"status":"not_synced","exit_code":3,"error":"token_missing","online_verified":false,"note":"用户授权刷新失败，保留11月26日成功发布记录；重新授权后须覆盖同步并回读两库日期、课程数与来源数。"}
+}

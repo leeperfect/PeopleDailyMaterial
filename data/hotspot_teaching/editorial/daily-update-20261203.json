@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-03",
+  "status": "published_online_counts_unverified",
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261203.json",
+  "paper_issue": {
+    "status": "complete",
+    "sections": 20,
+    "directory_links": 92,
+    "stored": 78,
+    "excluded": 14
+  },
+  "new_paper_articles": 78,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 2,
+  "coverage": {
+    "app_until": "2026-12-03",
+    "app_count": 2933,
+    "paper_until": "2026-12-03",
+    "paper_count": 21598,
+    "curated_until": "2026-11-30",
+    "fresh_count": 5246,
+    "paper_latest_complete_issue": "2026-12-03",
+    "paper_known_missing_dates": [
+      "2026-11-29"
+    ],
+    "fresh_app_count": 1149,
+    "fresh_paper_count": 4097,
+    "source_feed_since": "2026-09-06",
+    "original_topics": 49,
+    "original_lessons": 49,
+    "supplemental_lessons": 64,
+    "lesson_count": 113,
+    "teaching_until": "2026-12-03",
+    "fresh_with_lessons": 104,
+    "image_references": 1,
+    "corrected_sources": 1
+  },
+  "historical_gap_dates": 1,
+  "historical_gap_check": "核心库2025-01-01至2026-12-03逐日核实，仅2026-11-29整日无文章。",
+  "new_lessons": [
+    {
+      "key": "D20261203A",
+      "title": "夜校一开课就满员，下一期该加什么班",
+      "source_ids": [
+        "peopleapp_opinion_20261203_30053686600_500007813419"
+      ]
+    }
+  ],
+  "revised_lessons": 0,
+  "counts": {
+    "topics": 49,
+    "sources": 376,
+    "links": 380,
+    "cards": 49,
+    "daily_editions": 22,
+    "weekly_editions": 15,
+    "lesson_packages": 113,
+    "fresh_articles": 5246,
+    "supplemental_topics": 64,
+    "site_topics": 113,
+    "handouts": 339
+  },
+  "validation": [
+    "112套旧课内容指纹未变",
+    "编译、网页生成和讲义导出成功",
+    "10项资料检查及学生答案隔离检查通过",
+    "新课公开用语必须改写0处、语境复核0处"
+  ],
+  "publication": {
+    "status": "published",
+    "url": "https://xw3elgcbph.feishuapp.com/app/app_17bwxbh4hnq",
+    "published_at": "2026-12-03T11:05:22+08:00",
+    "online_verified": false,
+    "note": "覆盖发布成功。回读发布地址跳转飞书登录页，日期、课程和来源数为已上传包的本地核验值。"
+  }
+}

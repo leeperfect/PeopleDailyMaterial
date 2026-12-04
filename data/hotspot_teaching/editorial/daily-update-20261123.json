@@ -1,0 +1,8 @@
+{
+  "date":"2026-11-23", "recorded_on":"2026-11-24", "status":"interrupted_after_collection",
+  "paper_issue_report":"data/exports/people_daily_issue_20261123.json", "paper_issue":{"status":"complete","sections":20,"directory_links":91,"stored":76,"excluded":15},
+  "coverage":{"paper_until":"2026-11-23","paper_count":20942,"app_until":"2026-11-23","app_count":2690}, "app_collection":"read_only_local", "app_articles_dated_today":1,
+  "historical_gap_dates":0,"historical_gap_check":"2025-01-01至2026-11-23核心库逐日有记录。",
+  "new_lessons":[],"previous_local_lesson_count":105,"local_build_completed":false,"publication":{"status":"not_attempted","online_verified":false},
+  "note":"补记：正式版采集成功，选课阶段中断，未生成23日独立日报或讲义、未发布。24日开始前站点仍为22日版本，不将后续重建追记为23日成功。"
+}

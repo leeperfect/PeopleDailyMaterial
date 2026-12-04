@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-20",
+  "status": "local_complete_online_not_synced",
+  "new_lessons": [{"key": "D20261120A", "title": "自贴运费卖老灯，要算哪几笔账", "source_ids": ["people_daily_20261120_30192229"]}],
+  "revised_lessons": 0,
+  "counts": {"lesson_packages": 103, "handouts": 309, "fresh_articles": 4131, "fresh_paper_count": 3291, "fresh_app_count": 840, "fresh_with_lessons": 93},
+  "validation": ["课程编译、网页生成、讲义导出成功", "原有102套课程内容指纹不变", "10项资料检查及学生答案隔离检查通过", "新增课稿公开用语检查：必须改写0处、语境复核0处"],
+  "publication": {"status": "not_synced", "error": "token_missing", "exit_code": 3, "online_verified": false, "note": "缺少飞书用户授权，保留上次成功发布记录。待授权后覆盖原应用并回读两库日期、课程和来源数。"},
+  "app_id": "app_17bwxbh4hnq",
+  "paper_issue_report": "data/exports/people_daily_issue_20261120.json",
+  "paper_issue": {"status": "complete", "sections": 20, "directory_links": 85, "stored": 68, "excluded": 17},
+  "new_paper_articles": 68,
+  "app_collection": "read_only_local",
+  "app_articles_dated_today": 2,
+  "coverage": {"paper_until": "2026-11-20", "paper_count": 20792, "app_until": "2026-11-20", "app_count": 2624},
+  "historical_gap_dates": 0,
+  "historical_gap_check": "核心库2025-01-01至2026-11-20逐日均有记录，与登记的缺口为空一致。"
+}

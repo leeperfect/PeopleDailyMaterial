@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T11:05:27",
+  "generated_at": "2026-12-03T11:04:52",
   "schema_version": 1,
   "source_databases": {
     "hotspot_topics": "data/peopleapp_opinion/core/hotspot_topics.sqlite",
@@ -8,17 +8,17 @@
   },
   "counts": {
     "topics": 49,
-    "sources": 373,
-    "links": 377,
+    "sources": 376,
+    "links": 380,
     "cards": 49,
-    "daily_editions": 24,
+    "daily_editions": 22,
     "weekly_editions": 15,
-    "lesson_packages": 102,
-    "fresh_articles": 4012,
-    "supplemental_topics": 53,
-    "site_topics": 102
+    "lesson_packages": 113,
+    "fresh_articles": 5246,
+    "supplemental_topics": 64,
+    "site_topics": 113
   },
-  "sha256": "ba722db6b19ff7ab4ebe6f9b42e232cbdc0620c3a500996288233c9895776eff",
+  "sha256": "7b59cd8fcf68866f964c93c407451b963e4237376fa4c533f27686b7807f3438",
   "files": [
     "daily_editions.jsonl",
     "fresh_articles.jsonl",
