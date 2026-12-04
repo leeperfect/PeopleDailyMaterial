@@ -82,6 +82,8 @@ class WritingWorkflowTest(unittest.TestCase):
             digest_from_article({}, body),
             "这是第一段摘要，应当直接用于公众号摘要。",
         )
+        method_path = Path("data/articles/申论方法系列/方法2-产业发展题最容易漏的两个点.md")
+        self.assertEqual(title_from_article(method_path, {}, "正文无一级标题"), "产业发展题最容易漏的两个点")
 
     def test_emphasis_review_only_allows_new_bold_markers(self):
         before = "# 标题\n\n核心判断需要突出。\n\n## 参考文章"

@@ -22,6 +22,7 @@ from modules.article_identity import build_article_id
 from modules.markdown_writer import MarkdownWriter
 from modules.parser import ContentParser
 from modules.processor import DataProcessor
+from scripts.curate_people_daily import generate_daily_digest
 
 
 def dump(path: Path, value):
@@ -168,6 +169,24 @@ def collect(issue: date, interval: float = 1.5):
     finally:
         if store: store.close()
         dump(report_path,report)
+    # 采集已成功入库；精选清单单独处理，生成失败只记录，不把整次采集判为失败。
+    try:
+        clist = ArticleStore(str(ROOT/'data/core/articles.sqlite'))
+        try:
+            digest_path = generate_daily_digest(clist.conn, issue.isoformat())
+            tier_rows = clist.conn.execute(
+                "SELECT COALESCE(manual_override, tier), COUNT(*) FROM article_tiers WHERE date=? GROUP BY 1",
+                (issue.isoformat(),),
+            ).fetchall()
+        finally:
+            clist.close()
+        report['tier_counts'] = {k: v for k, v in tier_rows}
+        if digest_path:
+            report['curation_digest'] = str(digest_path.relative_to(ROOT))
+    except Exception as exc:
+        report['curation_error'] = f'精选清单生成失败（文章已入库）：{exc}'
+        print(report['curation_error'], file=sys.stderr)
+    dump(report_path,report)
     print(json.dumps({k:v for k,v in report.items() if k not in ['articles','sections']},ensure_ascii=False,indent=2))
 
 
@@ -175,6 +194,10 @@ if __name__=='__main__':
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--date',required=True,type=date.fromisoformat)
     ap.add_argument('--interval',type=float,default=1.5)
+    ap.add_argument('--sync-notion',action='store_true',help='采集并分级完成后同步当日 A+B 档到 Notion')
     args=ap.parse_args()
     if args.interval<1:ap.error('串行请求间隔不能小于1秒')
     collect(args.date,args.interval)
+    if args.sync_notion:
+        from scripts.sync_to_notion import sync_articles
+        sync_articles([args.date.isoformat()], tiers=('A', 'B'))

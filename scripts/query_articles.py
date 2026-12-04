@@ -17,6 +17,7 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, PROJECT_ROOT)
 
 from modules.article_database import DEFAULT_DB_PATH, ArticleStore
+from modules.article_tiering import parse_tiers_arg
 
 
 def main():
@@ -26,12 +27,17 @@ def main():
     parser.add_argument("--start", help="开始日期 YYYY-MM-DD")
     parser.add_argument("--end", help="结束日期 YYYY-MM-DD")
     parser.add_argument("--category", help="分类")
+    parser.add_argument("--tier", help="按重要程度分级筛选，如 A 或 A,B")
     parser.add_argument("--limit", type=int, default=20, help="最多返回条数")
     args = parser.parse_args()
-    if args.search and any((args.date, args.start, args.end, args.category)):
-        parser.error("关键词检索尚不能同时限定日期或分类，请分开查询")
+    if args.search and any((args.date, args.start, args.end, args.category, args.tier)):
+        parser.error("关键词检索尚不能同时限定日期、分类或分级，请分开查询")
     if args.limit < 1:
         parser.error("--limit 必须是正整数")
+    try:
+        tiers = parse_tiers_arg(args.tier)
+    except ValueError as exc:
+        parser.error(str(exc))
 
     db_path = os.path.join(PROJECT_ROOT, DEFAULT_DB_PATH)
     if not os.path.exists(db_path):
@@ -49,6 +55,7 @@ def main():
                 start_date=args.start,
                 end_date=args.end,
                 category=args.category,
+                tiers=tiers,
                 limit=args.limit,
             )
 
@@ -59,8 +66,11 @@ def main():
     print(f"核心库: {stats['article_count']} 篇文章，{stats['chunk_count']} 个检索分块")
     print("-" * 60)
     for article in articles:
-        print(f"{article['date']} | {article.get('section_name') or '-'} | {article['title']}")
+        tier_badge = f"[{article['tier']}档] " if article.get("tier") else ""
+        print(f"{article['date']} | {article.get('section_name') or '-'} | {tier_badge}{article['title']}")
         print(f"  ID: {article['article_id']}")
+        if article.get("tier_reason"):
+            print(f"  分级依据: {article['tier_reason']}")
         if article.get("source_url"):
             print(f"  URL: {article['source_url']}")
         if article.get("markdown_path"):

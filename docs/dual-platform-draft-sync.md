@@ -1,6 +1,6 @@
 ---
 type: operating_procedure
-updated: 2026-08-26
+updated: 2026-12-04
 scope: PeopleDailyMaterial
 ---
 
@@ -21,9 +21,9 @@ scope: PeopleDailyMaterial
 - 得到二润稿已经拉回并通过正文、来源和结构校验；
 - 重点加粗审查已经通过；
 - 图片已经粘贴到正式文章 Markdown 的正确位置；
-- 公众号接口配置有效；
+- 公众号本机固定出口、凭据和草稿箱预检通过；
 - Chrome 已登录今日头条创作后台。
-- 全局已安装 `~/.codex/skills/gzh-design/`，且包含 `references/` 与 `scripts/`。
+- 全局已安装 `gzh-design` Skill（`~/.agents/skills/gzh-design/` 或 `~/.codex/skills/gzh-design/`），且包含 `references/` 与 `scripts/`。
 
 ## 固定流程
 
@@ -33,6 +33,7 @@ scope: PeopleDailyMaterial
 
 - 人民日报系列：`data/articles/人民日报系列/`
 - 热点系列：`data/articles/热点系列/`
+- 申论方法系列：`data/articles/申论方法系列/`
 - 已发表文章仅在用户明确要求重同步时读取 `data/articles/往期文章/`。
 
 标题相似但编号不同的文章不能互相替代；出现多个候选时停止并请用户选择。
@@ -60,16 +61,19 @@ python3 scripts/writing_workflow.py status "<文章路径>"
 生成后强制运行：
 
 ```bash
-python3 ~/.codex/skills/gzh-design/scripts/component_lint.py ~/.codex/skills/gzh-design
-python3 ~/.codex/skills/gzh-design/scripts/validate_gzh_html.py "<已校验正文HTML>"
+python3 ~/.agents/skills/gzh-design/scripts/component_lint.py ~/.agents/skills/gzh-design
+python3 ~/.agents/skills/gzh-design/scripts/validate_gzh_html.py "<已校验正文HTML>"
 ```
 
 组件库检查必须为 0 ERROR；最终 HTML 校验必须为 0 ERROR、0 WARNING。公众号后续上传与预览使用同一份已校验 HTML，不再以 doocs/md 为默认排版来源。
 
 ### 5. 准备并创建双平台草稿
 
+先按 [公众号固定出口草稿同步](wechat-fixed-ip-draft-sync.md) 完成出口检查、接口预检和微信草稿箱查重。确认没有重复稿后，从项目根目录执行：
+
 ```bash
-python3 scripts/writing_workflow.py sync-dual "<文章路径>" \
+wechat_runner="/Users/pf.macbookpro/Library/Application Support/WechatFixedIP/wechat-python"
+"$wechat_runner" "$PWD/scripts/writing_workflow.py" sync-dual "<文章路径>" \
   --wechat-html "<已校验正文HTML>"
 ```
 
@@ -77,9 +81,9 @@ python3 scripts/writing_workflow.py sync-dual "<文章路径>" \
 
 1. 读取并复验 `$gzh-design` 生成的 zen-whitespace 小米橙 HTML；
 2. 上传 HTML 中引用的本地正文图片；
-3. 按文章系列选择公众号固定封面；
+3. 优先使用本篇已确认封面。横拼封面整张上传，由老师在公众号后台完成两种比例的裁切。使用系列默认封面时按系列配置；
 4. 作者使用 `LeePerfect`，开启评论且不限制粉丝；
-5. 只创建草稿并记录 `media_id`，不调用群发。
+5. 只创建草稿并记录 `media_id`，随后通过固定出口读回核对标题、正文、配图顺序和封面。
 
 今日头条端：
 
@@ -176,7 +180,7 @@ media/images/article-inbox/
 ## 失败与重试
 
 - 公众号成功、头条失败：`sync-dual --platform toutiao`。
-- 头条成功、公众号失败：`sync-dual --platform wechat`。
+- 头条成功、公众号失败：重新验证固定出口、预检并查重，再用 `wechat-python` 执行 `sync-dual --platform wechat`。
 - 正文或图片确认后发生变化：重新执行 `confirm-inline-figures`，不能沿用旧指纹。
 - 登录失效或验证码：暂停，等待用户在 Chrome 完成处理。
 - 页面变化或保存状态不明：不登记成功，不猜测点击。

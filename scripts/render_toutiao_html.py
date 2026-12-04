@@ -57,7 +57,7 @@ def toutiao_title(article_path: Path, metadata: dict[str, Any], body: str) -> st
         neutral_metadata = {key: item for key, item in metadata.items() if key != "wechat_title"}
         value = title_from_article(article_path, neutral_metadata, body)
     title = str(value).strip()
-    return re.sub(r"^(?:热点)?\d+-?【R】\s*[｜|]?\s*", "", title).strip()
+    return re.sub(r"^(?:热点|方法)?\d+-?【R】\s*[｜|]?\s*", "", title).strip()
 
 
 def neutral_layout(config: dict[str, Any]) -> dict[str, Any]:

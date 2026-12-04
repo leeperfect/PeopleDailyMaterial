@@ -51,6 +51,16 @@ def mark_date_synced(date_str: str):
     save_synced_dates(dates)
 
 
+def unmark_date_synced(date_str: str) -> bool:
+    """撤销某日期的已同步标记（如调档后 Notion 需要补同步）；返回是否确有撤销。"""
+    dates = load_synced_dates()
+    if date_str not in dates:
+        return False
+    dates.discard(date_str)
+    save_synced_dates(dates)
+    return True
+
+
 def get_downloaded_dates() -> Set[str]:
     """检查已有本地下载文件的日期（扫描 data/raw/ + data/vault/ + data/exports/）"""
     import re as _re
@@ -70,11 +80,12 @@ def get_downloaded_dates() -> Set[str]:
     # 2. 从 data/vault/ 目录扫描 (YYYY-MM-DD 文件夹且含 .md 文件)
     vault_dir = os.path.join(base_dir, 'data', 'vault')
     if os.path.exists(vault_dir):
-        for root, dirs, files in os.walk(vault_dir):
+        for root, dirs, _ in os.walk(vault_dir):
+            remaining_dirs = []
             for d in dirs:
                 if _re.match(r'^\d{4}-\d{2}-\d{2}$', d):
                     date_path = os.path.join(root, d)
-                    # 检查该日期文件夹下是否有 .md 文件
+                    # 找到首个 .md 文件立即短路返回，且不再让外层 os.walk 重复下钻该日期目录
                     has_md = any(
                         f.endswith('.md')
                         for _, _, fnames in os.walk(date_path)
@@ -82,6 +93,9 @@ def get_downloaded_dates() -> Set[str]:
                     )
                     if has_md:
                         downloaded.add(d)
+                else:
+                    remaining_dirs.append(d)
+            dirs[:] = remaining_dirs
 
     # 3. 从 data/exports/ 目录扫描 (articles_YYYYMMDD.json)
     exports_dir = os.path.join(base_dir, 'data', 'exports')

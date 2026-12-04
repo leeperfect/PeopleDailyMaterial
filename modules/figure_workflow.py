@@ -115,7 +115,7 @@ def save_manifest(path: Path, manifest: dict[str, Any]) -> None:
 
 
 def _article_number(article_path: Path) -> str:
-    match = re.match(r"^(?:热点)?(\d+)-", article_path.name)
+    match = re.match(r"^(?:热点|方法|[\u4e00-\u9fff]+冲刺)?(\d+)-", article_path.name)
     return match.group(1) if match else workflow_id(article_path)[:6]
 
 
@@ -179,7 +179,6 @@ def ensure_manual_manifest(article_path: Path) -> tuple[Path, dict[str, Any]]:
         "figures": [],
     }
     analysis_dir.mkdir(parents=True, exist_ok=True)
-    asset_root.mkdir(parents=True, exist_ok=True)
     save_manifest(manifest_path, manifest)
     _link_manifest(article_path, manifest_path)
 
@@ -204,8 +203,10 @@ def _update_manual_media_index(manifest: dict[str, Any]) -> None:
     index_path = PROJECT_ROOT / "media" / "_index.md"
     if not index_path.exists():
         return
-    text = index_path.read_text(encoding="utf-8")
     asset_root = str(manifest["asset_root"])
+    if not asset_root.startswith("media/"):
+        return
+    text = index_path.read_text(encoding="utf-8")
     if asset_root in text:
         return
     row = (

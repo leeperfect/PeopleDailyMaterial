@@ -94,6 +94,15 @@ def ensure_schema(conn: sqlite3.Connection) -> None:
         )
         """
     )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_hotspot_topics_status_priority_end ON hotspot_topics(status, priority, end_date DESC)"
+    )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_hotspot_topic_articles_topic ON hotspot_topic_articles(topic_id)"
+    )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_hotspot_topic_articles_article ON hotspot_topic_articles(article_id)"
+    )
     conn.commit()
 
 

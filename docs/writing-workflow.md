@@ -1,6 +1,6 @@
 ---
 type: writing_workflow
-updated: 2026-08-22
+updated: 2026-12-04
 scope: PeopleDailyMaterial
 ---
 
@@ -12,7 +12,9 @@ scope: PeopleDailyMaterial
 > ③ 四项产物形成后、送二润前、拉回后、同步平台前都必须运行 `python3 scripts/check_public_wording.py` 用语预检（本文旧流程未包含这一步）；
 > ④ `sync-dual` 必须携带 `--wechat-html "<已校验正文HTML>"`。
 
-这套流程把 Codex 写作、Humanizer-zh、得到大脑二润、Obsidian 本地配图、doocs/md 排版、公众号草稿箱和今日头条草稿连成一条线。日常只需要“写稿”“拉回”和“同步双平台草稿”三段口令，不需要打开 IDE。
+公众号接口的执行命令与查重、读回标准见 [公众号固定出口草稿同步](wechat-fixed-ip-draft-sync.md)。
+
+这套流程把 Codex 写作、Humanizer-zh 一润、得到大脑二润、Obsidian 本地配图、gzh-design 排版、公众号草稿箱和今日头条草稿连成一条线。日常可使用“写稿”“拉回”和“同步双平台草稿”三段口令。
 
 ## 三段口令完成全流程
 
@@ -200,16 +202,7 @@ Codex会先执行 `confirm-inline-figures` 登记并确认 Markdown 正文图片
 
 “拉回”不会再上传。只有本地配图确认后，双平台同步才会运行。
 
-公众号同步过程保持原有接口方式：
-
-1. 使用同一份 doocs/md HTML；
-2. 按文章系列自动选择固定封面；
-3. 上传本地正文图片并换成微信素材地址；
-4. 作者固定为 `LeePerfect`；
-5. 默认开启评论，且所有读者均可评论；
-6. 创建草稿并记录 `media_id`；
-7. 不调用群发接口；
-8. 草稿创建成功后，提醒你在公众号后台手动配置以下三项（公众号后台 Vue.js 单页应用不支持自动化浏览器操作）：
+公众号使用已校验的 gzh-design 小米橙 HTML，按 [固定出口草稿同步](wechat-fixed-ip-draft-sync.md) 验证出口、预检、查重，再上传正文图片和封面。作者固定为 `LeePerfect`，默认开放所有读者评论。草稿创建后记录 `media_id` 并读回核对。使用横拼封面时，由你在后台裁出左侧长图和右侧方图。下列选项也由你在后台配置：
    - **原创声明**：文字原创，作者 `LeePerfect`；
    - **赞赏**：确认账户为 `LeePerfect`；
    - **合集**：按文章系列选择对应合集（人民日报系列→"人民日报"，热点系列→"热点"）。
@@ -244,9 +237,9 @@ Codex会先执行 `confirm-inline-figures` 登记并确认 Markdown 正文图片
    ```
 
 5. 你在密码框填写凭证。密钥只保存到 `.env`，不进入聊天、日志和 Git。
-6. Codex查询当前公网 IP，引导加入 IP 白名单。
-7. Codex验证 access_token。
-8. Codex调用只读的草稿数量接口检查权限，不创建测试草稿。
+6. Codex通过 `wechat-python --check` 核实腾讯云固定出口。
+7. Codex用同一启动器运行 `wechat-preflight`，通过已有 IP 白名单验证凭据和草稿箱权限。
+8. 预检只读取草稿数量。出口或白名单校验不过时，停止微信请求并报告故障。
 
 若账号没有草稿接口权限，Codex改用内置浏览器登录公众号后台，自动填写标题、作者、摘要、封面和富文本正文。若公众号页面变化导致自动代填失败，则使用只读预览页的一键复制按钮。
 
@@ -290,14 +283,12 @@ python3 scripts/writing_workflow.py confirm-inline-figures "<文章路径>"
 python3 scripts/writing_workflow.py preview-toutiao "<文章路径>"
 python3 scripts/writing_workflow.py save-layout "<文章路径>" --theme grace
 python3 scripts/writing_workflow.py setup-wechat
-python3 scripts/writing_workflow.py wechat-preflight
-python3 scripts/writing_workflow.py publish "<文章路径>" --dry-run
-python3 scripts/writing_workflow.py publish "<文章路径>"
-python3 scripts/writing_workflow.py sync-dual "<文章路径>"
 python3 scripts/writing_workflow.py sync-dual "<文章路径>" --platform toutiao
 python3 scripts/writing_workflow.py mark-toutiao-saved "<文章路径>" --draft-url "<草稿页地址>"
 python3 scripts/writing_workflow.py status "<文章路径>"
 ```
+
+查公众号草稿箱和创建公众号草稿的命令统一见 [固定出口草稿同步](wechat-fixed-ip-draft-sync.md)。
 
 ## 安全边界
 

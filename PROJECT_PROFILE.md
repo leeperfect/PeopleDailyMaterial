@@ -1,6 +1,6 @@
 ---
 title: "项目档案"
-updated: 2026-11-18
+updated: 2026-12-04
 ---
 
 # 项目档案
@@ -18,7 +18,7 @@ updated: 2026-11-18
 政策资料层：`data/gov_policy/` 中国政府网国务院政策原文库；`data/peopleapp_opinion/` 人民日报 APP 评论热点库；`data/hotspot_teaching/` 热点教学日报与授课资料
 本地媒体层：`media/` 小红书图片、公众号配图、课件、视频、音频、压缩包，由网盘同步，不进入 GitHub
 外部分发层：`data/exports/` JSON/CSV 导出 + Notion 数据库视图
-外部同步对象：Notion 数据库、妙搭选题工作台网页、GitHub 仓库、网盘多媒体目录
+外部同步对象：Notion 数据库（人民日报 A/B 档库 + APP 评论库）、飞书妙搭网页（选题工作台 / APP 热点工作台 / 热点教学日报）、得到大脑（二润流转）、微信公众号与今日头条草稿箱、GitHub 与 CNB 镜像仓库、网盘多媒体目录
 
 ## Commit 优先标签
 

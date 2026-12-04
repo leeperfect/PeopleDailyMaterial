@@ -51,7 +51,7 @@ status: 新视觉规范（替代旧“红白色系 / 砖红”；2026-11-16 主�
 
 ## 5. 正文排版（zen-whitespace）
 
-- 读 `~/.codex/skills/gzh-design/`：`SKILL.md`、`references/theme-index.md`、`references/theme-zen-whitespace.md`、`references/common-components.md`，HTML 只从组件库取。
+- 读全局 `gzh-design` Skill 目录（`~/.agents/skills/gzh-design/` 或 `~/.codex/skills/gzh-design/`）：`SKILL.md`、`references/theme-index.md`、`references/theme-zen-whitespace.md`、`references/common-components.md`，HTML 只从组件库取。
 - 结构：引言卡（组件 2）→ 前言段落 → 本文脉络（组件 3，精选 3 点）→ 每章「分割线 4 + 章节标题 5（`01 · 英文标签` + 衬线中文 + 小米橙短线）」→ END（14）。
 - 正文段落每段 1–3 处浅橙下划线（7d），短语 4–15 字，只标原文已有文字。
 - 加粗只保留原文已有的；原文加粗默认普通加粗 `#2B2B2B`，深橙 `#E65100` 加粗只给核心结论锚点，全文 ≤5 处。
@@ -61,6 +61,7 @@ status: 新视觉规范（替代旧“红白色系 / 砖红”；2026-11-16 主�
 ## 6. 封面
 
 - 每篇专用：21:9 主封面 + 1:1 分享图，按 dsh-guizang-design / guizang-social-card-skill 的规范做（瑞士国际风：超细大字、严格网格、只用一个高饱和强调色小米橙 `#FF6900`，配色由 `gz-theme.mjs brand "#FF6900" --family swiss` 生成；不用渐变、阴影、圆角），放在本篇图片目录（`cover-v4-<方向>-21x9.png`、`-1x1.png`）。
+- 使用左长右方的横拼方案时，公众号接口上传整张横拼原图作为单个封面素材，由老师在后台分别裁切长图和方图。
 - 不覆盖 `media/images/wechat-fixed-covers/` 下的旧固定头图。
 
 ## 7. 工具链
@@ -68,10 +69,10 @@ status: 新视觉规范（替代旧“红白色系 / 砖红”；2026-11-16 主�
 1. 原文：得到二润稿（`writing_workflow.py pull` 或分享页逐字保存），逐字不改。
 2. 用语预检：`python3 scripts/check_public_wording.py "<成稿>"`，「必须改写」为 0 才能同步。
 3. 配图：Grok Bot `GenerateImage`（或本机 baoyu 链路），按第 3–4 节提示词生成；人工逐张核对中文与风格，不合格重画。
-4. 插图：Markdown 中 `![图名](media/images/<日期>-<简称>/fig-NN-xx.png)`，更新 `media/_index.md`。
+4. 插图：Markdown 中使用 ``![图名](media/images/<日期>-article-<文章编号>/fig-NN-xx.png)``，并更新 `media/_index.md`。
 5. 排版：生成 `data/exports/wechat_html/<标题>_排版_留白禅意风(zen-whitespace).html`，再用 `wrap_preview.py` 生成带复制按钮的预览页。
    - zen-whitespace 主题自带墨绿色值，生成后整体换色：`#4A5D52`→`#FF6900`（锚点加粗 `<strong>` 用 `#E65100`），`#B5C8BC`→`#FFCAB3`；文件名带 `-orange`，换色后重跑校验并核对正文文字零差异。
-6. 草稿：`publish_wechat_draft.py` 已于 2026-11-18 增加主题自动识别——含 `#FF6900/#FFCAB3` 且不含墨绿/灰绿/红白色值的 HTML 按 zen-whitespace 小米橙放行，红白色值 HTML 仅作旧稿兼容；标准 `sync-dual` 链路可直接使用，无需一次性脚本。只 `draft/add`，作者 `LeePerfect`，开评论、不限粉丝，**不群发**。
+6. 草稿：标准 `sync-dual` 入口会识别 zen-whitespace 小米橙 HTML，红白色值 HTML 仅作旧稿兼容。通过 `wechat-python` 执行 [固定出口草稿同步](wechat-fixed-ip-draft-sync.md)，先查重，只创建草稿，作者 `LeePerfect`，开评论、不限粉丝，创建后读回。
 
 ## 8. 校验标准
 

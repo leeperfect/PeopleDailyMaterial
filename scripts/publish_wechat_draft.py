@@ -7,6 +7,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -130,14 +131,15 @@ def truncate_utf8(text: str, max_bytes: int) -> str:
 
 def validated_title(metadata: dict, body: str, article_path: Path) -> str:
     title = title_from_article(article_path, metadata, body)
-    title_bytes = len(title.encode("utf-8"))
-    if title_bytes > 32:
+    if not title:
+        raise RuntimeError("公众号标题不能为空")
+    title_length = len(title)
+    if title_length > 32:
         raise RuntimeError(
-            f"公众号标题共 {len(title)} 个字符、占 {title_bytes} 字节，"
-            "超过接口的 32 字节限制；请先设置精简的 wechat_title"
+            f"公众号标题共 {title_length} 个字符，"
+            "超过接口的 32 字限制；请先设置精简的 wechat_title"
         )
     return title
-
 
 def draft_article_payload(
     *,
@@ -170,10 +172,15 @@ def detect_gzh_theme(fragment: str) -> tuple[str, str, str]:
     has_zen = "#FF6900" in colors and "#FFCAB3" in colors
     has_zen_retired = "#4A5D52" in colors or "#B5C8BC" in colors
     has_red = "#DC2626" in colors and "#FECACA" in colors
+    has_green = "#059669" in colors and any(
+        c in colors for c in ("#10B981", "#FDE68A", "#A7F3D0")
+    )
     if has_zen and not has_zen_retired and not has_red:
         return "留白禅意风·小米橙", "zen-whitespace-orange", "#FF6900"
     if has_red and not has_zen:
         return "红白色系（旧稿兼容）", "red-white", "#DC2626"
+    if has_green and not has_zen and not has_red:
+        return "摸鱼绿", "moyu-green", "#059669"
     raise RuntimeError(
         "公众号 HTML 主题色不符合规范：新稿须为 zen-whitespace 小米橙"
         "（含 #FF6900/#FFCAB3，不含已停用的墨绿 #4A5D52、灰绿 #B5C8BC 和红白色值）；"
@@ -181,11 +188,26 @@ def detect_gzh_theme(fragment: str) -> tuple[str, str, str]:
     )
 
 
+def resolve_gzh_design_skill_root() -> Path:
+    env_override = os.environ.get("GZH_DESIGN_SKILL_DIR", "").strip()
+    candidates = [
+        Path(env_override).expanduser() if env_override else None,
+        PROJECT_ROOT / ".agents" / "skills" / "gzh-design",
+        Path.home() / ".agents" / "skills" / "gzh-design",
+        Path.home() / ".gemini" / "config" / "skills" / "gzh-design",
+        Path.home() / ".codex" / "skills" / "gzh-design",
+    ]
+    for candidate in candidates:
+        if candidate and (candidate / "scripts" / "validate_gzh_html.py").exists():
+            return candidate.resolve()
+    return Path.home() / ".agents" / "skills" / "gzh-design"
+
+
 def load_gzh_design_html(html_path: str, article_path: Path, body: str) -> dict:
     path = project_path(html_path).resolve()
     if not path.exists() or path.suffix.lower() != ".html":
         raise RuntimeError(f"公众号正文 HTML 不存在或格式不正确：{path}")
-    skill_root = Path.home() / ".codex" / "skills" / "gzh-design"
+    skill_root = resolve_gzh_design_skill_root()
     component_lint = skill_root / "scripts" / "component_lint.py"
     validator = skill_root / "scripts" / "validate_gzh_html.py"
     for required in (component_lint, validator):
@@ -237,7 +259,7 @@ def load_gzh_design_html(html_path: str, article_path: Path, body: str) -> dict:
     missing_headings = [
         heading
         for heading in re.findall(r"^#{2,3}\s+(.+?)\s*$", body, re.M)
-        if re.sub(r"[*_`]+", "", heading).strip() not in plain_text
+        if re.sub(r"\\([.\-_])", r"\1", re.sub(r"[*_`]+", "", heading)).strip() not in plain_text
     ]
     if missing_headings:
         raise RuntimeError(

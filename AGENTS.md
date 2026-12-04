@@ -20,13 +20,19 @@
 ## 当前有效结构
 
 - `main.py`：抓取人民日报文章的主入口。
-- `modules/`：抓取、解析、处理、Notion 同步、数据库、文章身份等功能模块。
-- `scripts/`：重建数据库、查询、Notion 同步、维护重复页等辅助脚本。
-- `data/raw/`：原始抓取 JSON，事实留存层。
+- `console.py` / `idea_magazine.py` / `hotspot_magazine.py` / `hotspot_teaching_daily.py`：公考教研总控台与三个专题工作台的本地快速启动入口。
+- `modules/`：抓取、解析、处理、三级分档、Notion 同步、数据库、文章身份等功能模块。
+- `scripts/`：每日采集、数据库维护、查询、Notion/妙搭同步、公众号与今日头条草稿工作流等脚本。
+- `data/raw/`：原始抓取 JSON 与版面原页，事实留存层。
 - `data/processed/`：兼容旧流程的处理结果。
-- `data/core/`：SQLite 核心库，稳定文章 ID 和素材资产库。
+- `data/core/`：SQLite 核心库（含 `article_tiers` 三档评分），稳定文章 ID 和素材资产库。
 - `data/vault/`：Obsidian 阅读视图，适合人工浏览和教研标注。
-- `data/analysis/`：教研复盘、选题拆解、文案、讲稿、视觉 brief。
+- `data/source/`：《马江博·政经参考》、十五五规划纲要等选题与分析视角参考资料。
+- `data/topics/`：人民日报系列 2.0 母题活页母库（母题总框架、增量素材活页、考场武器库、专辑排期），支撑后期增量迭代与商业化打包交付。
+- `data/gov_policy/`：中国政府网国务院最新政策原文库与目录索引。
+- `data/peopleapp_opinion/`：人民日报 APP 评论独立库、热点聚类库与妙搭快照。
+- `data/hotspot_teaching/`：热点教学日报数据库、100+ 套试讲课包、离线讲义与妙搭站点。
+- `data/analysis/`：教研复盘、每日精选清单（`daily_curation/`）、选题拆解、文案、讲稿、视觉 brief。
 - `data/xiaohongshu/`：小红书卡片脚本的集中入口，编号与对应公众号成稿保持一致。
 - `data/data_analysis/`：自媒体后台原始数据、拆分明细、每期详细运营报告和长期运营总览，供老师直接查看。
 - `data/articles/人民日报系列/`：当前可编辑、待发布的人民日报选题文章。
@@ -41,14 +47,14 @@
 - `docs/`：数据库说明、内容生产流程、项目规范。
 - `tests/`：自动检查。
 
-不要把已经清掉的空占位目录当成当前结构重新创建，例如 `data/index/`、`data/manifests/`、`data/checkpoints/`，除非后续确实有脚本需要它们（`data/checkpoints/` 会由断点续传模块在运行时自动创建）。注意：`data/source/` 现存放《马江博·政经参考（2026）》和十五五规划纲要 PDF 等选题来源资料，是有效内容，不属于空占位目录，不要删除。
+不要把已经清掉的空占位目录当成当前结构重新创建，例如 `data/index/`、`data/manifests/`、`data/checkpoints/`，除非后续确实有脚本需要它们（`data/checkpoints/` 会由断点续传模块在运行时自动创建）。注意：`data/source/` 现存放《马江博·政经参考（2025）》《马江博·政经参考（2026）》和十五五规划纲要 PDF 等选题与分析视角参考资料，是有效内容，不属于空占位目录，不要删除。
 
 ## 数据和同步规则
 
 - 人民日报 App 热点抓取完成后，默认立即同步到独立 Notion 评论库；只有用户明确要求“只抓取、不同步”时才跳过 Notion 同步。
 
 - 不要把标题当唯一标识。涉及文章去重、同步、更新时，优先使用 `article_id` / `Article ID`。
-- Notion 数据库已经有 `Article ID` 字段；同步、补齐、清理重复页时优先围绕这个字段判断。
+- Notion 数据库已经有 `Article ID` 字段；同步、补齐、清理重复页时优先围绕这个字段判断。人民日报文章入库后自动评定 A（必读）/ B（备查）/ C（简讯留存）三档，Notion 同步与维护默认只同步 A、B 两档（C 档仅留本地核心库，确需全量时显式加 `--all-tiers`）。
 - 公众号选题统一进入 `data/core/material_assets.sqlite` 的 `content_ideas` 表；面向用户查看的总表是 `data/articles/选题库.md`，由 `scripts/export_content_ideas.py` 生成。
 - 公众号要服务日更，筛选选题时允许同一母题拆成多个不同角度和切入点，只要每个切口都有独立表达价值、明确读者收益，并且至少有 3 篇人民日报文章支撑。
 - 每次形成新选题前，必须同时参考 `data/data_analysis/overview.md`、最新运营报告和既有选题库：既不能遗漏当下人民日报持续关注的政策热点，也要根据历史阅读、推荐、分享、收藏和长尾表现判断传播潜力。优先采用“考试高频母题 + 明确读者收益 + 纠正常见误区”的表达，但不能只换标题不换切口。
@@ -149,9 +155,12 @@ python3 scripts/sync_to_notion.py 2026-05-27
 - 文章发表后由老师手动移入 `data/articles/往期文章/` 下对应系列，保留原编号，并同步更新 `data/articles/文章索引.md`。
 - 做单篇文章教研标注时，优先增量补充，不删旧批注。
 - 每次完成文章写作，固定生成四项：公众号成稿、小红书卡片脚本、选题教研复盘、公众号过程稿。小红书卡片脚本集中放入 `data/xiaohongshu/`；教研复盘和公众号过程稿放入 `data/analysis/`；非文本成品放入 `media/`。
-- 今后新写的人民日报系列成稿，标题统一使用 `NN｜《人民日报》深度分析【主题】：副题`，文件名同步使用 `NN-《人民日报》深度分析【主题】：副题.md`；不再使用“人民日报讲X”“人民日报讲透X”“人民日报谈X”。历史文章不自动重命名，除非老师明确要求批量整理。
-- 公众号开篇必须面向普通读者，从具体事件、生活场景、人物处境、现实冲突或悬念切入，再点出常见误解并引出完整逻辑链；不得默认读者是公考考生，不使用“申论怎么写”“很多同学”“考生常见误区”等考试视角开场。国考、省考、申论和面试的教学转译放到正文中后段。
-- 正文第六节标题固定使用 `## 六、国考省考申论面试怎么用`，不再使用“考场怎么用”“申论课堂怎么迁移”“国考省考申论面试迁移”等变体；该节集中提供申论公式、面试框架和可迁移动作。
+- 人民日报系列自第 `108` 篇起升级为 **2.0 母题体系规范**（完整规则见 `docs/peopledaily-series-2.0-spec.md`）：
+  - 标题统一使用 `NN｜【母题名·序号定位】主副标题`，文件名同步使用 `NN-【母题名·序号定位】主副标题.md`；继续禁用“人民日报讲/讲透/谈”。1–107 篇历史文章保留原样不自动重命名。
+  - 采用双层统一框架：正文第 1–4 节统一遵循“背景痛点 → 顶层逻辑 → 机制抓手 → 落地经验”的深度政策分析骨架，零应试腔，兼顾体制内日常学习与工作参考；开篇导语后固定插入“母题坐标定位卡”标明本文在母题总框架中的位置。
+  - 正文第五节统一使用 `## 五、延伸运用：体制内写材料与公考作答怎么用`（替代 1.0 时代的固定第六节 `## 六、国考省考申论面试怎么用`），轻量化提供体制内写材料与公考双用的核心判断、万能骨架、规范表达及真题映射。
+  - 写稿前优先参考 `data/source/马江博·政经参考（2025）/` 与 `（2026）/` 的政经分析视角与矛盾抓手，但正文及后续商业化交付成品的所有事实、数据与案例严格落回《人民日报》原始库与官方政策文件，绝不照搬外部原文。
+  - 热点系列仍可沿用既定开篇与收尾结构；公众号开篇一律面向普通读者，不得使用“申论怎么写”“很多同学”等考试视角开场。
 - 公众号成稿文末固定先放 `## 金句集合`，再放 `## 参考文章`；金句集中在一个可一次性复制的编号 `text` 代码块中。
 - 所有公开发布稿必须执行 `docs/public-content-wording-safety.md`。正文、标题、摘要、小红书卡片、公开课件、题卡、封面和参考文章都应规避用户指定的政治人物姓名、中央党组织名称及其他已配置高风险用语；优先换源或准确转述，不得使用错别字、谐音、拼音、拆字、插入符号、图片替字等方式绕过审核。
 - 用语规避只作用于公开成品层，不得改写 `data/raw/`、`data/core/`、`data/vault/` 的原始资料、原始标题、Article ID 和事实记录。若公开稿无法在不改变主体、责任或法律效力的前提下安全改写，应换用其他来源、仅保留在内部教研复盘，或停止并交由老师判断。
@@ -162,6 +171,8 @@ python3 scripts/sync_to_notion.py 2026-05-27
 - 以后安排定时采集、同步、提醒或巡检任务时，统一使用 Codex 的“已安排”自动任务；不要再使用 macOS `launchd`、系统日历或其他本机系统级定时任务，除非用户明确要求。
 
 ## 公众号写作工作流
+
+- 所有公众号 API 请求必须在老师的 Mac 上通过 `/Users/pf.macbookpro/Library/Application Support/WechatFixedIP/wechat-python` 执行。启动器经本机 `http://127.0.0.1:18764` 和 SSH 隧道走腾讯云固定白名单出口。先跑 `--check`，通过后跑 `wechat-preflight`，再查重、上传素材、只建草稿并读回。出口或白名单校验失败时停止微信请求，禁止直接用系统 `python3` 重试或改白名单。完整步骤见 [公众号固定出口草稿同步](docs/wechat-fixed-ip-draft-sync.md)。
 
 - 公众号视觉规范以 `docs/visual-spec-zen-whitespace-fresh.md` 为准（2026-11-18 老师确认）：正文 zen-whitespace 留白禅意风 × fresh 线描配图，主色小米橙 #FF6900；旧“红白色系 / 砖红”仅用于历史旧稿兼容，不再用于新稿。新稿封面按该规范第 6 节每篇专用设计，固定头图仍作默认兜底。
 - 双平台草稿同步的可复用入口是项目 Skill：`.agents/skills/dual-platform-draft-sync/SKILL.md`。用户说“图片插好了”“Obsidian 配图完成”“同步双平台草稿”或要求其他 Agent 直接走完整同步流程时，必须调用该 Skill，并按 `docs/dual-platform-draft-sync.md` 执行。
@@ -175,21 +186,22 @@ python3 scripts/sync_to_notion.py 2026-05-27
   - 配图素材定位顺序固定为：本轮消息附件 → 文章已有 `figure_manifest` → `~/Downloads` 中与当前主题相符且最新的 PPTX 和信息图。必须同时确认素材主题与当前文章一致；有多个无法可靠判断的候选时停止并请用户选择，不得猜测。
   - 找到素材后运行 `register-figures`，完成拆图、命名、尺寸检查、清单和审查页；已有且来源未变化的配图清单直接复用，避免重复登记。
   - 运行 `apply-figures --initial --platform shared` 形成两端共用的初始方案，再打开“双平台配图工作台”；工作台默认让公众号和今日头条共用图片、顺序和章节位置，只有确有需要时才设置平台微调。
-  - 配图缺失、登记失败或初排校验不通过时，流程停在对应环节并明确说明缺少什么，不得退化为无图草稿。
+  - 配图缺失、登记失败或初排校验不通过时，流程停在对应环节并明确说明缺少什么；只有正文确属无图体裁（如部分热点快评）且老师明确同意时，才可在同步阶段显式使用 `--no-figures` 豁免。
   - 用户必须在本地工作台查看公众号和今日头条预览并点击“确认配图”；确认后状态进入 `figures_confirmed`。确认前不得运行任何平台同步。
-- 用户说“同步双平台草稿”时：必须先调用项目 `$dual-platform-draft-sync` Skill。统一检查得到拉回、重点加粗、配图清单、人工确认和确认后正文/配图是否变化。公众号端必须显式调用全局 `$gzh-design` Skill，固定选用 zen-whitespace「留白禅意风」并按 `docs/visual-spec-zen-whitespace-fresh.md` 换成小米橙配色（#4A5D52→#FF6900、锚点加粗用 #E65100、#B5C8BC→#FFCAB3，文件名带 -orange，换色后重跑校验并核对正文文字零差异），不再询问主题；完整读取它的 `theme-index.md`、`theme-zen-whitespace.md` 和 `common-components.md`，生成纯 `<section>…</section>` 正文 HTML，并运行 `component_lint.py` 与 `validate_gzh_html.py`；组件库必须为 0 ERROR，最终 HTML 必须为 0 ERROR、0 WARNING，才允许同步。然后运行 `python3 scripts/writing_workflow.py sync-dual "<文章路径>" --wechat-html "<已校验正文HTML>"`：公众号使用这份已校验 HTML 创建草稿；今日头条生成 `.docx` 和 `import-payload.json`。随后使用已安装的 Chrome 控制能力打开新的空白头条编辑页，点击“文档导入”并选择交接记录中的 `docx_path`，标题单独填写，核对章节、加粗、列表、参考文章和正文图片数量，再应用固定选项并等待“草稿已保存”。不得点击正式发布。页面字段、登录状态、验证码、文档导入或保存结果无法可靠确认时立即暂停，不得猜测点击。确认草稿保存后运行 `mark-toutiao-saved` 登记结果。
+- 用户说“同步双平台草稿”时：必须先调用项目 `$dual-platform-draft-sync` Skill。统一检查得到拉回、重点加粗、配图清单、人工确认和确认后正文/配图是否变化。公众号端必须显式调用全局 `$gzh-design` Skill，固定选用 zen-whitespace「留白禅意风」并按 `docs/visual-spec-zen-whitespace-fresh.md` 换成小米橙配色（#4A5D52→#FF6900、锚点加粗用 #E65100、#B5C8BC→#FFCAB3，文件名带 -orange，换色后重跑校验并核对正文文字零差异），不再询问主题；完整读取它的 `theme-index.md`、`theme-zen-whitespace.md` 和 `common-components.md`，生成纯 `<section>…</section>` 正文 HTML，并运行 `component_lint.py` 与 `validate_gzh_html.py`；组件库必须为 0 ERROR，最终 HTML 必须为 0 ERROR、0 WARNING，才允许同步。随后按固定出口流程查重，通过启动器运行 `"$wechat_runner" "$PWD/scripts/writing_workflow.py" sync-dual "<文章路径>" --wechat-html "<已校验正文HTML>"`（先按固定出口文档设置 `wechat_runner`）：公众号使用这份已校验 HTML 创建草稿；今日头条生成 `.docx` 和 `import-payload.json`。随后使用已安装的 Chrome 控制能力打开新的空白头条编辑页，点击“文档导入”并选择交接记录中的 `docx_path`，标题单独填写，核对章节、加粗、列表、参考文章和正文图片数量，再应用固定选项并等待“草稿已保存”。不得点击正式发布。页面字段、登录状态、验证码、文档导入或保存结果无法可靠确认时立即暂停，不得猜测点击。确认草稿保存后运行 `mark-toutiao-saved` 登记结果。
   - 如果用户说明图片已经在 Obsidian/Markdown 中插好，必须先运行 `python3 scripts/writing_workflow.py confirm-inline-figures "<文章路径>"`，登记正文图片、生成清单并确认配图，再运行 `sync-dual`；不得要求用户重复导入图片。
   - 今日头条固定选项为：单图、位置留空、投放广告赚收益、不勾选头条首发、合集“人民日报热点”、勾选同步微头条、作品声明只勾选“取材网络”。固定单图封面为 `media/images/toutiao-fixed-covers/people-daily-cover.jpg`。
   - 今日头条默认使用 `scripts/build_toutiao_import_docx.py` 生成 Word：`.docx` 不超过 15 MB，图片按 Markdown 原位置嵌入，H1 不进入正文，有序/无序列表使用 Word 原生列表，加粗使用 Word 字符格式。导入后必须检查图片数与清单一致、有序列表无双编号、无序列表无双圆点、正文无残留 `**`。只有“文档导入”不可用或明确失败时，才允许回退到旧富文本逐图上传，并说明原因。
   - 页面显示“草稿已保存”后刷新验证正文、图片和封面；头条刷新后可能重置发布选项，必须按本地模板重新套用并把页面保留给用户。
   - Obsidian 正式文章配图由“文章配图粘贴”插件保存到 `media/images/YYYY-MM-DD-article-文章编号/fig-文章编号-两位序号.png`，Markdown 使用项目根目录相对链接；默认附件兜底目录 `media/images/article-inbox/` 不作为正式文章配图目录。
   - 今日头条首次同步且尚无选项模板时，在页面上请用户确认一次原创、首发、封面、广告等当前可见选项；用 `save-toutiao-profile --profile-json` 保存页面上的选项名称和值。“只保存草稿、禁止正式发布”是工作流强制安全边界，不作为页面选项保存。
-  - 任一平台失败时保留另一平台成功结果，并使用 `sync-dual --platform wechat` 或 `sync-dual --platform toutiao` 单独重试。
+  - 任一平台失败时保留另一平台成功结果，并使用 `sync-dual --platform wechat` 或 `sync-dual --platform toutiao` 单独重试。公众号重试仍须使用 `wechat-python`，并先读回或查重。
 - 用户说“预览公众号排版”时：调用 `$gzh-design`，固定 zen-whitespace 小米橙（按 `docs/visual-spec-zen-whitespace-fresh.md`），生成并校验 HTML 后用 Codex 内置浏览器打开该 Skill 生成的预览页。预览与公众号草稿必须使用同一份已校验 HTML。
 - 用户说“打开完整排版编辑器”或“保存本文排版”时：`doocs/md` 仅作为兼容旧稿的手工编辑兜底，不再决定新稿默认主题。新稿仍须回到 `$gzh-design` 的 zen-whitespace 小米橙主题重新生成、校验和预览；正文变化会撤销旧配图确认，必须重新确认配图。
 - 用户说“同步到公众号草稿箱”时：作为单平台重试口令兼容，但仍必须通过得到拉回、重点加粗和人工配图确认门槛。先检查 `.env` 是否已经安全配置；未配置时启动 `scripts/wechat_setup.py` 本地私密配置页，并一次只引导用户完成一个步骤；不得要求用户把 AppSecret 粘贴到聊天。
 - 当前账号无草稿接口权限时，使用 Codex 内置浏览器登录公众号后台代填；若页面变化导致代填失败，打开 `$gzh-design` 生成的 zen-whitespace 小米橙预览页，让用户使用“一键复制公众号富文本”兜底。
-- 固定作者为 `LeePerfect`。热点系列使用 `media/images/wechat-fixed-covers/hotspot-header.png`；人民日报系列使用 `media/images/wechat-fixed-covers/people-daily-header.png`。
+- 固定作者为 `LeePerfect`。成稿 YAML 中填写 `wechat_cover` 时优先使用本篇专用封面；未填写时，热点系列默认兜底使用 `media/images/wechat-fixed-covers/hotspot-header.png`，人民日报系列默认兜底使用 `media/images/wechat-fixed-covers/people-daily-header.png`；申论方法系列无默认固定头图，必须配置本篇 `wechat_cover`，未配置时停止而不借用其他系列头图。
+- 使用左长右方的横拼封面时，上传整张原图作为一份封面素材，读回核对封面 ID，由老师在公众号后台分别裁切长图和方图。
 - 公众号草稿默认开启评论，且不限制为仅粉丝评论：`need_open_comment=1`、`only_fans_can_comment=0`。
 - 公众号流程只允许创建草稿，不得自动群发。相同正文和排版已建草稿时，不得重复创建，除非用户明确要求。
 

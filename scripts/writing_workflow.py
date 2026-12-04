@@ -43,20 +43,29 @@ def run_script(name: str, arguments: list[str]) -> int:
         return 130
 
 
+def _is_doocs_installed(config: dict) -> bool:
+    repo = project_path(config["doocs"]["local_dir"])
+    revision_file = repo / ".peopledaily-revision"
+    return (
+        revision_file.exists()
+        and revision_file.read_text(encoding="utf-8").strip() == config["doocs"]["revision"]
+        and (repo / "packages/mcp-server/node_modules").exists()
+    )
+
+
 def doctor(article: str | None = None) -> int:
+    from scripts.publish_wechat_draft import resolve_gzh_design_skill_root
+
     config = load_public_config()
     checks: list[tuple[str, bool, str]] = []
     getnote = shutil.which("getnote") or str(Path.home() / ".npm-global/bin/getnote")
     checks.append(("Get笔记 CLI", Path(getnote).exists(), getnote))
+    gzh_root = resolve_gzh_design_skill_root()
+    gzh_ok = (gzh_root / "scripts" / "validate_gzh_html.py").exists()
+    checks.append(("gzh-design 排版引擎", gzh_ok, str(gzh_root)))
     repo = project_path(config["doocs"]["local_dir"])
-    revision_file = repo / ".peopledaily-revision"
-    doocs_ok = (
-        revision_file.exists()
-        and revision_file.read_text(encoding="utf-8").strip()
-        == config["doocs"]["revision"]
-        and (repo / "packages/mcp-server/node_modules").exists()
-    )
-    checks.append(("doocs/md", doocs_ok, str(repo)))
+    doocs_ok = _is_doocs_installed(config)
+    checks.append(("doocs/md（旧稿兼容可选）", doocs_ok, str(repo)))
     env = load_dotenv_values()
     wechat_ok = bool(env.get("WECHAT_APPID") and env.get("WECHAT_APPSECRET"))
     checks.append(("公众号接口凭证", wechat_ok, ".env"))
@@ -76,7 +85,8 @@ def doctor(article: str | None = None) -> int:
     for label, passed, detail in checks:
         symbol = "✓" if passed else "○"
         print(f"{symbol} {label}：{detail}")
-    return 0 if all(item[1] for item in checks if item[0] != "公众号接口凭证") else 1
+    optional_labels = {"公众号接口凭证", "doocs/md（旧稿兼容可选）"}
+    return 0 if all(item[1] for item in checks if item[0] not in optional_labels) else 1
 
 
 def status(article: str | None) -> None:
@@ -362,14 +372,17 @@ def main() -> int:
         return 0
     if args.command == "confirm-inline-figures":
         from modules.figure_workflow import confirm_figures, import_inline_markdown_figures
-        from render_toutiao_html import render_toutiao
-        from render_wechat_html import render_article
 
         try:
+            config = load_public_config()
             article_path = project_path(args.article).resolve()
             imported = import_inline_markdown_figures(article_path)
-            render_article(str(article_path))
-            render_toutiao(str(article_path))
+            if _is_doocs_installed(config):
+                from render_toutiao_html import render_toutiao
+                from render_wechat_html import render_article
+
+                render_article(str(article_path))
+                render_toutiao(str(article_path))
             result = confirm_figures(article_path)
         except RuntimeError as error:
             print(str(error), file=sys.stderr)

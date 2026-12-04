@@ -28,6 +28,8 @@ sys.path.insert(0, PROJECT_ROOT)
 
 from modules.article_database import DEFAULT_DB_PATH, ArticleStore
 from modules.article_identity import build_article_id, normalize_date
+from modules.article_tiering import evaluate_articles_batch, parse_tiers_arg
+from modules.date_selector import mark_date_synced
 from modules.notion_index import AmbiguousArticleMatch, add_to_indexes, build_existing_indexes, find_duplicate
 from modules.notion import NotionAPI
 from modules.utils import Config, setup_logger
@@ -53,6 +55,7 @@ def load_articles_from_database(
     dates: Optional[Sequence[str]] = None,
     start_date: Optional[str] = None,
     end_date: Optional[str] = None,
+    tiers: Optional[Sequence[str]] = None,
     limit: Optional[int] = None,
 ) -> List[Dict]:
     db_path = os.path.join(PROJECT_ROOT, DEFAULT_DB_PATH)
@@ -65,8 +68,27 @@ def load_articles_from_database(
             dates=[normalize_date(d) for d in dates] if dates else None,
             start_date=normalize_date(start_date) if start_date else None,
             end_date=normalize_date(end_date) if end_date else None,
+            tiers=tiers,
             limit=limit,
         )
+    finally:
+        store.close()
+
+
+def _dates_present_in_database(dates: Sequence[str]) -> set:
+    if not dates:
+        return set()
+    db_path = os.path.join(PROJECT_ROOT, DEFAULT_DB_PATH)
+    if not os.path.exists(db_path):
+        return set()
+    store = ArticleStore(db_path, read_only=True)
+    try:
+        placeholders = ",".join("?" for _ in dates)
+        rows = store.conn.execute(
+            f"SELECT DISTINCT date FROM articles WHERE date IN ({placeholders})",
+            list(dates),
+        ).fetchall()
+        return {r[0] for r in rows}
     finally:
         store.close()
 
@@ -76,31 +98,43 @@ def load_articles(
     force_raw: bool = False,
     start_date: Optional[str] = None,
     end_date: Optional[str] = None,
+    tiers: Optional[Sequence[str]] = None,
     limit: Optional[int] = None,
 ) -> List[Dict]:
     if limit is not None and limit < 1:
         raise ValueError("文章篇数上限必须大于零")
     normalized_dates = list(dict.fromkeys(normalize_date(d) for d in dates or []))
     articles: List[Dict] = []
+    db_dates_present = set()
     if not force_raw:
         db_articles = load_articles_from_database(
             dates=normalized_dates or None,
             start_date=start_date,
             end_date=end_date,
+            tiers=tiers,
             limit=limit,
         )
+        db_dates_present = _dates_present_in_database(normalized_dates)
         if db_articles:
-            print(f"  已从核心库读取 {len(db_articles)} 篇文章")
+            tier_hint = f"（分级 {'/'.join(tiers)}）" if tiers else ""
+            print(f"  已从核心库读取 {len(db_articles)} 篇文章{tier_hint}")
             articles.extend(db_articles)
 
     db_count = len(articles)
-    covered_dates = {article.get("date") for article in articles}
+    covered_dates = {article.get("date") for article in articles} | db_dates_present
+    allowed_tiers = {t.strip().upper() for t in tiers} if tiers else None
     for date_str in normalized_dates:
         if limit is not None and len(articles) >= limit:
             break
         if date_str in covered_dates:
             continue
         batch = load_articles_from_raw(date_str)
+        if allowed_tiers is not None and batch:
+            batch = [
+                art
+                for art, res in evaluate_articles_batch(batch)
+                if res["tier"] in allowed_tiers
+            ]
         articles.extend(batch if limit is None else batch[:limit - len(articles)])
     if len(articles) > db_count:
         print(f"  已从旧 JSON 读取 {len(articles) - db_count} 篇文章")
@@ -115,6 +149,7 @@ def sync_articles(
     existing_only: bool = False,
     start_date: Optional[str] = None,
     end_date: Optional[str] = None,
+    tiers: Optional[Sequence[str]] = None,
     limit: Optional[int] = None,
     delay: float = 0.35,
     dry_run: bool = False,
@@ -128,6 +163,10 @@ def sync_articles(
     print(f"\n{'='*60}")
     print("  同步文章到 Notion")
     print(f"  范围: {range_label}")
+    if tiers:
+        print(f"  分级筛选: 仅同步 {' / '.join(tiers)} 档")
+    else:
+        print("  分级筛选: 全部档位（A / B / C）")
     if metadata_only:
         print("  模式: 只更新页面属性，不改正文")
     if existing_only:
@@ -141,6 +180,7 @@ def sync_articles(
         force_raw=force_raw,
         start_date=start_date,
         end_date=end_date,
+        tiers=tiers,
         limit=limit,
     )
     if not articles:
@@ -157,6 +197,8 @@ def sync_articles(
     total_skipped = 0
     total_missing = 0
     total_failed = 0
+    eligible_dates = set()
+    failed_dates = set()
 
     for i, article in enumerate(articles, 1):
         title = article.get("title", "")
@@ -171,11 +213,13 @@ def sync_articles(
             total_failed += 1
             continue
 
+        eligible_dates.add(date_str)
         try:
             duplicate = find_duplicate(article, indexes)
         except AmbiguousArticleMatch as exc:
             print(f"  [{i}/{len(articles)}] 身份待核对，未写入：{title[:40]}（{exc}）")
             total_failed += 1
+            failed_dates.add(date_str)
             continue
         if duplicate and not update_existing:
             print(f"  [{i}/{len(articles)}] 已存在: {title[:40]}")
@@ -195,6 +239,7 @@ def sync_articles(
             if ok is False:
                 print(f"  [{i}/{len(articles)}] 更新失败: {title[:40]}")
                 total_failed += 1
+                failed_dates.add(date_str)
             else:
                 add_to_indexes(article, duplicate["id"], indexes)
                 print(f"  [{i}/{len(articles)}] 更新成功: {title[:40]}")
@@ -217,9 +262,16 @@ def sync_articles(
             else:
                 print(f"  [{i}/{len(articles)}] 上传失败: {title[:40]}")
                 total_failed += 1
+                failed_dates.add(date_str)
 
         if delay:
             time.sleep(delay)
+
+    synced_days = []
+    if not dry_run and not existing_only and limit is None:
+        synced_days = sorted(eligible_dates - failed_dates)
+        for day in synced_days:
+            mark_date_synced(day)
 
     print(f"\n{'='*60}")
     print("  Notion 同步完成")
@@ -230,6 +282,8 @@ def sync_articles(
         print(f"     Notion 未找到: {total_missing} 篇")
     if total_failed:
         print(f"     失败: {total_failed} 篇")
+    if synced_days:
+        print(f"     日历状态已标绿: {len(synced_days)} 天")
     print(f"{'='*60}\n")
 
 
@@ -239,6 +293,8 @@ def main():
     parser.add_argument("--all", action="store_true", help="同步核心库中的全部文章")
     parser.add_argument("--start", help="开始日期 YYYY-MM-DD")
     parser.add_argument("--end", help="结束日期 YYYY-MM-DD")
+    parser.add_argument("--tiers", default="A,B", help="要同步的分级档位，默认 A,B（只同步必读与备查档）")
+    parser.add_argument("--all-tiers", action="store_true", help="同步全部 A/B/C 三档文章")
     parser.add_argument("--from-raw", action="store_true", help="强制读取旧 data/raw JSON")
     parser.add_argument("--update-existing", action="store_true", help="遇到已存在文章时更新 Notion 页面")
     parser.add_argument("--metadata-only", action="store_true", help="只更新 Notion 属性，不改页面正文")
@@ -254,6 +310,10 @@ def main():
         parser.error("--all 只用于核心库，不可与指定日期或 --from-raw 混用")
     if args.limit is not None and args.limit < 1:
         parser.error("--limit 必须是正整数（文章篇数）")
+    try:
+        tiers = None if args.all_tiers else parse_tiers_arg(args.tiers)
+    except ValueError as exc:
+        parser.error(str(exc))
     for value in [*args.dates, args.start, args.end]:
         if value is not None:
             try:
@@ -276,6 +336,7 @@ def main():
         existing_only=args.existing_only,
         start_date=start_date,
         end_date=end_date,
+        tiers=tiers,
         limit=args.limit,
         delay=args.delay,
         dry_run=args.dry_run,

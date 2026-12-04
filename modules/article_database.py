@@ -20,6 +20,7 @@ from modules.article_identity import (
     content_hash,
     normalize_date,
 )
+from modules.article_tiering import evaluate_articles_batch, init_tier_schema
 
 
 DEFAULT_DB_PATH = os.path.join("data", "core", "articles.sqlite")
@@ -144,6 +145,7 @@ class ArticleStore:
         cur.execute("CREATE INDEX IF NOT EXISTS idx_articles_section ON articles(section_name)")
         cur.execute("CREATE INDEX IF NOT EXISTS idx_articles_url ON articles(source_url)")
         cur.execute("CREATE INDEX IF NOT EXISTS idx_chunks_article ON article_chunks(article_id)")
+        cur.execute("CREATE INDEX IF NOT EXISTS idx_article_tags_tag ON article_tags(tag)")
 
         try:
             cur.execute(
@@ -163,6 +165,7 @@ class ArticleStore:
             # 某些 SQLite 构建可能不带 FTS5；核心库仍然可用，搜索会退回 LIKE。
             pass
 
+        init_tier_schema(self.conn)
         cur.execute(
             "INSERT OR REPLACE INTO schema_info(key, value) VALUES (?, ?)",
             ("schema_version", str(SCHEMA_VERSION)),
@@ -364,6 +367,7 @@ class ArticleStore:
         start_date: Optional[str] = None,
         end_date: Optional[str] = None,
         category: Optional[str] = None,
+        tiers: Optional[Sequence[str]] = None,
         limit: Optional[int] = None,
     ) -> List[Dict]:
         where = []
@@ -372,27 +376,56 @@ class ArticleStore:
         if dates:
             normalized_dates = [normalize_date(d) for d in dates]
             placeholders = ",".join("?" for _ in normalized_dates)
-            where.append(f"date IN ({placeholders})")
+            where.append(f"a.date IN ({placeholders})")
             params.extend(normalized_dates)
         if start_date:
-            where.append("date >= ?")
+            where.append("a.date >= ?")
             params.append(normalize_date(start_date))
         if end_date:
-            where.append("date <= ?")
+            where.append("a.date <= ?")
             params.append(normalize_date(end_date))
         if category:
-            where.append("category = ?")
+            where.append("a.category = ?")
             params.append(category)
 
-        sql = "SELECT * FROM articles"
+        has_tiers = bool(
+            self.conn.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='article_tiers'"
+            ).fetchone()
+        )
+        if has_tiers:
+            sql = (
+                "SELECT a.*, COALESCE(t.manual_override, t.tier) AS tier, "
+                "t.score AS tier_score, t.reason AS tier_reason "
+                "FROM articles a LEFT JOIN article_tiers t ON t.article_id = a.article_id"
+            )
+        else:
+            sql = "SELECT a.* FROM articles a"
+
         if where:
             sql += " WHERE " + " AND ".join(where)
-        sql += " ORDER BY date, section_no, title"
-        if limit:
+        sql += " ORDER BY a.date, a.section_no, a.title"
+        if limit and not tiers:
             sql += " LIMIT ?"
             params.append(limit)
 
-        return [row_to_article(row) for row in self.conn.execute(sql, params).fetchall()]
+        items = [row_to_article(row) for row in self.conn.execute(sql, params).fetchall()]
+        if not tiers:
+            return items
+
+        allowed = {str(t).strip().upper() for t in tiers if str(t).strip()}
+        unscored_dates = {item["date"] for item in items if not item.get("tier")}
+        if unscored_dates:
+            for dt in unscored_dates:
+                day_batch = [item for item in items if item["date"] == dt]
+                for art, res in evaluate_articles_batch(day_batch):
+                    if not art.get("tier"):
+                        art["tier"] = res["tier"]
+                        art["tier_score"] = res["score"]
+                        art["tier_reason"] = res["reason"]
+
+        filtered = [item for item in items if item.get("tier") in allowed]
+        return filtered[:limit] if limit else filtered
 
     def search(self, query: str, limit: int = 20) -> List[Dict]:
         query = (query or "").strip()

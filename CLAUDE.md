@@ -8,6 +8,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 完整项目规则见 `AGENTS.md`，commit 规范见 `COMMIT_GUIDE.md`，项目档案见 `PROJECT_PROFILE.md`。
 
+公众号草稿只在老师的 Mac 上走 `wechat-python` 固定出口。凡是微信接口操作，先按 [公众号固定出口草稿同步](docs/wechat-fixed-ip-draft-sync.md) 验证出口，再预检、查重、创建草稿和读回。云端 Claude 交回 Mac 执行。
+
 ## 数据分层架构
 
 项目核心是六层数据结构，每层服务不同用途：
@@ -16,8 +18,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **core** (`data/core/`)：SQLite 核心库，稳定 `article_id` 作为唯一标识，服务机器检索和 Notion 同步
 - **vault** (`data/vault/`)：Obsidian 阅读视图，按日期/版面/专题组织，适合人工浏览和教研标注
 - **analysis** (`data/analysis/`)：教研复盘、选题拆解、跨平台出品包
-- **articles** (`data/articles/人民日报系列/`、`data/articles/热点系列/`、`data/articles/申论方法系列/`)：三类公众号成品稿入口，已发表文章进入对应往期目录
-- **exports** (`data/exports/`)：JSON/CSV/Notion 导出产物，可重新生成
+- **articles** (`data/articles/人民日报系列/`、`data/articles/热点系列/`、`data/articles/申论方法系列/`)：三类公众号成品稿入口，已发表文章进入对应往期目录，润色版取代的旧原稿留档在 `data/articles/原稿归档/`
+- **xiaohongshu & media** (`data/xiaohongshu/`、`media/`)：小红书卡片脚本与本地多媒体资产库（真实媒体文件走网盘同步，Git 只留 `media/_index.md`）
+- **专题资料库** (`data/gov_policy/`、`data/peopleapp_opinion/`、`data/hotspot_teaching/`、`data/data_analysis/`、`data/source/`)：国务院政策原文库、APP 评论热点库、热点教学日报、自媒体运营数据与外部参考资料
+- **exports** (`data/exports/`)：JSON/CSV/Notion/Word 导入包等导出产物，可重新生成
 
 数据流向：`main.py` 抓取 → `raw` → `modules/processor.py` 文本清洗 → `core`（SQLite 入库）+ `vault`（Obsidian 视图）→ `exports`/Notion。`articles` 成稿是写稿工作流的产物，不在抓取管线内。
 
@@ -34,15 +38,17 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `crawler.py` | 人民日报网页版爬虫，含反爬机制 |
 | `parser.py` | HTML 内容解析，提取标题、正文、版面信息 |
 | `processor.py` | 文本清洗、关键词提取与分类（不直接写各数据层，入库和视图由 article_database / markdown_writer 完成） |
-| `article_database.py` | SQLite 核心库读写（`articles.sqlite`），FTS5 全文检索 |
+| `article_database.py` | SQLite 核心库读写（`articles.sqlite`），FTS5 全文检索与分级联查 |
+| `article_tiering.py` | 人民日报文章 A/B/C 三档自动评分与人工调档（Notion 默认仅同步 A/B 档） |
 | `article_identity.py` | 稳定文章 ID 生成和管理，去重判断的核心 |
-| `notion.py` | Notion API 同步，通过 `Article ID` 字段保持一致性 |
+| `notion.py` / `notion_index.py` | Notion API 同步与页面索引去重，通过 `Article ID` 字段保持一致性 |
+| `editorial_console_ui.py` | 公考教研总控台前端界面模板 |
 | `markdown_writer.py` | 生成 Obsidian 阅读视图 Markdown |
 | `exporter.py` | 导出 JSON/CSV 等格式 |
-| `analyzer.py` | 旧 api/ 专用的趋势分析，未接入主流程（疑似死代码，待确认清理） |
+| `analyzer.py` | 旧 api/ 与补充统计辅助分析 |
 | `series_detector.py` | 系列文章检测 |
 | `date_selector.py` / `web_selector.py` | 日期和版面选择工具 |
-| `cache.py` | 缓存（当前零引用，待确认清理） |
+| `cache.py` | 本地缓存工具（供微信公众号接口缓存使用） |
 | `checkpoint.py` | 抓取断点续传（`data/checkpoints/` 运行时自动创建） |
 | `security.py` | zip 备份与配置加密（当前零引用，名实不符，待确认清理） |
 | `utils.py` | 配置加载、日志、目录工具 |
@@ -70,8 +76,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `hotspot_magazine.py` | 根目录启动入口，打开本地 APP 评论热点选题工作台（`http://127.0.0.1:8766`） |
 | `scripts/build_hotspot_magazine_site.py` | 把 APP 评论热点库生成成可托管的只读网页快照 |
 | `scripts/sync_hotspot_magazine_to_miaoda.py` | 覆盖发布妙搭“APP 评论热点选题工作台”，保持访问地址不变 |
-| `sync_to_notion.py` | 同步指定日期文章到 Notion |
-| `notion_maintenance.py` | Notion 重复页归档和缺失文章补齐（`--dry-run` 预览） |
+| `sync_to_notion.py` | 同步指定日期文章到 Notion（默认仅同步 A、B 档，加 `--all-tiers` 同步全量） |
+| `notion_maintenance.py` | Notion 重复页归档和缺失文章补齐（`--dry-run` 预览，默认按 A/B 档对账） |
+| `collect_people_daily_issue.py` / `curate_people_daily.py` | 每日人民日报正式版串行采集入库与 A/B/C 三档精选清单生成 |
+| `collect_gov_policies.py` | 中国政府网国务院最新政策低频合规采集 |
+| `writing_workflow.py` / `sync_dual_drafts.py` / `publish_wechat_draft.py` | 公众号（`zen-whitespace` 小米橙）与今日头条（Word 文档导入）双平台草稿工作流 |
+| `check_public_wording.py` | 公开成品高风险用语与绝对化宣传语安全预检 |
+| `console.py` / `serve_editorial_console.py` | 公考教研总控台网页（默认 `http://127.0.0.1:8780`） |
 | `import_material_assets.py` | 导入教研素材数据 |
 | `cleanup_local_data.py` | ⚠️ 危险：按日期范围真实删除 raw/vault 数据的一次性历史脚本，必须显式传 `--keep-start/--keep-end --confirm-delete` 才执行；不是日常缓存清理工具 |
 | `migrate_sync_status.py` / `rebuild_sync_status.py` | 已退役，调用只提示并退出。不能从本地下载推断远端同步成功；对账使用 `notion_maintenance.py --dry-run` |

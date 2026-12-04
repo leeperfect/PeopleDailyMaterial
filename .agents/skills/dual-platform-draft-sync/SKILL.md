@@ -10,8 +10,8 @@ description: 将已经在 Obsidian 成稿中插入本地图片的文章，登记
 ## 入口判断
 
 - 用户说“Obsidian 图片已插好”“图片我配好了”：先运行 `confirm-inline-figures`，再同步双平台。
-- 状态已经是 `figures_confirmed`：直接运行 `sync-dual`。
-- Markdown 中没有本地图片：停止并说明缺图，不创建无图草稿。
+- 状态已经是 `figures_confirmed`：按下面第 4–7 步校验排版和固定出口后同步。
+- Markdown 中没有本地图片：默认停止并说明缺图；仅当正文确属无图体裁（如部分热点文章）且老师明确同意时，才使用 `--no-figures` 豁免。
 - 未给文章路径时，可按文章编号或当前工作流状态定位；出现多个可靠候选时请用户选择，不猜测。
 
 完整操作方案见项目文档 [双平台草稿同步操作方案](../../../docs/dual-platform-draft-sync.md)。控制今日头条页面前，还要读取 [浏览器执行检查表](references/browser-checklist.md)。
@@ -27,22 +27,23 @@ description: 将已经在 Obsidian 成稿中插入本地图片的文章，登记
 
 3. 用 `status` 确认二润、重点加粗、配图清单和人工确认均通过。
 4. **显式调用 `$gzh-design`**，指定 zen-whitespace「留白禅意风」，按 `docs/visual-spec-zen-whitespace-fresh.md` 换色为小米橙（#4A5D52→#FF6900、锚点加粗 #E65100、#B5C8BC→#FFCAB3，文件名带 -orange），不再询问主题。必须完整读取该 Skill 的 `theme-index.md`、`theme-zen-whitespace.md` 和 `common-components.md`，按组件库生成纯 `<section>…</section>` 正文 HTML；不得改写或遗漏正文、图片、金句集合和参考文章。
-5. 对公众号产物执行双关校验：组件库检查必须为 0 ERROR；最终 HTML 必须为 0 ERROR、0 WARNING：
+5. 对公众号产物执行双关校验（Skill 路径支持 `~/.agents/skills/gzh-design` 或 `~/.codex/skills/gzh-design`）：组件库检查必须为 0 ERROR；最终 HTML 必须为 0 ERROR、0 WARNING：
 
    ```bash
-   python3 ~/.codex/skills/gzh-design/scripts/component_lint.py ~/.codex/skills/gzh-design
-   python3 ~/.codex/skills/gzh-design/scripts/validate_gzh_html.py "<已校验正文HTML>"
+   python3 ~/.agents/skills/gzh-design/scripts/component_lint.py ~/.agents/skills/gzh-design
+   python3 ~/.agents/skills/gzh-design/scripts/validate_gzh_html.py "<已校验正文HTML>"
    ```
 
-6. 使用已校验 HTML 执行：
+6. 先按 [公众号固定出口草稿同步](../../../docs/wechat-fixed-ip-draft-sync.md) 执行 `wechat-python --check`、微信预检和远端草稿箱查重。通过后从项目根目录执行：
 
    ```bash
-   python3 scripts/writing_workflow.py sync-dual "<文章路径>" \
+   wechat_runner="/Users/pf.macbookpro/Library/Application Support/WechatFixedIP/wechat-python"
+   "$wechat_runner" "$PWD/scripts/writing_workflow.py" sync-dual "<文章路径>" \
      --wechat-html "<已校验正文HTML>"
    ```
 
-   该命令只创建公众号草稿；同时生成今日头条导入用 `.docx` 和浏览器交接记录。公众号不得回退到 doocs/md 作为默认排版。
-7. 保留公众号创建成功的 `media_id`。一个平台失败时，只重试失败平台。
+   该命令只创建公众号草稿，同时生成今日头条导入用 `.docx` 和浏览器交接记录。出口检查失败即停止微信请求。
+7. 通过固定出口按 `media_id` 读回公众号草稿，核对标题、文字、正文配图顺序和封面。一个平台失败时，只重试失败平台，公众号重试前先查重。
 8. 在已登录 Chrome 中打开**新的空白头条编辑页**，点击“文档导入”，选择交接记录中的 `docx_path`。标题单独填入标题栏，不把 Markdown H1 导入正文。
 9. 等待导入完成，核对标题、章节、加粗、列表、参考文章和正文图片数量；应用固定封面及选项，只保存草稿。
 10. 页面显示“草稿已保存”并刷新复核后，运行 `mark-toutiao-saved`，分别报告两个平台结果。

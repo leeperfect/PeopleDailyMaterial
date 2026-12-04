@@ -25,7 +25,7 @@
 
 在 CNB 个人设置中创建仅能向上述仓库写入代码的访问令牌。当前令牌名称为 `GitHub Actions - PeopleDailyMaterial 镜像`，资源范围仅限 `PerfectAcademy.Pro/PeopleDailyMaterial`，只有 `repo-code` 读写权限，不具备仓库删除、设置、Issue、PR、组织或制品权限。
 
-当前令牌于 2026 年 11 月 18 日 23:59:59 过期。到期前应在 CNB 重新生成同等最小权限令牌，并通过 GitHub 的 `CNB_TOKEN` 编辑入口替换；旧令牌确认不再使用后再撤销。不要把令牌写入本地文件、聊天、提交记录或工作流正文。
+初始令牌曾设到期日为 2026 年 11 月 18 日 23:59:59；令牌到期前后均应在 CNB 重新生成同等最小权限令牌，并通过 GitHub 的 `CNB_TOKEN` 编辑入口替换，旧令牌确认不再使用后再撤销。不要把令牌写入本地文件、聊天、提交记录或工作流正文。
 
 ### 3. 把令牌保存到 GitHub Actions Secret
 
@@ -50,7 +50,7 @@ git commit
 git push origin <当前分支>
 ```
 
-GitHub push 成功后，CNB 同步在云端异步执行，不增加本地 Git 操作的等待时间。工作流监听所有分支和标签推送，并按 GitHub 状态强制刷新 CNB 镜像。
+GitHub push 成功后，CNB 同步在云端异步执行，不增加本地 Git 操作的等待时间。工作流监听所有分支和标签推送，以非强制推送（`PLUGIN_FORCE="false"`）方式增量同步 CNB 镜像，避免误覆盖意外分叉。
 
 ## 本地应急通道
 
@@ -90,7 +90,7 @@ git ls-remote --tags cnb
 
 1. `Authentication failed`：检查 GitHub 的 `CNB_TOKEN` 是否存在、过期，以及 CNB 令牌是否有目标仓库写权限。
 2. `Repository not found`：检查 CNB 仓库是否已创建，组织和仓库名大小写是否与工作流一致。
-3. `non-fast-forward`：说明 CNB 镜像被单独修改。确认 GitHub 内容正确后重新运行工作流；工作流的 `PLUGIN_FORCE=true` 会以 GitHub 为准覆盖分叉。
+3. `non-fast-forward`：说明 CNB 镜像被单独修改或历史重写。当前工作流已设置 `PLUGIN_FORCE="false"` 防止静默覆盖分叉；请先核实分叉原因，确认以 GitHub 为准后再人工处理。
 4. 标签缺失：检查日志中的 tag push；当前工作流已设置 `PLUGIN_PUSH_TAGS=true`。
 5. 同步任务拥堵：同一时间只运行一个镜像任务，后续 push 会排队，最终以较新的 GitHub 状态为准。
 6. Git LFS 文件缺失：普通 Git 同步不等于 LFS 对象迁移。需要在 CNB 单独启用 LFS，并增加 LFS 对象同步与验证。

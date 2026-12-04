@@ -176,7 +176,7 @@ def title_from_article(article_path: Path, metadata: dict[str, Any], body: str) 
     if match:
         return match.group(1).strip()
     name = article_path.stem.replace("【R】", "")
-    return re.sub(r"^(?:热点)?\d+-", "", name).strip()
+    return re.sub(r"^(?:热点|方法|[\u4e00-\u9fff]+冲刺)?\d+-", "", name).strip()
 
 
 def digest_from_article(metadata: dict[str, Any], body: str, limit: int = 120) -> str:

@@ -97,16 +97,32 @@ def ensure_content_idea_schema(conn: sqlite3.Connection) -> None:
         """
     )
     columns = {row["name"] for row in conn.execute("PRAGMA table_info(content_ideas)")}
+    dirty = False
     if "priority" not in columns:
         conn.execute("ALTER TABLE content_ideas ADD COLUMN priority TEXT NOT NULL DEFAULT 'B'")
         conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status IN ('优先', '已完成')")
         conn.execute("UPDATE content_ideas SET priority = 'A' WHERE status = '进行中'")
         conn.execute("UPDATE content_ideas SET priority = 'C' WHERE status = '暂缓'")
-    conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status = '优先'")
-    conn.execute("UPDATE content_ideas SET status = '备选' WHERE status = '优先'")
-    conn.execute("UPDATE content_ideas SET status = '备选' WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')")
-    conn.execute("UPDATE content_ideas SET priority = 'B' WHERE priority NOT IN ('S', 'A', 'B', 'C')")
-    conn.commit()
+        dirty = True
+    needs_fix = conn.execute(
+        """
+        SELECT 1 FROM content_ideas
+        WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')
+           OR priority NOT IN ('S', 'A', 'B', 'C')
+        LIMIT 1
+        """
+    ).fetchone()
+    if needs_fix:
+        conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status = '优先'")
+        conn.execute("UPDATE content_ideas SET status = '备选' WHERE status = '优先'")
+        conn.execute("UPDATE content_ideas SET status = '备选' WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')")
+        conn.execute("UPDATE content_ideas SET priority = 'B' WHERE priority NOT IN ('S', 'A', 'B', 'C')")
+        dirty = True
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_content_ideas_status_priority_date ON content_ideas(status, priority, date DESC)"
+    )
+    if dirty:
+        conn.commit()
 
 
 def period_parts(date_text: str) -> Dict[str, str]:

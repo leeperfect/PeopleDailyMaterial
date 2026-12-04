@@ -22,6 +22,8 @@ sys.path.insert(0, PROJECT_ROOT)
 
 from modules.article_database import DEFAULT_DB_PATH, ArticleStore
 from modules.article_identity import normalize_date
+from modules.article_tiering import parse_tiers_arg
+from modules.date_selector import mark_date_synced
 from modules.notion import NotionAPI
 from modules.notion_index import AmbiguousArticleMatch, build_existing_indexes, find_duplicate
 from modules.utils import Config, setup_logger
@@ -51,6 +53,7 @@ def load_local_articles(
     dates: Optional[List[str]] = None,
     start_date: Optional[str] = None,
     end_date: Optional[str] = None,
+    tiers: Optional[Tuple[str, ...]] = ("A", "B"),
 ) -> List[Dict]:
     store = ArticleStore(os.path.join(PROJECT_ROOT, DEFAULT_DB_PATH), read_only=True)
     try:
@@ -58,6 +61,7 @@ def load_local_articles(
             dates=[normalize_date(d) for d in dates] if dates else None,
             start_date=normalize_date(start_date) if start_date else None,
             end_date=normalize_date(end_date) if end_date else None,
+            tiers=tiers,
         )
     finally:
         store.close()
@@ -240,9 +244,15 @@ def main():
     parser.add_argument("--date", action="append", help="Only maintain one date, format YYYY-MM-DD. Can be used more than once.")
     parser.add_argument("--start", help="Only maintain articles on or after this date, format YYYY-MM-DD.")
     parser.add_argument("--end", help="Only maintain articles on or before this date, format YYYY-MM-DD.")
+    parser.add_argument("--tiers", default="A,B", help="本地纳入对账/补齐的分级档位，默认 A,B")
+    parser.add_argument("--all-tiers", action="store_true", help="纳入全部 A/B/C 三档对账补齐")
     args = parser.parse_args()
     if args.limit is not None and args.limit < 1:
         parser.error("--limit 必须是正整数（整次维护的页数上限）")
+    try:
+        tiers = None if args.all_tiers else parse_tiers_arg(args.tiers)
+    except ValueError as exc:
+        parser.error(str(exc))
     dates = {normalize_date(d) for d in args.date or []}
     start, end = normalize_date(args.start), normalize_date(args.end)
     for value in [*dates, start, end]:
@@ -266,7 +276,7 @@ def main():
     notion_api = NotionAPI(config)
 
     pages = query_pages(notion_api)
-    articles = load_local_articles(dates=args.date, start_date=args.start, end_date=args.end)
+    articles = load_local_articles(dates=args.date, start_date=args.start, end_date=args.end, tiers=tiers)
     if args.date or args.start or args.end:
         scope = ", ".join(args.date or []) or f"{args.start or '最早'} ~ {args.end or '最新'}"
         print(f"本次只维护日期范围: {scope}")
@@ -304,6 +314,7 @@ def main():
     create_targets = refreshed_plan["missing_articles"][:None if args.limit is None else args.limit - attempts]
     created_count = 0
     failed_create = 0
+    failed_dates = {a.get("date") for a, _ in refreshed_plan["needs_review"] if a.get("date")}
     if args.create_missing:
         for index, article in enumerate(create_targets, 1):
             try:
@@ -313,8 +324,14 @@ def main():
                     print(f"  已新建 {index}/{len(create_targets)}: {article.get('title', '')[:50]}")
             except Exception as exc:
                 failed_create += 1
+                if article.get("date"):
+                    failed_dates.add(article["date"])
                 print(f"  新建失败: {article.get('date')} {article.get('title', '')[:50]} ({exc})")
             time.sleep(args.delay)
+        if args.limit is None:
+            eligible_dates = {a.get("date") for a in articles if a.get("date")}
+            for day in sorted(eligible_dates - failed_dates):
+                mark_date_synced(day)
 
     print("维护完成")
     print(f"  归档重复页: {archived_count}")

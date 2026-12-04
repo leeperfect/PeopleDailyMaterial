@@ -105,15 +105,30 @@ def ensure_schema(conn: sqlite3.Connection) -> None:
         """
     )
     columns = {row["name"] for row in conn.execute("PRAGMA table_info(content_ideas)")}
+    dirty = False
     if "priority" not in columns:
         conn.execute("ALTER TABLE content_ideas ADD COLUMN priority TEXT NOT NULL DEFAULT 'B'")
         conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status IN ('优先', '已完成')")
         conn.execute("UPDATE content_ideas SET priority = 'A' WHERE status = '进行中'")
         conn.execute("UPDATE content_ideas SET priority = 'C' WHERE status = '暂缓'")
-    conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status = '优先'")
-    conn.execute("UPDATE content_ideas SET status = '备选' WHERE status = '优先'")
-    conn.execute("UPDATE content_ideas SET status = '备选' WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')")
-    conn.execute("UPDATE content_ideas SET priority = 'B' WHERE priority NOT IN ('S', 'A', 'B', 'C')")
+        dirty = True
+    needs_fix = conn.execute(
+        """
+        SELECT 1 FROM content_ideas
+        WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')
+           OR priority NOT IN ('S', 'A', 'B', 'C')
+        LIMIT 1
+        """
+    ).fetchone()
+    if needs_fix:
+        conn.execute("UPDATE content_ideas SET priority = 'S' WHERE status = '优先'")
+        conn.execute("UPDATE content_ideas SET status = '备选' WHERE status = '优先'")
+        conn.execute("UPDATE content_ideas SET status = '备选' WHERE status NOT IN ('备选', '进行中', '已完成', '暂缓')")
+        conn.execute("UPDATE content_ideas SET priority = 'B' WHERE priority NOT IN ('S', 'A', 'B', 'C')")
+        dirty = True
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_content_ideas_status_priority_date ON content_ideas(status, priority, date DESC)"
+    )
     conn.execute(
         f"""
         CREATE TABLE IF NOT EXISTS {NOTE_TABLE} (
@@ -124,19 +139,41 @@ def ensure_schema(conn: sqlite3.Connection) -> None:
         )
         """
     )
-    conn.commit()
+    if dirty:
+        conn.commit()
 
 
-def load_article_titles(asset_conn: sqlite3.Connection, article_db: Path) -> Dict[str, str]:
+def load_article_titles(
+    asset_conn: sqlite3.Connection,
+    article_db: Path,
+    referenced_ids: Optional[Iterable[str]] = None,
+) -> Dict[str, str]:
     titles: Dict[str, str] = {}
     for row in asset_conn.execute("SELECT article_id, title FROM article_analysis"):
         titles[row["article_id"]] = row["title"]
 
     if article_db.exists():
+        needed = (
+            sorted({aid for aid in referenced_ids if aid and aid not in titles})
+            if referenced_ids is not None
+            else None
+        )
+        if needed == []:
+            return titles
         article_conn = connect(article_db)
         try:
-            for row in article_conn.execute("SELECT article_id, title FROM articles"):
-                titles.setdefault(row["article_id"], row["title"])
+            if needed is not None:
+                for start_idx in range(0, len(needed), 400):
+                    batch = needed[start_idx : start_idx + 400]
+                    placeholders = ",".join("?" for _ in batch)
+                    for row in article_conn.execute(
+                        f"SELECT article_id, title FROM articles WHERE article_id IN ({placeholders})",
+                        batch,
+                    ):
+                        titles.setdefault(row["article_id"], row["title"])
+            else:
+                for row in article_conn.execute("SELECT article_id, title FROM articles"):
+                    titles.setdefault(row["article_id"], row["title"])
         finally:
             article_conn.close()
     return titles
@@ -339,8 +376,10 @@ def main() -> None:
 
     conn = connect(db_path)
     try:
-        article_titles = load_article_titles(conn, Path(args.article_db))
-        records = [idea_record(row, article_titles) for row in fetch_ideas(conn, args.start, args.end)]
+        rows = fetch_ideas(conn, args.start, args.end)
+        ref_ids = [aid for row in rows for aid in json_list(row["support_article_ids_json"])]
+        article_titles = load_article_titles(conn, Path(args.article_db), referenced_ids=ref_ids)
+        records = [idea_record(row, article_titles) for row in rows]
     finally:
         conn.close()
 

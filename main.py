@@ -34,6 +34,7 @@ from modules.date_selector import mark_date_synced
 from modules.checkpoint import Checkpoint
 from modules.article_database import ArticleStore
 from modules.article_identity import build_article_id
+from modules.article_tiering import evaluate_articles_batch, upsert_article_tiers
 from modules.notion_index import AmbiguousArticleMatch, build_existing_indexes, find_duplicate, add_to_indexes
 
 
@@ -61,11 +62,11 @@ class PeopleDailyMaterialSystem:
         self.series_detector = SeriesDetector()
         self.article_store = ArticleStore()
     
-    def crawl_single_date(self, date: datetime, auto_select: bool = False):
+    def crawl_single_date(self, date: datetime, auto_select: bool = False, tiers: Optional[List[str]] = None):
         """单日与跨日共用落盘、续传和同步判定。"""
-        return self.crawl_date_range(date, date, auto_select=auto_select)
+        return self.crawl_date_range(date, date, auto_select=auto_select, tiers=tiers)
 
-    def crawl_date_range(self, start_date: datetime, end_date: datetime, auto_select: bool = False, sync_after_download: bool = True):
+    def crawl_date_range(self, start_date: datetime, end_date: datetime, auto_select: bool = False, sync_after_download: bool = True, tiers: Optional[List[str]] = None):
         """抓取日期范围内的文章（多日合并展示，一次性选择）
 
         Args:
@@ -299,18 +300,43 @@ class PeopleDailyMaterialSystem:
 
         # ====== 第四步：统一同步到 Notion ======
         if sync_after_download and processed_articles:
+            allowed_tiers = {t.strip().upper() for t in tiers if t and t.strip()} if tiers else None
             print(f"\n{'='*60}")
-            print(f"  ☁️ 开始同步到 Notion...")
+            tier_label = f"仅 {' / '.join(sorted(allowed_tiers))} 档" if allowed_tiers else "已选文章"
+            print(f"  ☁️ 开始同步到 Notion（{tier_label}）...")
             print(f"{'='*60}\n")
 
+            tier_by_id = {}
+            if allowed_tiers:
+                by_day = defaultdict(list)
+                for art in processed_articles:
+                    by_day[art.get('date', '')].append(art)
+                for _, day_batch in by_day.items():
+                    for art, res in evaluate_articles_batch(day_batch):
+                        aid = art.get('article_id') or build_article_id(art)
+                        tier_by_id[aid] = res['tier']
+                if tier_by_id:
+                    placeholders = ','.join('?' for _ in tier_by_id)
+                    for row in self.article_store.conn.execute(
+                        f"SELECT article_id, COALESCE(manual_override, tier) FROM article_tiers WHERE article_id IN ({placeholders})",
+                        list(tier_by_id.keys()),
+                    ):
+                        if row[1]:
+                            tier_by_id[row[0]] = row[1]
+
             indexes = build_existing_indexes(self.notion_api.get_existing_articles())
-            sync_count = skip_count = failed_count = 0
+            sync_count = skip_count = failed_count = tier_filtered_count = 0
             eligible_dates = set()
             for article in processed_articles:
                 if not article.get('title') or article['title'] == '广告':
                     continue
                 day = article['date']
                 eligible_dates.add(day)
+                if allowed_tiers:
+                    aid = article.get('article_id') or build_article_id(article)
+                    if tier_by_id.get(aid, 'B') not in allowed_tiers:
+                        tier_filtered_count += 1
+                        continue
                 try:
                     duplicate = find_duplicate(article, indexes)
                 except AmbiguousArticleMatch as error:
@@ -332,7 +358,8 @@ class PeopleDailyMaterialSystem:
                     failed_count += 1
             for day in sorted(eligible_dates - failed_dates):
                 mark_date_synced(day)
-            print(f"  ☁️ Notion：新增 {sync_count} 篇，已有 {skip_count} 篇，失败 {failed_count} 篇")
+            extra_msg = f"，C 档跳过 {tier_filtered_count} 篇" if tier_filtered_count else ""
+            print(f"  ☁️ Notion：新增 {sync_count} 篇，已有 {skip_count} 篇，失败 {failed_count} 篇{extra_msg}")
 
         if not failed_dates:
             checkpoint.finish()
@@ -375,6 +402,10 @@ class PeopleDailyMaterialSystem:
         if not safe_json_dump(processed, processed_file):
             raise OSError(f'兼容资料保存失败：{processed_file}')
         self.article_store.upsert_articles(articles)
+        upsert_article_tiers(
+            self.article_store.conn,
+            [self.article_store.normalize_article(r) for r in records],
+        )
 
     def export_articles(self, articles: List[Dict], start_date: datetime, end_date: Optional[datetime] = None):
         """导出文章"""
@@ -449,8 +480,11 @@ def main():
                         help='导出数据（现已默认执行，此参数仅为兼容保留）')
     parser.add_argument('--all', action='store_true',
                         help='自动选择所有可用文章，跳过文章选择界面')
+    parser.add_argument('--all-tiers', action='store_true',
+                        help='同步全部 A/B/C 三档文章到 Notion（默认只同步 A/B 档）')
     
     args = parser.parse_args()
+    cli_tiers = None if args.all_tiers else (['A', 'B'] if args.all else None)
     
     # 初始化系统
     system = PeopleDailyMaterialSystem()
@@ -467,7 +501,7 @@ def main():
                     sys.exit(1)
                 if start_date > end_date:
                     parser.error("结束日期不能早于开始日期")
-                system.crawl_date_range(start_date, end_date, auto_select=args.all)
+                system.crawl_date_range(start_date, end_date, auto_select=args.all, tiers=cli_tiers)
             elif args.date:
                 # 命令行直接指定了单个日期
                 try:
@@ -475,7 +509,7 @@ def main():
                 except ValueError:
                     logging.error("日期格式错误，请使用 YYYY-MM-DD 格式")
                     sys.exit(1)
-                system.crawl_single_date(date, auto_select=args.all)
+                system.crawl_single_date(date, auto_select=args.all, tiers=cli_tiers)
             else:
                 # ====== 默认模式：弹出日期选择界面 ======
                 from modules.date_selector import DateSelector
@@ -495,11 +529,11 @@ def main():
                 if end_date and end_date != start_date:
                     # 用户选择了日期范围
                     print(f"\n  📅 已选择日期范围: {start_date.strftime('%Y-%m-%d')} ~ {end_date.strftime('%Y-%m-%d')}")
-                    system.crawl_date_range(start_date, end_date, auto_select=args.all)
+                    system.crawl_date_range(start_date, end_date, auto_select=args.all, tiers=cli_tiers)
                 else:
                     # 用户选择了单个日期
                     print(f"\n  📅 已选择日期: {start_date.strftime('%Y-%m-%d')}")
-                    system.crawl_single_date(start_date, auto_select=args.all)
+                    system.crawl_single_date(start_date, auto_select=args.all, tiers=cli_tiers)
     finally:
         # 确保关闭浏览器
         system.crawler.close()

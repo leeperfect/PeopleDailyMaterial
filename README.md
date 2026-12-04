@@ -203,16 +203,15 @@ http://127.0.0.1:8765
 
 ```text
 写稿
-把这篇文章写完并送去二润。
 我在得到改好了，拉回。
+Obsidian 图片已插好，同步双平台草稿。
 预览一下公众号排版。
-打开完整排版编辑器。
 同步到公众号草稿箱。
 ```
 
-固定作者为 `LeePerfect`。在成稿 YAML 的 `wechat_cover` 写入本篇 PNG/JPEG 封面的项目相对路径，草稿优先使用该图；未指定时，人民日报和热点系列分别使用已有固定头图。申论方法系列没有默认头图，未指定则停止，不借用其他系列的图。第一次使用公众号接口时，Codex会逐步引导配置 AppID、AppSecret 和 IP 白名单；密钥只保存在被 Git 忽略的 `.env`。
+固定作者为 `LeePerfect`。在成稿 YAML 的 `wechat_cover` 写入本篇 PNG/JPEG 封面的项目相对路径，草稿优先使用该图；未指定时，人民日报和热点系列分别使用已有固定头图。申论方法系列须配置本篇封面。首次缺少凭据时，使用本地配置页录入 AppID 和 AppSecret，密钥只保存在被 Git 忽略的 `.env`。
 
-完整说明见 [docs/writing-workflow.md](docs/writing-workflow.md) 与 [docs/dual-platform-draft-sync.md](docs/dual-platform-draft-sync.md)（以 AGENTS.md 现行规则为准）。
+公众号接口在老师的 Mac 上统一通过 `wechat-python` 走腾讯云固定白名单出口。先验证出口，再做预检、查重、建稿和读回，详见 [公众号固定出口草稿同步](docs/wechat-fixed-ip-draft-sync.md)。写作与双平台操作见 [公众号写作工作流](docs/writing-workflow.md) 和 [双平台草稿同步操作方案](docs/dual-platform-draft-sync.md)。
 
 如果要挑选人民日报 APP 评论库归并出的热点选题，运行：
 
