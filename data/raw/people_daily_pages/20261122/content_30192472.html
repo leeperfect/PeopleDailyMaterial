@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 苹果正在长成现代化大产业 </title>
+		<meta name="author" content='第004版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="287.163232,74.09357425,287.163232,30.926012749999998,287.163232,30.926012749999998,3.803488,30.926012749999998,3.803488,30.926012749999998,3.803488,74.09357425,3.803488,571.4869512500001,287.163232,571.4869512500001" shape="polygon" href="content_30192472.html"><Area coords="297.305864,30.926012749999998,396.196512,30.926012749999998,396.196512,300.240045,297.305864,300.240045" shape="polygon" href="content_30192473.html"><Area coords="297.305864,306.682966,396.196512,306.682966,396.196512,373.04503275,297.305864,373.04503275" shape="polygon" href="content_30192474.html"><Area coords="396.196512,401.39387825,396.196512,382.70941425000007,297.305864,382.70941425000007,297.305864,401.39387825,297.305864,452.93723475,396.196512,452.93723475" shape="polygon" href="content_30192475.html"><Area coords="396.830428,510.92350650000003,396.830428,491.59474924999995,396.830428,491.59474924999995,297.93978,491.59474924999995,297.93978,491.59474924999995,297.93978,510.92350650000003,297.93978,571.4869512500001,396.830428,571.4869512500001" shape="polygon" href="content_30192476.html"><Area coords="297.305864,458.7358625,396.196512,458.7358625,396.196512,481.9303735000001,297.305864,481.9303735000001" shape="polygon" href="content_30192477.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/22/32ff6b96-a517-4ecd-a72e-2d593b051e68.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第04版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192472.html"> 苹果正在长成现代化大产业 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192473.html">一卡跨百城  待遇同城享（奋进“十五五” 一线见闻）</a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192474.html"> 社保卡里的民生温度（编辑手记） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192475.html"> 第十四届中部博览会在郑州举行 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192476.html"> 袁彦鹏同志逝世 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192477.html"> 一版责编：许  诺  张帅祯  赵川博  二版责编：蒋雪婕  张安宇  陶宇彬  三版责编：吴  刚  姜  波  谢佳宁  四版责编：白之羽  韩春瑶  马志远 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月22日
+							Sun</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_05.html">05版：人文</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_06.html">06版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_07.html">07版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_08.html">08版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/22/node_04.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192473.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　初冬，黄土地，苹果园。涂白、剪枝、清园，果农攒下来年的甜。</p>
+  <p>　　沟沟峁峁，红彤彤的果子，装进气调库，坐上冷链车，高原香甜奔四方。</p>
+  <p>　　北纬35度至40度，联合国粮农组织认定的苹果最佳适生区。陕西、甘肃正处黄金带，海拔优、光照足、温差大、土层厚。</p>
+  <p>　　如此地利，为何直到延安时期，苹果才在黄土高坡扎下根？又为何迈进新时代，这颗红果果，挑上现代产业“金扁担”？</p>
+  <p>　　答案，藏在深情牵挂，写进战略擘画。</p>
+  <p>　　“努力把农业建成现代化大产业”，习近平总书记强调。2025年、2026年中央一号文件都提出：“因地制宜发展农业新质生产力”。</p>
+  <p>　　新时代以来，习近平总书记一次次走进黄土地，走进苹果园。</p>
+  <p>　　在陕西延安南沟村，感叹“这是最好的、最合适的产业，大有前途”；在甘肃天水南山花牛苹果基地，称赞“花牛苹果品牌更响亮了”；在陕西延安梁家河村，叮嘱乡亲们“一定要坚定地把苹果产业抓下去”。</p>
+  <p>　　牢记嘱托，陕甘两省1500万亩苹果园，年产约2400万吨苹果，产量全国近半，两省苹果全产业链产值超2000亿元。</p>
+  <p>　　今天，全球每2个苹果中，1个“中国产”。今天的陕甘地区，占据中国苹果“半壁江山”。</p>
+  <p>　　全面建设社会主义现代化国家，最艰巨最繁重的任务仍然在农村。</p>
+  <p>　　行走陕甘，打开新时代中国苹果产业图鉴，触摸农业现代化的中国密码。</p>
+  <p><strong>　　苹果的事，就是老百姓的事</strong></p>
+  <p>　　延安摆脱贫困，苹果当记首功。</p>
+  <p>　　“从精准扶贫到脱贫攻坚，延安的苹果种植面积占全国1/9，农民收入六成来自苹果。”延安市果业中心主任路树国算账，“一个农民，只要三亩果园，就可脱贫。”</p>
+  <p>　　路树国的办公室，正在杜甫川。</p>
+  <p>　　1940年，陕甘宁边区自然科学院，在杜甫川的光华农场试种苹果，播下产业火种。1947年，延安洛川县阿寺村农民李新安，从河南灵宝买回200株苹果苗，拉开种植序幕。</p>
+  <p>　　这株苗，大不易。市场跌宕引发过“刨树潮”，盲目扩张带来过“滞销慌”，几经起落，百姓难言苹果甜。</p>
+  <p>　　“共产党当家就是要为老百姓办事，把老百姓的事情办好。”</p>
+  <p>　　苹果的事，就是老百姓的事。</p>
+  <p>　　新时代，政策护航、科技赋能，这株小苗苗，长成跳出周期性波动规律的“金果果”。</p>
+  <p>　　“种苹果，我爷靠胆识，我爹凭经验，我呢？就信政策和技术！”</p>
+  <p>　　阿寺村遇见李新安的孙子李海民。这位“果三代”，自称“科一代”。</p>
+  <p>　　建智能气调库，施蚯蚓有机肥，推无支架矮化栽培，种不套袋“阳光苹果”……“果业局、村干部、农技员，好多人帮咱搞科技。”今天的李海民，陕西、山西流转2万亩土地，一门心思种苹果。</p>
+  <p>　　打赢脱贫攻坚战，“三农”工作重心历史性转移。</p>
+  <p>　　乡村全面振兴，苹果继续发力。</p>
+  <p>　　“甘小星”中央工厂，就在甘肃平凉静宁县工业园区。气泡清洗、精准切片、真空脆化、低温烘干，自动化生产线高速运转，一颗颗苹果，转眼间变成酥脆香甜的果片。</p>
+  <p>　　厂主王星，土生土长静宁人。靠种苹果，父母供他读完大学，走出大山。</p>
+  <p>　　自古“苦瘠甲天下”的陇中，咋就“靠”上了苹果？</p>
+  <p>　　换人不换目标，换届不换蓝图。1982年种下70亩探路，1988年将苹果确立为全县富民主导产业，静宁“四十年谋一果”，成就苹果种植规模第一大县，百万亩果园，年产125万吨鲜果。</p>
+  <p>　　“瑕疵果虽不到一成，也有近10万吨。”王星说，这些果子品质不输商品果，却往往忍痛甩卖。</p>
+  <p>　　静宁人，不甘心。2019年王星返乡创业，瞄准“农头工尾”，痛点变卖点。一吨瑕疵鲜果，收购价2000元，深加工成苹果脆、苹果脯、苹果面膜、苹果酵素，“身价超10万元！”</p>
+  <p>　　20万群众稳定增收，果品收入占农村居民可支配收入七成以上……而今的“静宁苹果”，区域公用品牌价值超181亿元，远销23个国家和地区。</p>
+  <p>　　这是“苹果好起来”的静宁故事。</p>
+  <p>　　陕西老牌农业出口企业华圣，从另一个角度，见证黄土地上一、二、三产关系的历史性变革。</p>
+  <p>　　“曾经，鲜果因属农产品，出口退税率只有5%。而瑕疵果加工果汁后，成了二产，退税率可达13%。”华圣集团董事长王魁记忆犹新。</p>
+  <p>　　历经20余年改革调整，鲜果出口退税率上调至9%。初级产品价值终被正视，鲜果出海，也能“论个卖”。</p>
+  <p>　　“一产不再低贱、不能低贱。小小退税率之变，背后是全社会‘三农’认识的时代跨越。”王魁感慨。</p>
+  <p>　　“三农”难，首先难在靠天吃饭。新时代，要把“老天”统筹起来。</p>
+  <p>　　习近平总书记强调，要研究如何解决好因灾减产、同果不同价、丰年难丰收等问题。</p>
+  <p>　　黄土高原奋力答题。</p>
+  <p>　　种苹果最怕“倒春寒”。延安市气象局高级工程师孙智辉领着团队扎进果园，研发出形似马灯的测温设备，果农起名“气象小哨兵”。</p>
+  <p>　　“低温监测误差，从5摄氏度压缩到0.5摄氏度。”</p>
+  <p>　　孙智辉演示，监测数据接入“苹安天气”小程序，预警信息实时直达农户手机。543套智能气象站遍布延安，2470个“气象小哨兵”精准上线，寒潮来袭，熏烟、喷水、覆膜……措施抢先落地，损失降至最低。</p>
+  <p>　　苹果花期气象指数保险，应运而生。</p>
+  <p>　　张军的50多亩果园，就在中央红军打响长征最后一战的地方——吴起县胜利山下。</p>
+  <p>　　去年5月，果园正值盛花期，半夜霜冻，花落一地。搁过去，只能认倒霉。这一回，保险顺利触发理赔，“只花408块钱，拿到1万多元理赔款！”</p>
+  <p>　　昔日，“红军打胜仗，人民是靠山”；今天，“中国式现代化，民生为大”。</p>
+  <p>　　两只手相握，一二三打通，有问题，就解题。</p>
+  <p>　　2022年10月26日，党的二十大闭幕不久，习近平总书记来到延安，走进安塞区南沟村的苹果园，亲手摘下一颗红苹果，由衷赞叹：“这就是农业现代化，你们找到了合适的产业发展方向。”</p>
+  <p>　　4年过去看陕甘，果业兴，果农富，果乡美。</p>
+  <p>　　陕西千阳县，年产苹果苗木3000万株，全国每10棵新矮砧苹果，就有7棵“千阳苗”；甘肃庄浪县，65万亩“梯田果园”，助果农人均增收7200元；天水麦积花牛苹果、榆林绥德山地苹果、平凉泾川早熟苹果，错位布局，各展所长……</p>
+  <p>　　南沟村村民赵永东，唱起自编的信天游：</p>
+  <p>　　“总书记的话儿记心间，咱果农光景实在甜；子孙后代往下传，幸福的生活是万万年。”</p>
+  <p><strong>　　因地制宜，红果果“长”出新质生产力</strong></p>
+  <p>　　“这是秦脆，这是秦霞，最适合黄土地……”</p>
+  <p>　　陕西洛川苹果试验示范站，初识马锋旺。布衣布鞋，皮肤黝黑，这位西北农林科技大学园艺学院原院长，活脱脱一果农。</p>
+  <p>　　开口才知分量重——13种“秦字号”，全装着“中国芯”！</p>
+  <p>　　农业现代化，种子是基础。然而，很长一段时间，我国苹果主栽品种依赖国外，日本红富士一度占到种植面积和产量的七成。</p>
+  <p>　　“中国果必须有‘中国芯’。”马锋旺和他的团队，把自己焊进黄土地。</p>
+  <p>　　种业有元气，产业才霸气。苹果育种动辄以10年计，上万杂交后代植株，方可撞见一个良种。潜心埋首，4000多种苹果种质资源，形成具有完全自主知识产权的基因库，搭建起高效育种技术体系，育种周期由此缩短30%。</p>
+  <p>　　11年持续选育，2016年“秦脆”通过陕西省审定，扎根黄土地，一种50万亩，成为“当家果”。</p>
+  <p>　　“做梦也想不到，苹果苗能安家！”</p>
+  <p>　　一路向北，毛乌素沙地南缘，榆林横山区赵石畔镇。86岁张炳贵承包的300亩沙地上，“秦脆”迎来盛果期。</p>
+  <p>　　良种良法，助陕西苹果种植带整体北进200公里。无数“沙窝窝”，变成“花果山”。</p>
+  <p>　　元气霸气，根在地气。</p>
+  <p>　　因地制宜，传统产业也能“长”出新质生产力。</p>
+  <p>　　从育种试验田放眼全产业链，世界果业发展格局正被中国人改写——</p>
+  <p>　　一株苗，见栽种之变。</p>
+  <p>　　静宁苹果良种苗木研发组培繁育科技中心，一行苹果苗，主枝拉横，分枝纵列，串串红果宛如番茄。“苹果种成西红柿，透气透光更充分。”中心负责人李健介绍。</p>
+  <p>　　一条线，见装备之变。</p>
+  <p>　　上世纪末，为进口一套选果设备，华圣集团耗资2000多万元。无奈中，委托国内企业江西绿萌试着研发。如今绿萌研制的农产品分选设备，出口40多国，一套智能选果线，300万元搞定。</p>
+  <p>　　一片林，见管理之变。</p>
+  <p>　　空中，无人机巡航，绿色防控；树上，防雹网轻笼，一键开合；林间，弥雾机旋转，喷洒农药；地上，除草机无人驾驶，自如穿梭……走进洛川县“未来果园”，就像观看科幻大片。科技赋能，古老农业、空间无限。</p>
+  <p>　　一组数据，勾勒出我国苹果产业“一降两升”向好曲线：种植面积稳中有降，总产量持续攀升，产业综合产值连年走高。</p>
+  <p>　　“这是产业逻辑的重塑。过去扩面积提产量，如今向科技要效益。”</p>
+  <p>　　从洛川的“苹果局长”“苹果县长”，一路干到延安苹果研究院副院长，张军旗是见证。2025年，洛川53万亩园子，摘下116.85万吨苹果，创造165亿元产值！</p>
+  <p>　　生产强了，服务跟上。</p>
+  <p>　　洛川县槐柏镇，果农刘云峰点开手机，一张延安地图，红点密密麻麻。</p>
+  <p>　　963个红点，对应华圣集团963个村级社会化服务站。洼里村，刘云峰是站长。</p>
+  <p>　　每月上旬，镇里集中培训。最新管护方法、防灾技巧、病害防治，“我学懂吃透，再讲给乡亲们听。”</p>
+  <p>　　别小瞧这一个个“末梢”。963个村级站、33个镇级站、13个县级总站，激活27万果农，浸润113万亩枝枝叶叶。</p>
+  <p>　　“有了‘苗木贷’，果园活水来！”</p>
+  <p>　　杜民子，洛川县堡子头村种植大户。前几年，老园老树，难倒老杜。</p>
+  <p>　　“改造果园吧，得买苗买设备，钱从哪儿来？”</p>
+  <p>　　中国农业银行洛川县支行送来“及时雨”。100万元“苗木贷”，让150亩果园焕然一新，“一亩多收近一倍。”</p>
+  <p>　　“新苗贷”“防雹贷”“果库贷”“果商贷”……在延安，30多种特色金融产品，促创新链产业链深度融合。</p>
+  <p>　　新质生产力的显著特点是创新，既包括技术和业态模式层面的创新，也包括管理和制度层面的创新。</p>
+  <p>　　新时代苹果产业图鉴，就是以全面深化改革推动高质量发展的生动注脚。</p>
+  <p><strong>　　创新粘土灵，先得懂农民</strong></p>
+  <p>　　“看上去一整片，全都是‘绺绺田’！”</p>
+  <p>　　陕西宜川县云岩镇北赤村，606亩连片果园，分属57户果农。镇党委书记杜云，没少发愁。</p>
+  <p>　　2023年，云岩镇计划大面积推广矮化密植苹果。一听小田并大田，没人响应。</p>
+  <p>　　“立足小农数量众多的基本农情，以家庭经营为基础，坚持统分结合，广泛开展面向小农的社会化服务，积极培育新型农业经营主体，形成中国特色的农业适度规模经营。”</p>
+  <p>　　习近平总书记在2022年中央农村工作会议上的这句话，点醒大家。</p>
+  <p>　　产业化、现代化，地是根本。土地权属不变、家庭经营不变，能否创新链接方式？</p>
+  <p>　　“我家四块地，还都不挨着，咋‘规模’哩？”村民崔永永家，情况最特殊。</p>
+  <p>　　“地是死的，树是活的，以株代亩。”杜云答。</p>
+  <p>　　“啥意思？”</p>
+  <p>　　杜云捡根树枝，地上画起图来：“挖倒田埂、打通地块，一亩地110棵树，该你多少树，一棵也不少；果树连成片，能进大机械。”</p>
+  <p>　　“以株代亩”落地，打破1108条地界，云岩镇“长”出全县最大的连片矮化密植种植区。</p>
+  <p>　　连片果园谁来管？村集体同步组织专业化社会化服务，施肥、喷药、除草、旋耕统一作业，按株托管，下地变下单。</p>
+  <p>　　杜云算账，光建园材料，一亩地省下1244元。群众得利，产业受益。</p>
+  <p>　　同样摸索“适度规模经营”，甘肃天水花牛镇果农武正全，有自个儿的理解。</p>
+  <p>　　武正全55岁，说话大嗓门，名气响当当。21年前，他流转60亩荒地，头一个把花牛苹果种上南山。</p>
+  <p>　　老武不满足。单打独斗，难成气候。</p>
+  <p>　　习近平总书记强调，“要鼓励全国各地因地制宜发展合作社，探索更多专业合作社发展的路子来。”</p>
+  <p>　　新时代，思想指路，政府引导。</p>
+  <p>　　武正全找来21户果农，成立南山苹果协会，两年后转型为新民苹果种植专业合作社，170多户果农抱团闯市场。</p>
+  <p>　　大家商定，63户成员作为决策层，3年一轮换。特别规定，种植百亩以上的大户，不进决策层。</p>
+  <p>　　“为啥？不该鼓励先进吗？”</p>
+  <p>　　武正全翻开《中华人民共和国农民专业合作社法》：“这里说得明白，合作社是互助性经济组织，成员地位一律平等。”</p>
+  <p>　　互助合作，最怕大户“一言堂”，小户溜边站。</p>
+  <p>　　“入社就为多挣钱，要让大家敢发言。”武正全说，心里话都摆上台面，各方利益才能兼顾好，人心才能聚一道。</p>
+  <p>　　符合实际最管用。土里长出的治理机制，让合作社优果率突破90%，花牛苹果越来越“牛”。</p>
+  <p>　　农企双赢，农民先赢。</p>
+  <p>　　王魁说起一段往事。为提高苹果质量，华圣集团1998年投入2000余万元，从海外引进2亿个专用果袋，却遭果农抵触。</p>
+  <p>　　改变打法，免费发放，果熟卖出溢价，适度抵扣成本。试新无负担，收益看得见，苹果套袋成陕西果业标配。</p>
+  <p>　　新时代，老标配遭遇升级版。</p>
+  <p>　　陕西咸阳长武县樊罗村，别家苹果都套袋，杜维玲的苹果敷“面膜”。</p>
+  <p>　　“一颗苹果套个袋两毛钱，一亩8000颗，1600元，还要搭进去十几个工。”杜维玲算起账来。换成“苹果面膜”呢？一亩地400元，弥雾机4分钟喷完。</p>
+  <p>　　“苹果面膜”学名“腐植酸免套袋膜剂”。2023年杨凌农高会上，杜维玲邂逅陕西科技大学研发的这项“黑科技”，顿时动了心。</p>
+  <p>　　营养、抗菌、防护，轻轻一喷齐活，还不影响果子光合。</p>
+  <p>　　“老乡们信不信？”王魁闻讯，赶去探个究竟。</p>
+  <p>　　“我试成了，大伙儿就信。”杜维玲答。</p>
+  <p>　　创新是底色，技术在迭代。和“三农”打了大半辈子交道的王魁，悟出一个理——</p>
+  <p>　　“农业、农村、农民紧紧相连。创新粘土灵，先得懂农民。”</p>
+  <p><strong>　　种苹果的是人，催红苹果的是精神</strong></p>
+  <p>　　农民丰收节，安塞南沟村，腰鼓响震天。</p>
+  <p>　　这里曾是“三难村”——“出行难、娶媳妇难、村干部干事难”。</p>
+  <p>　　2013年夏，五十年一遇大暴雨，冲毁大半窑洞。包村干部请回村里走出去的“能人”张润生。村干部带头，苦干10个月，39院100多间房奇迹般垒起。</p>
+  <p>　　一场大雨，让南沟人明白，解“三难”，关键在解“第三难”。</p>
+  <p>　　“住上新房子，不能还过老日子。”</p>
+  <p>　　2014年底村党组织换届，张润生全票当选村支书，把地块集中起来，筑水坝、搞滴灌、机械作业。</p>
+  <p>　　土地流转是道坎。村级会议开了49次，老支书一句话，打动大家：“大不了跟以前一样穷！”</p>
+  <p>　　最终除了两户，土地全部流转。栽下2100亩苹果树，全村汗往一处流。3年后，红果果，满枝头。</p>
+  <p>　　2017年底，南沟村人均纯收入突破万元。2018年3月，第一次集体分红6.2万元。</p>
+  <p>　　产业振兴是基础，组织振兴是保障。</p>
+  <p>　　党支部领着乡亲们再发力。撂荒地、沟洼地、滩涂地，流转给企业；采摘园、灯光秀、研学游，专业化运维。</p>
+  <p>　　赵永东呢？合作社拿分红，苹果园挣工资：“村子有发展，日子有奔头，干事就硬气！”</p>
+  <p>　　变化最大的，还是人。</p>
+  <p>　　全国统一大市场纵深推进，世代守着山头的果农，走出家门。</p>
+  <p>　　“给苹果修枝整形，半个月380亩，每天挣240元。”</p>
+  <p>　　王彦军，“金牌静宁果农”。今年，带着十几名“静宁果农”走进平凉市草峰塬苹果基地，当上技术指导。</p>
+  <p>　　如今，静宁县每年培训果农上万人次，累计评选金银铜牌“静宁果农”300人，评定农民技术职称1660人。“静宁果农”，成为远近闻名的“三产”品牌。</p>
+  <p>　　人是发展的目的，也是发展的主体。</p>
+  <p>　　把农业建成现代化大产业、使农村基本具备现代生活条件、让农民生活更加富裕美好，苹果大有可为。</p>
+  <p>　　投身这份“甜事业”，硬汉田积林想不到，果园成了他“哭得最多的地方”。</p>
+  <p>　　在外闯荡，做过商贸、搞过地产，2014年回到家乡静宁。起初卖苹果。收购100多万斤，兰州、深圳开店。</p>
+  <p>　　目光望向前，扎根种植端。</p>
+  <p>　　2015年，流转500亩土地，高价买来进口苗，一株100元，成活不足半。拔出枯苗，他哭了。</p>
+  <p>　　2017年，满园苹果花竞相开放，一场冰雹子猝不及防。繁花碾落一地，泪水打湿黄土。</p>
+  <p>　　哭完了，树还在，地还在，人还在。</p>
+  <p>　　中南大学研究生毕业，儿子田选宾找老田：“我也回来种苹果。”</p>
+  <p>　　为啥甘当“新农人”？</p>
+  <p>　　“苹果就是‘振兴果’。上上下下看得重，乡里乡亲离不开。”</p>
+  <p>　　数字化管理、品牌化运营、互联网销售……1万亩生态果园、5万吨物流仓储园、6条激光分选线，亩产翻了番，“德美果”品牌价值干到5.81亿元，5000多户果农共同富裕。</p>
+  <p>　　朋友打趣，“8个亿本钱，啥时候回来？”</p>
+  <p>　　老田笑答：“快了。搁过去，叫负债；放果园，叫投入！”</p>
+  <p>　　有泪有笑才是生活。前不久，老田参与筹拍的电视剧播出，剧名就叫《红果果金担担》。</p>
+  <p>　　种苹果的是人，催红苹果的是精神。</p>
+  <p>　　陕甘地区，红色老区。一代人有一代人的长征。</p>
+  <p>　　2022年10月，“雪龙”号极地科考船出征。与中国科考队员同船奔赴南极的，还有100箱静宁苹果。</p>
+  <p>　　2026年5月，神舟二十二号载人飞船返回舱成功着陆。航天员张陆出舱，手捧“平安”字样苹果。延安苹果，14次“飞天”。</p>
+  <p>　　从中欧班列到远洋巨轮，从南极冰原到浩瀚太空，黄土高原的苹果越走越远。</p>
+  <p>　　但在赵永东的信天游里，在张军的保险单上，在王星的生产车间，在田积林笑泪交织的果园深处，红果果从未离开过这片土地。</p>
+  <p>　　它只是和这里的人一道，变了个模样。</p>
+  <p>　　（本报记者张丹华参与采写）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-22 00:00:00:0</date><author>本报记者  张  铁  王锦涛  唐露薇</author><subtitle><p> ——陕甘地区苹果产业调查 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192472</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/22/content_30192472.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/22/content_30192472.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 苹果正在长成现代化大产业 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 苹果正在长成现代化大产业 </p></h1>
+						<h2><p> ——陕甘地区苹果产业调查 </p></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  张  铁  王锦涛  唐露薇
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月22日</span>&nbsp;第&nbsp;04&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　初冬，黄土地，苹果园。涂白、剪枝、清园，果农攒下来年的甜。</p><p>　　沟沟峁峁，红彤彤的果子，装进气调库，坐上冷链车，高原香甜奔四方。</p><p>　　北纬35度至40度，联合国粮农组织认定的苹果最佳适生区。陕西、甘肃正处黄金带，海拔优、光照足、温差大、土层厚。</p><p>　　如此地利，为何直到延安时期，苹果才在黄土高坡扎下根？又为何迈进新时代，这颗红果果，挑上现代产业“金扁担”？</p><p>　　答案，藏在深情牵挂，写进战略擘画。</p><p>　　“努力把农业建成现代化大产业”，习近平总书记强调。2025年、2026年中央一号文件都提出：“因地制宜发展农业新质生产力”。</p><p>　　新时代以来，习近平总书记一次次走进黄土地，走进苹果园。</p><p>　　在陕西延安南沟村，感叹“这是最好的、最合适的产业，大有前途”；在甘肃天水南山花牛苹果基地，称赞“花牛苹果品牌更响亮了”；在陕西延安梁家河村，叮嘱乡亲们“一定要坚定地把苹果产业抓下去”。</p><p>　　牢记嘱托，陕甘两省1500万亩苹果园，年产约2400万吨苹果，产量全国近半，两省苹果全产业链产值超2000亿元。</p><p>　　今天，全球每2个苹果中，1个“中国产”。今天的陕甘地区，占据中国苹果“半壁江山”。</p><p>　　全面建设社会主义现代化国家，最艰巨最繁重的任务仍然在农村。</p><p>　　行走陕甘，打开新时代中国苹果产业图鉴，触摸农业现代化的中国密码。</p><p><strong>　　苹果的事，就是老百姓的事</strong></p><p>　　延安摆脱贫困，苹果当记首功。</p><p>　　“从精准扶贫到脱贫攻坚，延安的苹果种植面积占全国1/9，农民收入六成来自苹果。”延安市果业中心主任路树国算账，“一个农民，只要三亩果园，就可脱贫。”</p><p>　　路树国的办公室，正在杜甫川。</p><p>　　1940年，陕甘宁边区自然科学院，在杜甫川的光华农场试种苹果，播下产业火种。1947年，延安洛川县阿寺村农民李新安，从河南灵宝买回200株苹果苗，拉开种植序幕。</p><p>　　这株苗，大不易。市场跌宕引发过“刨树潮”，盲目扩张带来过“滞销慌”，几经起落，百姓难言苹果甜。</p><p>　　“共产党当家就是要为老百姓办事，把老百姓的事情办好。”</p><p>　　苹果的事，就是老百姓的事。</p><p>　　新时代，政策护航、科技赋能，这株小苗苗，长成跳出周期性波动规律的“金果果”。</p><p>　　“种苹果，我爷靠胆识，我爹凭经验，我呢？就信政策和技术！”</p><p>　　阿寺村遇见李新安的孙子李海民。这位“果三代”，自称“科一代”。</p><p>　　建智能气调库，施蚯蚓有机肥，推无支架矮化栽培，种不套袋“阳光苹果”……“果业局、村干部、农技员，好多人帮咱搞科技。”今天的李海民，陕西、山西流转2万亩土地，一门心思种苹果。</p><p>　　打赢脱贫攻坚战，“三农”工作重心历史性转移。</p><p>　　乡村全面振兴，苹果继续发力。</p><p>　　“甘小星”中央工厂，就在甘肃平凉静宁县工业园区。气泡清洗、精准切片、真空脆化、低温烘干，自动化生产线高速运转，一颗颗苹果，转眼间变成酥脆香甜的果片。</p><p>　　厂主王星，土生土长静宁人。靠种苹果，父母供他读完大学，走出大山。</p><p>　　自古“苦瘠甲天下”的陇中，咋就“靠”上了苹果？</p><p>　　换人不换目标，换届不换蓝图。1982年种下70亩探路，1988年将苹果确立为全县富民主导产业，静宁“四十年谋一果”，成就苹果种植规模第一大县，百万亩果园，年产125万吨鲜果。</p><p>　　“瑕疵果虽不到一成，也有近10万吨。”王星说，这些果子品质不输商品果，却往往忍痛甩卖。</p><p>　　静宁人，不甘心。2019年王星返乡创业，瞄准“农头工尾”，痛点变卖点。一吨瑕疵鲜果，收购价2000元，深加工成苹果脆、苹果脯、苹果面膜、苹果酵素，“身价超10万元！”</p><p>　　20万群众稳定增收，果品收入占农村居民可支配收入七成以上……而今的“静宁苹果”，区域公用品牌价值超181亿元，远销23个国家和地区。</p><p>　　这是“苹果好起来”的静宁故事。</p><p>　　陕西老牌农业出口企业华圣，从另一个角度，见证黄土地上一、二、三产关系的历史性变革。</p><p>　　“曾经，鲜果因属农产品，出口退税率只有5%。而瑕疵果加工果汁后，成了二产，退税率可达13%。”华圣集团董事长王魁记忆犹新。</p><p>　　历经20余年改革调整，鲜果出口退税率上调至9%。初级产品价值终被正视，鲜果出海，也能“论个卖”。</p><p>　　“一产不再低贱、不能低贱。小小退税率之变，背后是全社会‘三农’认识的时代跨越。”王魁感慨。</p><p>　　“三农”难，首先难在靠天吃饭。新时代，要把“老天”统筹起来。</p><p>　　习近平总书记强调，要研究如何解决好因灾减产、同果不同价、丰年难丰收等问题。</p><p>　　黄土高原奋力答题。</p><p>　　种苹果最怕“倒春寒”。延安市气象局高级工程师孙智辉领着团队扎进果园，研发出形似马灯的测温设备，果农起名“气象小哨兵”。</p><p>　　“低温监测误差，从5摄氏度压缩到0.5摄氏度。”</p><p>　　孙智辉演示，监测数据接入“苹安天气”小程序，预警信息实时直达农户手机。543套智能气象站遍布延安，2470个“气象小哨兵”精准上线，寒潮来袭，熏烟、喷水、覆膜……措施抢先落地，损失降至最低。</p><p>　　苹果花期气象指数保险，应运而生。</p><p>　　张军的50多亩果园，就在中央红军打响长征最后一战的地方——吴起县胜利山下。</p><p>　　去年5月，果园正值盛花期，半夜霜冻，花落一地。搁过去，只能认倒霉。这一回，保险顺利触发理赔，“只花408块钱，拿到1万多元理赔款！”</p><p>　　昔日，“红军打胜仗，人民是靠山”；今天，“中国式现代化，民生为大”。</p><p>　　两只手相握，一二三打通，有问题，就解题。</p><p>　　2022年10月26日，党的二十大闭幕不久，习近平总书记来到延安，走进安塞区南沟村的苹果园，亲手摘下一颗红苹果，由衷赞叹：“这就是农业现代化，你们找到了合适的产业发展方向。”</p><p>　　4年过去看陕甘，果业兴，果农富，果乡美。</p><p>　　陕西千阳县，年产苹果苗木3000万株，全国每10棵新矮砧苹果，就有7棵“千阳苗”；甘肃庄浪县，65万亩“梯田果园”，助果农人均增收7200元；天水麦积花牛苹果、榆林绥德山地苹果、平凉泾川早熟苹果，错位布局，各展所长……</p><p>　　南沟村村民赵永东，唱起自编的信天游：</p><p>　　“总书记的话儿记心间，咱果农光景实在甜；子孙后代往下传，幸福的生活是万万年。”</p><p><strong>　　因地制宜，红果果“长”出新质生产力</strong></p><p>　　“这是秦脆，这是秦霞，最适合黄土地……”</p><p>　　陕西洛川苹果试验示范站，初识马锋旺。布衣布鞋，皮肤黝黑，这位西北农林科技大学园艺学院原院长，活脱脱一果农。</p><p>　　开口才知分量重——13种“秦字号”，全装着“中国芯”！</p><p>　　农业现代化，种子是基础。然而，很长一段时间，我国苹果主栽品种依赖国外，日本红富士一度占到种植面积和产量的七成。</p><p>　　“中国果必须有‘中国芯’。”马锋旺和他的团队，把自己焊进黄土地。</p><p>　　种业有元气，产业才霸气。苹果育种动辄以10年计，上万杂交后代植株，方可撞见一个良种。潜心埋首，4000多种苹果种质资源，形成具有完全自主知识产权的基因库，搭建起高效育种技术体系，育种周期由此缩短30%。</p><p>　　11年持续选育，2016年“秦脆”通过陕西省审定，扎根黄土地，一种50万亩，成为“当家果”。</p><p>　　“做梦也想不到，苹果苗能安家！”</p><p>　　一路向北，毛乌素沙地南缘，榆林横山区赵石畔镇。86岁张炳贵承包的300亩沙地上，“秦脆”迎来盛果期。</p><p>　　良种良法，助陕西苹果种植带整体北进200公里。无数“沙窝窝”，变成“花果山”。</p><p>　　元气霸气，根在地气。</p><p>　　因地制宜，传统产业也能“长”出新质生产力。</p><p>　　从育种试验田放眼全产业链，世界果业发展格局正被中国人改写——</p><p>　　一株苗，见栽种之变。</p><p>　　静宁苹果良种苗木研发组培繁育科技中心，一行苹果苗，主枝拉横，分枝纵列，串串红果宛如番茄。“苹果种成西红柿，透气透光更充分。”中心负责人李健介绍。</p><p>　　一条线，见装备之变。</p><p>　　上世纪末，为进口一套选果设备，华圣集团耗资2000多万元。无奈中，委托国内企业江西绿萌试着研发。如今绿萌研制的农产品分选设备，出口40多国，一套智能选果线，300万元搞定。</p><p>　　一片林，见管理之变。</p><p>　　空中，无人机巡航，绿色防控；树上，防雹网轻笼，一键开合；林间，弥雾机旋转，喷洒农药；地上，除草机无人驾驶，自如穿梭……走进洛川县“未来果园”，就像观看科幻大片。科技赋能，古老农业、空间无限。</p><p>　　一组数据，勾勒出我国苹果产业“一降两升”向好曲线：种植面积稳中有降，总产量持续攀升，产业综合产值连年走高。</p><p>　　“这是产业逻辑的重塑。过去扩面积提产量，如今向科技要效益。”</p><p>　　从洛川的“苹果局长”“苹果县长”，一路干到延安苹果研究院副院长，张军旗是见证。2025年，洛川53万亩园子，摘下116.85万吨苹果，创造165亿元产值！</p><p>　　生产强了，服务跟上。</p><p>　　洛川县槐柏镇，果农刘云峰点开手机，一张延安地图，红点密密麻麻。</p><p>　　963个红点，对应华圣集团963个村级社会化服务站。洼里村，刘云峰是站长。</p><p>　　每月上旬，镇里集中培训。最新管护方法、防灾技巧、病害防治，“我学懂吃透，再讲给乡亲们听。”</p><p>　　别小瞧这一个个“末梢”。963个村级站、33个镇级站、13个县级总站，激活27万果农，浸润113万亩枝枝叶叶。</p><p>　　“有了‘苗木贷’，果园活水来！”</p><p>　　杜民子，洛川县堡子头村种植大户。前几年，老园老树，难倒老杜。</p><p>　　“改造果园吧，得买苗买设备，钱从哪儿来？”</p><p>　　中国农业银行洛川县支行送来“及时雨”。100万元“苗木贷”，让150亩果园焕然一新，“一亩多收近一倍。”</p><p>　　“新苗贷”“防雹贷”“果库贷”“果商贷”……在延安，30多种特色金融产品，促创新链产业链深度融合。</p><p>　　新质生产力的显著特点是创新，既包括技术和业态模式层面的创新，也包括管理和制度层面的创新。</p><p>　　新时代苹果产业图鉴，就是以全面深化改革推动高质量发展的生动注脚。</p><p><strong>　　创新粘土灵，先得懂农民</strong></p><p>　　“看上去一整片，全都是‘绺绺田’！”</p><p>　　陕西宜川县云岩镇北赤村，606亩连片果园，分属57户果农。镇党委书记杜云，没少发愁。</p><p>　　2023年，云岩镇计划大面积推广矮化密植苹果。一听小田并大田，没人响应。</p><p>　　“立足小农数量众多的基本农情，以家庭经营为基础，坚持统分结合，广泛开展面向小农的社会化服务，积极培育新型农业经营主体，形成中国特色的农业适度规模经营。”</p><p>　　习近平总书记在2022年中央农村工作会议上的这句话，点醒大家。</p><p>　　产业化、现代化，地是根本。土地权属不变、家庭经营不变，能否创新链接方式？</p><p>　　“我家四块地，还都不挨着，咋‘规模’哩？”村民崔永永家，情况最特殊。</p><p>　　“地是死的，树是活的，以株代亩。”杜云答。</p><p>　　“啥意思？”</p><p>　　杜云捡根树枝，地上画起图来：“挖倒田埂、打通地块，一亩地110棵树，该你多少树，一棵也不少；果树连成片，能进大机械。”</p><p>　　“以株代亩”落地，打破1108条地界，云岩镇“长”出全县最大的连片矮化密植种植区。</p><p>　　连片果园谁来管？村集体同步组织专业化社会化服务，施肥、喷药、除草、旋耕统一作业，按株托管，下地变下单。</p><p>　　杜云算账，光建园材料，一亩地省下1244元。群众得利，产业受益。</p><p>　　同样摸索“适度规模经营”，甘肃天水花牛镇果农武正全，有自个儿的理解。</p><p>　　武正全55岁，说话大嗓门，名气响当当。21年前，他流转60亩荒地，头一个把花牛苹果种上南山。</p><p>　　老武不满足。单打独斗，难成气候。</p><p>　　习近平总书记强调，“要鼓励全国各地因地制宜发展合作社，探索更多专业合作社发展的路子来。”</p><p>　　新时代，思想指路，政府引导。</p><p>　　武正全找来21户果农，成立南山苹果协会，两年后转型为新民苹果种植专业合作社，170多户果农抱团闯市场。</p><p>　　大家商定，63户成员作为决策层，3年一轮换。特别规定，种植百亩以上的大户，不进决策层。</p><p>　　“为啥？不该鼓励先进吗？”</p><p>　　武正全翻开《中华人民共和国农民专业合作社法》：“这里说得明白，合作社是互助性经济组织，成员地位一律平等。”</p><p>　　互助合作，最怕大户“一言堂”，小户溜边站。</p><p>　　“入社就为多挣钱，要让大家敢发言。”武正全说，心里话都摆上台面，各方利益才能兼顾好，人心才能聚一道。</p><p>　　符合实际最管用。土里长出的治理机制，让合作社优果率突破90%，花牛苹果越来越“牛”。</p><p>　　农企双赢，农民先赢。</p><p>　　王魁说起一段往事。为提高苹果质量，华圣集团1998年投入2000余万元，从海外引进2亿个专用果袋，却遭果农抵触。</p><p>　　改变打法，免费发放，果熟卖出溢价，适度抵扣成本。试新无负担，收益看得见，苹果套袋成陕西果业标配。</p><p>　　新时代，老标配遭遇升级版。</p><p>　　陕西咸阳长武县樊罗村，别家苹果都套袋，杜维玲的苹果敷“面膜”。</p><p>　　“一颗苹果套个袋两毛钱，一亩8000颗，1600元，还要搭进去十几个工。”杜维玲算起账来。换成“苹果面膜”呢？一亩地400元，弥雾机4分钟喷完。</p><p>　　“苹果面膜”学名“腐植酸免套袋膜剂”。2023年杨凌农高会上，杜维玲邂逅陕西科技大学研发的这项“黑科技”，顿时动了心。</p><p>　　营养、抗菌、防护，轻轻一喷齐活，还不影响果子光合。</p><p>　　“老乡们信不信？”王魁闻讯，赶去探个究竟。</p><p>　　“我试成了，大伙儿就信。”杜维玲答。</p><p>　　创新是底色，技术在迭代。和“三农”打了大半辈子交道的王魁，悟出一个理——</p><p>　　“农业、农村、农民紧紧相连。创新粘土灵，先得懂农民。”</p><p><strong>　　种苹果的是人，催红苹果的是精神</strong></p><p>　　农民丰收节，安塞南沟村，腰鼓响震天。</p><p>　　这里曾是“三难村”——“出行难、娶媳妇难、村干部干事难”。</p><p>　　2013年夏，五十年一遇大暴雨，冲毁大半窑洞。包村干部请回村里走出去的“能人”张润生。村干部带头，苦干10个月，39院100多间房奇迹般垒起。</p><p>　　一场大雨，让南沟人明白，解“三难”，关键在解“第三难”。</p><p>　　“住上新房子，不能还过老日子。”</p><p>　　2014年底村党组织换届，张润生全票当选村支书，把地块集中起来，筑水坝、搞滴灌、机械作业。</p><p>　　土地流转是道坎。村级会议开了49次，老支书一句话，打动大家：“大不了跟以前一样穷！”</p><p>　　最终除了两户，土地全部流转。栽下2100亩苹果树，全村汗往一处流。3年后，红果果，满枝头。</p><p>　　2017年底，南沟村人均纯收入突破万元。2018年3月，第一次集体分红6.2万元。</p><p>　　产业振兴是基础，组织振兴是保障。</p><p>　　党支部领着乡亲们再发力。撂荒地、沟洼地、滩涂地，流转给企业；采摘园、灯光秀、研学游，专业化运维。</p><p>　　赵永东呢？合作社拿分红，苹果园挣工资：“村子有发展，日子有奔头，干事就硬气！”</p><p>　　变化最大的，还是人。</p><p>　　全国统一大市场纵深推进，世代守着山头的果农，走出家门。</p><p>　　“给苹果修枝整形，半个月380亩，每天挣240元。”</p><p>　　王彦军，“金牌静宁果农”。今年，带着十几名“静宁果农”走进平凉市草峰塬苹果基地，当上技术指导。</p><p>　　如今，静宁县每年培训果农上万人次，累计评选金银铜牌“静宁果农”300人，评定农民技术职称1660人。“静宁果农”，成为远近闻名的“三产”品牌。</p><p>　　人是发展的目的，也是发展的主体。</p><p>　　把农业建成现代化大产业、使农村基本具备现代生活条件、让农民生活更加富裕美好，苹果大有可为。</p><p>　　投身这份“甜事业”，硬汉田积林想不到，果园成了他“哭得最多的地方”。</p><p>　　在外闯荡，做过商贸、搞过地产，2014年回到家乡静宁。起初卖苹果。收购100多万斤，兰州、深圳开店。</p><p>　　目光望向前，扎根种植端。</p><p>　　2015年，流转500亩土地，高价买来进口苗，一株100元，成活不足半。拔出枯苗，他哭了。</p><p>　　2017年，满园苹果花竞相开放，一场冰雹子猝不及防。繁花碾落一地，泪水打湿黄土。</p><p>　　哭完了，树还在，地还在，人还在。</p><p>　　中南大学研究生毕业，儿子田选宾找老田：“我也回来种苹果。”</p><p>　　为啥甘当“新农人”？</p><p>　　“苹果就是‘振兴果’。上上下下看得重，乡里乡亲离不开。”</p><p>　　数字化管理、品牌化运营、互联网销售……1万亩生态果园、5万吨物流仓储园、6条激光分选线，亩产翻了番，“德美果”品牌价值干到5.81亿元，5000多户果农共同富裕。</p><p>　　朋友打趣，“8个亿本钱，啥时候回来？”</p><p>　　老田笑答：“快了。搁过去，叫负债；放果园，叫投入！”</p><p>　　有泪有笑才是生活。前不久，老田参与筹拍的电视剧播出，剧名就叫《红果果金担担》。</p><p>　　种苹果的是人，催红苹果的是精神。</p><p>　　陕甘地区，红色老区。一代人有一代人的长征。</p><p>　　2022年10月，“雪龙”号极地科考船出征。与中国科考队员同船奔赴南极的，还有100箱静宁苹果。</p><p>　　2026年5月，神舟二十二号载人飞船返回舱成功着陆。航天员张陆出舱，手捧“平安”字样苹果。延安苹果，14次“飞天”。</p><p>　　从中欧班列到远洋巨轮，从南极冰原到浩瀚太空，黄土高原的苹果越走越远。</p><p>　　但在赵永东的信天游里，在张军的保险单上，在王星的生产车间，在田积林笑泪交织的果园深处，红果果从未离开过这片土地。</p><p>　　它只是和这里的人一道，变了个模样。</p><p>　　（本报记者张丹华参与采写）</p><!--/enpcontent--><!--enpproperty <date>2026-11-22 00:00:00:0</date><author>本报记者  张  铁  王锦涛  唐露薇</author><subtitle><p> ——陕甘地区苹果产业调查 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192472</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/22/content_30192472.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/22/content_30192472.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 苹果正在长成现代化大产业 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

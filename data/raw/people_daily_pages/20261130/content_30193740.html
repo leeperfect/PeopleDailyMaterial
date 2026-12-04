@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 大力弘扬“两弹一星”精神  奋进科技强国新征程 </title>
+		<meta name="author" content='第011版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.803488,30.926012749999998,297.305864,30.926012749999998,297.305864,292.50854325,3.803488,292.50854325" shape="polygon" href="content_30193740.html"><Area coords="308.082408,30.926012749999998,396.196512,30.926012749999998,396.196512,148.83143600000002,308.082408,148.83143600000002" shape="polygon" href="content_30193741.html"><Area coords="308.082408,154.63006375,396.196512,154.63006375,396.196512,281.555581,308.082408,281.555581" shape="polygon" href="content_30193742.html"><Area coords="3.803488,297.0185845,396.196512,297.0185845,396.196512,571.4869512500001,3.803488,571.4869512500001" shape="polygon" href="content_30193743.html"><Area coords="308.082408,287.99849625,396.196512,287.99849625,396.196512,292.50854325,308.082408,292.50854325" shape="polygon" href="content_30193744.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/30/23f5f7f8-a994-4043-bf04-545efd5d4578.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第11版：文化
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193740.html"> 大力弘扬“两弹一星”精神  奋进科技强国新征程 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193741.html"> 《国际科技创新中心指数2026》发布 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193742.html"> 中国科技伦理学会在上海成立 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193743.html"> “三角梅”绽放  南方电网深圳供电局保供电技术体系向新图强 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193744.html"> 本版责编：曹怡晴  陈圆圆  陈世涵 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月30日
+							Mon</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_07.html">07版：读者来信</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_11.html">11版：文化</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_13.html">13版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_14.html">14版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_17.html">17版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_18.html">18版：财经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_19.html">19版：科技</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/30/node_11.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193741.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　习近平总书记在纪念中国工农红军长征胜利90周年大会上强调：“大力弘扬伟大长征精神，接续奋斗、砥砺前行，把革命前辈开创的伟大事业不断推向前进，在新的长征路上奋力创造新的辉煌！”新中国成立以来，广大科技工作者在党的领导下不惧艰难险阻、勇于攻克难关，创造了“两弹一星”的奇迹，孕育形成了“热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀”的“两弹一星”精神。“十五五”时期是科技强国建设的关键攻坚期，必须大力弘扬“两弹一星”精神，奋进科技强国新征程。</p>
+  <p>　　一、深刻领会“两弹一星”精神的精神内核</p>
+  <p>　　“伟大事业孕育伟大精神，伟大精神引领伟大事业。”“两弹一星”精神植根于中国共产党领导人民进行社会主义建设的伟大实践，与长征精神等伟大精神共同构筑了中国共产党人的精神谱系。深刻领会“两弹一星”精神，对推进科技强国建设、实现高水平科技自立自强意义重大。</p>
+  <p>　　（一）“两弹一星”伟大事业孕育伟大精神</p>
+  <p>　　“两弹一星”事业诞生于新中国成立初期，是在党的集中统一领导下，全国上下自力更生、团结一致在科技尖端领域取得的重大突破。“两弹一星”精神集中体现在三个层面。“热爱祖国、无私奉献”彰显了深厚的家国情怀，是这一精神的底色；“自力更生、艰苦奋斗”体现了自强不息的民族品格，是这一精神形成的根基；“大力协同、勇于登攀”展现了众志成城的磅礴力量和不屈不挠的奋斗品质。当年，钱学森冲破重重阻挠回到祖国，他说：“我作为一名中国的科技工作者，活着的目的就是为人民服务。”郭永怀在飞机失事坠毁的瞬间，与警卫员紧紧抱在一起，用血肉之躯守住国家绝密资料。这些事迹一直是“两弹一星”精神的生动写照。</p>
+  <p>　　（二）数十载辉煌历程，“两弹一星”精神得到传承弘扬</p>
+  <p>　　“两弹一星”精神的传承弘扬，深深镌刻在我国一系列重大工程成就中。三峡工程大江截流、天宫遨游苍穹、北斗全球组网、C919大型客机翱翔蓝天……贯穿其中的始终是伟大精神。“两弹一星”精神也激荡奔涌于一代代科技工作者的血脉之中。林俊德扎根罗布泊五十二载，生命最后一刻仍戴着氧气面罩整理科研资料；王小谟毕生专注雷达与预警机研制，铸就祖国国防事业的“千里眼”；突发疫情面前，钟南山等院士闻令即动、逆行出征。在他们身上熠熠生辉的，正是“两弹一星”精神跨越时代的鲜活传承。</p>
+  <p>　　（三）“两弹一星”精神熔铸中国工程科技文化特质</p>
+  <p>　　“两弹一星”精神深刻塑造了中国工程科技的文化基因，伟大精神已成为我国工程科技事业一以贯之的文化特质。坚持国家利益和人民利益至上，是中国工程科技根本的价值，科技发展为了人民、科技创新依靠人民、创新成果由人民共享。进行有组织科技攻关，是中国工程科技宝贵的制度优势，是中国工程科技敢啃“硬骨头”的重要保障。“严肃认真、周到细致、稳妥可靠、万无一失”十六字方针，融成中国工程科技深厚的作风底蕴。一代代接续奋斗，是中国工程科技鲜明的发展底色。引领卓越创新，是中国工程科技责无旁贷的时代追求，我国工程科技始终瞄准世界前沿、对标强国目标不断攀登。</p>
+  <p>　　二、深刻把握奋进科技强国新征程的战略需要与精神必然</p>
+  <p>　　“十五五”规划纲要为科技强国建设、加快高水平科技自立自强绘就了蓝图，一大批重大攻关任务摆在我们面前，越是任务艰巨、挑战严峻，越需要强大精神动力。</p>
+  <p>　　（一）奋进新时代科技强国新征程，是应对风险挑战、赢得战略主动的必然要求</p>
+  <p>　　当前，世界百年变局加速演进，新一轮科技革命和产业变革加速突破，机遇与挑战并存。从机遇看，先进制造、量子科技、生命科学等前沿技术集中涌现，人工智能正深刻改变科研范式。从挑战看，科技革命与大国博弈相互交织，高技术领域成为国际竞争最前沿和主战场，单边主义、保护主义大行其道，我国科技发展的外部环境严峻复杂。在变局中开新局，在压力下显担当，奋进科技强国新征程必须凝聚起攻坚克难的强大精神力量。</p>
+  <p>　　（二）奋进新时代科技强国新征程，是支撑高质量发展、推进中国式现代化的必然要求</p>
+  <p>　　我国科技事业发展取得长足进步，但对照建成科技强国目标，我国科技发展仍存在一些突出问题：原始创新能力有待加强，一些关键核心技术受制于人，顶尖科技人才不足，科研生态中浮躁之风和急功近利现象仍存。历史经验表明，越是接近目标，越要保持战略定力。当前，科技界的“娄山关”“腊子口”等重大挑战就在眼前，若退缩不前，必将受制于人。唯有勇往直前、突破难关，方能开辟新局。</p>
+  <p>　　（三）奋进新时代科技强国新征程，必须大力弘扬“两弹一星”精神</p>
+  <p>　　“人无精神则不立，国无精神则不强。”“同困难作斗争，是物质的角力，也是精神的对垒。”当前，科研基础条件相比过去已显著改善，但这并不必然带来创新能力的同步提升，科研条件要转化为创新能力，还需要广大科技工作者保持昂扬精神状态，并依靠有效的组织和制度保障。科技强国新征程上，面临的干扰更强，“两弹一星”精神依然是最直接、最深厚、最可依赖的精神资源之一，必须内化于心、外化于行，切实把精神伟力转化为建功立业的磅礴动力。</p>
+  <p>　　三、发挥国家战略科技力量作用，奋进科技强国新征程</p>
+  <p>　　习近平总书记强调：“长征的历史从未远去，长征的路在不断延伸。”中国科学院、中国工程院作为我国科学技术界和工程科技界的最高学术机构，要担负起国家战略科技力量和科学技术思想库的职责使命，团结全国科技界把握新一轮科技革命方向，勇攀世界科学高峰。抚今追昔、展望未来，我们要大力弘扬“两弹一星”精神，全力奋进科技强国新征程。</p>
+  <p>　　坚持中国共产党的领导，把牢正确政治方向。党的集中统一领导是重大科技攻关取得胜利的根本保证。必须坚持以习近平新时代中国特色社会主义思想为指导，将党的领导贯穿院士队伍建设、战略咨询研究、学术引领等各项工作全过程。引导广大院士深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，始终心怀“国之大者”，确保院士队伍建设和工程科技事业始终沿着正确政治方向稳步前进。</p>
+  <p>　　坚守爱国初心，厚植报国情怀。希望广大科技工作者始终牢记科研报国初心，将服务祖国和人民的需要作为最高追求，将个人学术研究、科研事业融入民族复兴伟业，主动承担国家重大科技任务。立足本职、深耕实干，把成果贡献给科技强国建设事业，真正成为党和人民可以信赖和依靠的国家战略科技力量。</p>
+  <p>　　坚持自立自强，勇攀科技高峰。习近平总书记强调：“不管条件如何变化，自力更生、艰苦奋斗的志气不能丢。”广大院士要敢为人先，坚定自主创新信心，瞄准国家重大战略需求，敢啃“硬骨头”、勇闯“无人区”，多出打基础、利长远的硬核成果。要直面问题、迎难而上，在关键核心技术领域实现突破，肩负起时代赋予的重任。</p>
+  <p>　　深化学风建设，以科学家精神培育创新生态。院士们的言行举止深刻影响着科研生态和学风作风，关系着年轻一代科技工作者的价值取向。广大院士应牢记总书记的殷切期望，坚守院士称号的学术性、荣誉性、纯洁性，做到言为士则、行为世范，提携后学、甘当人梯。要带头讲好科技功勋许党报国、新时代工程科技工作者勇攀高峰的动人故事，以科学家精神涵养风清气正的创新生态。</p>
+  <p>　　一代人有一代人的长征，一代人有一代人的担当。奋进科技强国新征程，科技战线责任重大。让我们以“两弹一星”精神为引领、以奋斗为底色、以创新求突破，在新征程上坚毅前行、接续奋斗，奋力开创高水平科技自立自强新局面，创造出无愧时代、不负人民的新业绩，为全面建设社会主义现代化国家、实现中华民族伟大复兴提供坚实的支撑！</p>
+  <p>　　（作者为中国工程院党组书记、院长） </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>张玉卓</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193740</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193740.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193740.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 大力弘扬“两弹一星”精神  奋进科技强国新征程 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 大力弘扬“两弹一星”精神  奋进科技强国新征程 </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							张玉卓
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月30日</span>&nbsp;第&nbsp;11&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　习近平总书记在纪念中国工农红军长征胜利90周年大会上强调：“大力弘扬伟大长征精神，接续奋斗、砥砺前行，把革命前辈开创的伟大事业不断推向前进，在新的长征路上奋力创造新的辉煌！”新中国成立以来，广大科技工作者在党的领导下不惧艰难险阻、勇于攻克难关，创造了“两弹一星”的奇迹，孕育形成了“热爱祖国、无私奉献，自力更生、艰苦奋斗，大力协同、勇于登攀”的“两弹一星”精神。“十五五”时期是科技强国建设的关键攻坚期，必须大力弘扬“两弹一星”精神，奋进科技强国新征程。</p><p>　　一、深刻领会“两弹一星”精神的精神内核</p><p>　　“伟大事业孕育伟大精神，伟大精神引领伟大事业。”“两弹一星”精神植根于中国共产党领导人民进行社会主义建设的伟大实践，与长征精神等伟大精神共同构筑了中国共产党人的精神谱系。深刻领会“两弹一星”精神，对推进科技强国建设、实现高水平科技自立自强意义重大。</p><p>　　（一）“两弹一星”伟大事业孕育伟大精神</p><p>　　“两弹一星”事业诞生于新中国成立初期，是在党的集中统一领导下，全国上下自力更生、团结一致在科技尖端领域取得的重大突破。“两弹一星”精神集中体现在三个层面。“热爱祖国、无私奉献”彰显了深厚的家国情怀，是这一精神的底色；“自力更生、艰苦奋斗”体现了自强不息的民族品格，是这一精神形成的根基；“大力协同、勇于登攀”展现了众志成城的磅礴力量和不屈不挠的奋斗品质。当年，钱学森冲破重重阻挠回到祖国，他说：“我作为一名中国的科技工作者，活着的目的就是为人民服务。”郭永怀在飞机失事坠毁的瞬间，与警卫员紧紧抱在一起，用血肉之躯守住国家绝密资料。这些事迹一直是“两弹一星”精神的生动写照。</p><p>　　（二）数十载辉煌历程，“两弹一星”精神得到传承弘扬</p><p>　　“两弹一星”精神的传承弘扬，深深镌刻在我国一系列重大工程成就中。三峡工程大江截流、天宫遨游苍穹、北斗全球组网、C919大型客机翱翔蓝天……贯穿其中的始终是伟大精神。“两弹一星”精神也激荡奔涌于一代代科技工作者的血脉之中。林俊德扎根罗布泊五十二载，生命最后一刻仍戴着氧气面罩整理科研资料；王小谟毕生专注雷达与预警机研制，铸就祖国国防事业的“千里眼”；突发疫情面前，钟南山等院士闻令即动、逆行出征。在他们身上熠熠生辉的，正是“两弹一星”精神跨越时代的鲜活传承。</p><p>　　（三）“两弹一星”精神熔铸中国工程科技文化特质</p><p>　　“两弹一星”精神深刻塑造了中国工程科技的文化基因，伟大精神已成为我国工程科技事业一以贯之的文化特质。坚持国家利益和人民利益至上，是中国工程科技根本的价值，科技发展为了人民、科技创新依靠人民、创新成果由人民共享。进行有组织科技攻关，是中国工程科技宝贵的制度优势，是中国工程科技敢啃“硬骨头”的重要保障。“严肃认真、周到细致、稳妥可靠、万无一失”十六字方针，融成中国工程科技深厚的作风底蕴。一代代接续奋斗，是中国工程科技鲜明的发展底色。引领卓越创新，是中国工程科技责无旁贷的时代追求，我国工程科技始终瞄准世界前沿、对标强国目标不断攀登。</p><p>　　二、深刻把握奋进科技强国新征程的战略需要与精神必然</p><p>　　“十五五”规划纲要为科技强国建设、加快高水平科技自立自强绘就了蓝图，一大批重大攻关任务摆在我们面前，越是任务艰巨、挑战严峻，越需要强大精神动力。</p><p>　　（一）奋进新时代科技强国新征程，是应对风险挑战、赢得战略主动的必然要求</p><p>　　当前，世界百年变局加速演进，新一轮科技革命和产业变革加速突破，机遇与挑战并存。从机遇看，先进制造、量子科技、生命科学等前沿技术集中涌现，人工智能正深刻改变科研范式。从挑战看，科技革命与大国博弈相互交织，高技术领域成为国际竞争最前沿和主战场，单边主义、保护主义大行其道，我国科技发展的外部环境严峻复杂。在变局中开新局，在压力下显担当，奋进科技强国新征程必须凝聚起攻坚克难的强大精神力量。</p><p>　　（二）奋进新时代科技强国新征程，是支撑高质量发展、推进中国式现代化的必然要求</p><p>　　我国科技事业发展取得长足进步，但对照建成科技强国目标，我国科技发展仍存在一些突出问题：原始创新能力有待加强，一些关键核心技术受制于人，顶尖科技人才不足，科研生态中浮躁之风和急功近利现象仍存。历史经验表明，越是接近目标，越要保持战略定力。当前，科技界的“娄山关”“腊子口”等重大挑战就在眼前，若退缩不前，必将受制于人。唯有勇往直前、突破难关，方能开辟新局。</p><p>　　（三）奋进新时代科技强国新征程，必须大力弘扬“两弹一星”精神</p><p>　　“人无精神则不立，国无精神则不强。”“同困难作斗争，是物质的角力，也是精神的对垒。”当前，科研基础条件相比过去已显著改善，但这并不必然带来创新能力的同步提升，科研条件要转化为创新能力，还需要广大科技工作者保持昂扬精神状态，并依靠有效的组织和制度保障。科技强国新征程上，面临的干扰更强，“两弹一星”精神依然是最直接、最深厚、最可依赖的精神资源之一，必须内化于心、外化于行，切实把精神伟力转化为建功立业的磅礴动力。</p><p>　　三、发挥国家战略科技力量作用，奋进科技强国新征程</p><p>　　习近平总书记强调：“长征的历史从未远去，长征的路在不断延伸。”中国科学院、中国工程院作为我国科学技术界和工程科技界的最高学术机构，要担负起国家战略科技力量和科学技术思想库的职责使命，团结全国科技界把握新一轮科技革命方向，勇攀世界科学高峰。抚今追昔、展望未来，我们要大力弘扬“两弹一星”精神，全力奋进科技强国新征程。</p><p>　　坚持中国共产党的领导，把牢正确政治方向。党的集中统一领导是重大科技攻关取得胜利的根本保证。必须坚持以习近平新时代中国特色社会主义思想为指导，将党的领导贯穿院士队伍建设、战略咨询研究、学术引领等各项工作全过程。引导广大院士深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，始终心怀“国之大者”，确保院士队伍建设和工程科技事业始终沿着正确政治方向稳步前进。</p><p>　　坚守爱国初心，厚植报国情怀。希望广大科技工作者始终牢记科研报国初心，将服务祖国和人民的需要作为最高追求，将个人学术研究、科研事业融入民族复兴伟业，主动承担国家重大科技任务。立足本职、深耕实干，把成果贡献给科技强国建设事业，真正成为党和人民可以信赖和依靠的国家战略科技力量。</p><p>　　坚持自立自强，勇攀科技高峰。习近平总书记强调：“不管条件如何变化，自力更生、艰苦奋斗的志气不能丢。”广大院士要敢为人先，坚定自主创新信心，瞄准国家重大战略需求，敢啃“硬骨头”、勇闯“无人区”，多出打基础、利长远的硬核成果。要直面问题、迎难而上，在关键核心技术领域实现突破，肩负起时代赋予的重任。</p><p>　　深化学风建设，以科学家精神培育创新生态。院士们的言行举止深刻影响着科研生态和学风作风，关系着年轻一代科技工作者的价值取向。广大院士应牢记总书记的殷切期望，坚守院士称号的学术性、荣誉性、纯洁性，做到言为士则、行为世范，提携后学、甘当人梯。要带头讲好科技功勋许党报国、新时代工程科技工作者勇攀高峰的动人故事，以科学家精神涵养风清气正的创新生态。</p><p>　　一代人有一代人的长征，一代人有一代人的担当。奋进科技强国新征程，科技战线责任重大。让我们以“两弹一星”精神为引领、以奋斗为底色、以创新求突破，在新征程上坚毅前行、接续奋斗，奋力开创高水平科技自立自强新局面，创造出无愧时代、不负人民的新业绩，为全面建设社会主义现代化国家、实现中华民族伟大复兴提供坚实的支撑！</p><p>　　（作者为中国工程院党组书记、院长） </p><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>张玉卓</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193740</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193740.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193740.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 大力弘扬“两弹一星”精神  奋进科技强国新征程 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

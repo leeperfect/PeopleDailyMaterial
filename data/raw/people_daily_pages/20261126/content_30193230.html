@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 法治精神浸润千家万户 </title>
+		<meta name="author" content='第007版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="248.94986,82.86578575,248.94986,30.363036,1.244748,30.363036,1.244748,82.86578575,1.244748,290.34653749999995,248.94986,290.34653749999995" shape="polygon" href="content_30193230.html"><Area coords="396.452652,30.99559925,262.019728,30.99559925,262.019728,72.74477375000001,262.019728,206.2156195,396.452652,206.2156195" shape="polygon" href="content_30193231.html"><Area coords="396.452652,230.88558625000002,396.452652,216.3366315,262.019728,216.3366315,262.019728,230.88558625000002,262.019728,281.49064625,396.452652,281.49064625" shape="polygon" href="content_30193232.html"><Area coords="3.734248,297.30473324999997,396.452652,297.30473324999997,396.452652,571.2046205,3.734248,571.2046205" shape="polygon" href="content_30193233.html"><Area coords="262.019728,287.8162845,396.452652,287.8162845,396.452652,290.97910075,262.019728,290.97910075" shape="polygon" href="content_30193234.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/26/6ccb1fdc-2e6a-4809-b0ae-f8839fe5c3c5.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第07版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193230.html"> 法治精神浸润千家万户 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193231.html"> 用电量背后的产业升级逻辑（经济时评） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193232.html"> 人工智能时代的中国文字学前沿论坛举办 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193233.html"> 邮储银行北京分行  以高质量金融服务为首都创新发展注入强劲动能 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193234.html"> 本版责编：肖  遥  陈圆圆  董映雪 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月26日
+							Thu</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_08.html">08版：视觉</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_10.html">10版：各地传真</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_11.html">11版：政治</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_13.html">13版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_14.html">14版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_15.html">15版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_17.html">17版：教育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_18.html">18版：法治</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/26/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/26/node_07.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193231.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　今年，中共中央、国务院转发了《中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（2026—2030年）》，标志着全民普法正式开启“九五”的新周期。从新疆各地的“国旗下普法”活动，到安徽校园里的法治课堂，从高校学子组成法治宣讲团，到法律专家走进基层提供“点单式”服务……各地各部门围绕实施“九五”普法规划加强法治宣传教育，奏响“强国复兴有我”的法治强音，让法治精神浸润千家万户，不断夯实全面依法治国的社会基础。</p>
+  <p><strong>　　普法融入法治实践、基层治理、日常生活</strong></p>
+  <p>　　在福建厦门市，一名外卖骑手因与配送平台发生纠纷，来到司法所寻求法律咨询。“蒲公英”普法志愿者、律师谢雅惠，围绕劳动关系认定、平台规则与权益保障逐一厘清争议焦点，为他说明协商与维权的路径。</p>
+  <p>　　为保障新就业群体权益，厦门招募“蒲公英”普法志愿者，利用骑手每日晨会进行“10分钟微普法”。有的骑手在此过程中加入志愿者队伍，从普法对象变成了普法者，把自己的配送箱变成了“移动普法站”。</p>
+  <p>　　人群在哪里，普法就跟进到哪里。各地把普法融入法治实践、基层治理、日常生活，让法治信仰日益深入人心。</p>
+  <p>　　三弦一拨，凉州腔起。在甘肃武威市，凉州贤孝非遗代表性传承人董永虎唱起新编贤孝《民族团结一家亲》，展现各民族邻里互助、亲如一家的生动故事，不少游客驻足倾听。曲罢，工作人员走进人群，向大家发放民族团结进步促进法宣传资料，开展普法宣传。</p>
+  <p>　　近年来，当地串起“文艺宣讲—普法浸润—纠纷化解”链条：三弦一拨、板凳一围，台上唱的是乡音新词，台下就地支起法律咨询摊，现场调解矛盾纠纷。古老非遗添上时代新题材，让带着乡土温度的法治宣传贴近群众，实现非遗活态传承与基层治理双向赋能。</p>
+  <p>　　11月2日，新疆伊犁哈萨克自治州新源县昆托别村村委会院里，站满了前来参加升旗仪式的各族群众。升旗仪式后，普法工作人员随即开展专题宣讲，重点普及禁止向未成年人出售香烟、电子烟的法律规定。</p>
+  <p>　　聚焦基层群众“学什么、怎么学、学了怎么用”的实际诉求，伊犁州编撰印发《“法润天山·国旗下普法”宣讲典型案例汇编》，将抽象的法律条文转化为群众听得懂、用得上的身边法治教材。如今，新疆各地用好“法润天山·国旗下普法”活动品牌，将法治与爱国、民族团结教育等结合起来。</p>
+  <p><strong>　　搭建课堂，法治教育从娃娃抓起</strong></p>
+  <p>　　重庆涪陵区龙桥中学教室内，一堂法治课正在开讲。</p>
+  <p>　　“遇到校园欺凌不要忍、不要怕，第一时间告诉老师和家长，拿起法律武器保护自己。”学校法治副校长石玲面向初二学生，围绕防范校园欺凌、预防未成年人犯罪等重点内容以案释法，厘清不良行为与违法犯罪边界。石玲结合青少年身边典型案例，用通俗语言讲解自我保护技巧，引导学生学会识别侵害，用法律维护自身权益。</p>
+  <p>　　法治课堂的背后，是一套全域铺开的青少年普法体系。近年来，涪陵区将法治宣传教育融入教育发展全过程，全区配齐配强法治副校长300多名，筑牢校园法治建设专业基础。涪陵区普法办有关负责人表示，涪陵区今年以来开展“法治进校园”专题讲座750场，覆盖师生逾35万人次，青少年法治宣传教育普及率超90%。</p>
+  <p>　　法治教育从娃娃抓起。“九五”普法规划明确提出“加强青少年法治宣传教育”，要求以青少年身心特点和成长需求为导向，加强正面引导，构建课堂为主、家庭协同、社会联动的青少年法治教育格局。</p>
+  <p>　　“每起案件背后，都是一个被改变的家庭，也是一个走上歧路的孩子。”前不久，安徽宁国市司法局副局长彭敦耘走进一所专门学校，深度剖析聚众斗殴、帮信涉诈等真实案例，直观展示一念之差引发的人生代价。</p>
+  <p>　　今年以来，安徽省司法厅会同10余家单位以“守护皖美青春&nbsp;&nbsp;坚定与法同行”为主题，围绕防治学生欺凌、未成年人犯罪预防治理等，重点面向留守儿童、困境儿童、辍学学生、有不良行为的未成年人等群体，在全省部署未成年人专项法治宣传教育。</p>
+  <p>　　针对不同类型学校学生的差异化需求，安徽“分众”开展送法活动：面向专门学校，侧重行为和心理矫治方面的法治教育，组织相关送法活动，覆盖全省12所公办专门学校；面向普通中小学，侧重法律知识了解、法治意识培树方面的法治教育。如今，各项具体举措加速推进、陆续落地，广大青少年遵纪守法、依法维权的意识不断提升。</p>
+  <p><strong>　　沉到基层，用身边的法讲身边的事</strong></p>
+  <p>　　全国15万名普法讲师，222万名普法志愿者，440万名“法律明白人”……活跃在基层的普法力量，让尊法学法守法用法在全社会蔚然成风。</p>
+  <p>　　今年8月，在全国生态日、生态环境法典施行前夕，一场法治主题宣讲在浙江安吉余村的绿水青山间热闹开场。</p>
+  <p>　　来自浙江大学、清华大学、北京大学等10余所高校的学生讲师、相关地方的团干部、青年律师等近70名青年代表组成宣讲团，结合法典内容，把环境污染责任、生态保护补偿转化等案例讲给老百姓。</p>
+  <p>　　“这次由浙江大学牵头，将各校青年聚到这里，就是让大家先一起下基层、一起备课、一起宣讲，再带着故事回到各自的领域，让青年普法的声音传得更远。”浙江大学光华法学院教授钭晓东说。</p>
+  <p>　　村干部是乡村治理中的重要力量，其法律知识水平直接影响治理成效。</p>
+  <p>　　“很多老百姓遇到借钱、分家继承的纠纷，不知道怎么用法律维护自己的权益，我们得用大家听得懂的方式讲明白。”在重庆梁平区袁驿镇民主村的院坝里，西南政法大学民法典宣讲团成员、本科生陈一诺和同伴们，面向村干部开展普法宣讲。</p>
+  <p>　　近年来，西南政法大学大学生法治宣讲团面向村（社区）干部“定制”法治课，紧贴乡村治理中的土地流转、邻里纠纷等现实难题精准释法。其目前累计开展普法活动7000余场，还带动“法律明白人”、村民一起学法用法。</p>
+  <p>　　近期，四川省“百名法学家百场报告会”法治宣讲团的法学家、法律工作者深入甘孜、阿坝、凉山等地区，开展“点单式”宣讲。从校园到机关、从高原牧区到田间调解室，宣讲团用身边的法讲身边的事，覆盖群众超2万人次，让法治服务下沉到基层、送到家门口。</p>
+  <p>　　党的十八大以来，各地“双百”活动深入机关、高校、企业、社区、乡村，累计开展线上线下活动62万场，受众近2亿人次，覆盖面和影响力持续扩大，为弘扬社会主义法治精神、建设社会主义法治文化、提升全民法治素养发挥了积极作用。</p>
+  <p>　　（本报记者张璁、施钰、银燕、李亚楠、刘新吾、田先进、窦瀚洋）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-26 00:00:00:0</date><author>本报记者</author><subtitle></subtitle><introtitle><p> 各地深入开展“强国复兴有我”群众性主题宣传教育活动 </p></introtitle><keyword></keyword><paperarticleid>30193230</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193230.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/26/content_30193230.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 法治精神浸润千家万户 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3><p> 各地深入开展“强国复兴有我”群众性主题宣传教育活动 </p></h3>
+						<h1><p> 法治精神浸润千家万户 </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月26日</span>&nbsp;第&nbsp;07&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　今年，中共中央、国务院转发了《中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（2026—2030年）》，标志着全民普法正式开启“九五”的新周期。从新疆各地的“国旗下普法”活动，到安徽校园里的法治课堂，从高校学子组成法治宣讲团，到法律专家走进基层提供“点单式”服务……各地各部门围绕实施“九五”普法规划加强法治宣传教育，奏响“强国复兴有我”的法治强音，让法治精神浸润千家万户，不断夯实全面依法治国的社会基础。</p><p><strong>　　普法融入法治实践、基层治理、日常生活</strong></p><p>　　在福建厦门市，一名外卖骑手因与配送平台发生纠纷，来到司法所寻求法律咨询。“蒲公英”普法志愿者、律师谢雅惠，围绕劳动关系认定、平台规则与权益保障逐一厘清争议焦点，为他说明协商与维权的路径。</p><p>　　为保障新就业群体权益，厦门招募“蒲公英”普法志愿者，利用骑手每日晨会进行“10分钟微普法”。有的骑手在此过程中加入志愿者队伍，从普法对象变成了普法者，把自己的配送箱变成了“移动普法站”。</p><p>　　人群在哪里，普法就跟进到哪里。各地把普法融入法治实践、基层治理、日常生活，让法治信仰日益深入人心。</p><p>　　三弦一拨，凉州腔起。在甘肃武威市，凉州贤孝非遗代表性传承人董永虎唱起新编贤孝《民族团结一家亲》，展现各民族邻里互助、亲如一家的生动故事，不少游客驻足倾听。曲罢，工作人员走进人群，向大家发放民族团结进步促进法宣传资料，开展普法宣传。</p><p>　　近年来，当地串起“文艺宣讲—普法浸润—纠纷化解”链条：三弦一拨、板凳一围，台上唱的是乡音新词，台下就地支起法律咨询摊，现场调解矛盾纠纷。古老非遗添上时代新题材，让带着乡土温度的法治宣传贴近群众，实现非遗活态传承与基层治理双向赋能。</p><p>　　11月2日，新疆伊犁哈萨克自治州新源县昆托别村村委会院里，站满了前来参加升旗仪式的各族群众。升旗仪式后，普法工作人员随即开展专题宣讲，重点普及禁止向未成年人出售香烟、电子烟的法律规定。</p><p>　　聚焦基层群众“学什么、怎么学、学了怎么用”的实际诉求，伊犁州编撰印发《“法润天山·国旗下普法”宣讲典型案例汇编》，将抽象的法律条文转化为群众听得懂、用得上的身边法治教材。如今，新疆各地用好“法润天山·国旗下普法”活动品牌，将法治与爱国、民族团结教育等结合起来。</p><p><strong>　　搭建课堂，法治教育从娃娃抓起</strong></p><p>　　重庆涪陵区龙桥中学教室内，一堂法治课正在开讲。</p><p>　　“遇到校园欺凌不要忍、不要怕，第一时间告诉老师和家长，拿起法律武器保护自己。”学校法治副校长石玲面向初二学生，围绕防范校园欺凌、预防未成年人犯罪等重点内容以案释法，厘清不良行为与违法犯罪边界。石玲结合青少年身边典型案例，用通俗语言讲解自我保护技巧，引导学生学会识别侵害，用法律维护自身权益。</p><p>　　法治课堂的背后，是一套全域铺开的青少年普法体系。近年来，涪陵区将法治宣传教育融入教育发展全过程，全区配齐配强法治副校长300多名，筑牢校园法治建设专业基础。涪陵区普法办有关负责人表示，涪陵区今年以来开展“法治进校园”专题讲座750场，覆盖师生逾35万人次，青少年法治宣传教育普及率超90%。</p><p>　　法治教育从娃娃抓起。“九五”普法规划明确提出“加强青少年法治宣传教育”，要求以青少年身心特点和成长需求为导向，加强正面引导，构建课堂为主、家庭协同、社会联动的青少年法治教育格局。</p><p>　　“每起案件背后，都是一个被改变的家庭，也是一个走上歧路的孩子。”前不久，安徽宁国市司法局副局长彭敦耘走进一所专门学校，深度剖析聚众斗殴、帮信涉诈等真实案例，直观展示一念之差引发的人生代价。</p><p>　　今年以来，安徽省司法厅会同10余家单位以“守护皖美青春&nbsp;&nbsp;坚定与法同行”为主题，围绕防治学生欺凌、未成年人犯罪预防治理等，重点面向留守儿童、困境儿童、辍学学生、有不良行为的未成年人等群体，在全省部署未成年人专项法治宣传教育。</p><p>　　针对不同类型学校学生的差异化需求，安徽“分众”开展送法活动：面向专门学校，侧重行为和心理矫治方面的法治教育，组织相关送法活动，覆盖全省12所公办专门学校；面向普通中小学，侧重法律知识了解、法治意识培树方面的法治教育。如今，各项具体举措加速推进、陆续落地，广大青少年遵纪守法、依法维权的意识不断提升。</p><p><strong>　　沉到基层，用身边的法讲身边的事</strong></p><p>　　全国15万名普法讲师，222万名普法志愿者，440万名“法律明白人”……活跃在基层的普法力量，让尊法学法守法用法在全社会蔚然成风。</p><p>　　今年8月，在全国生态日、生态环境法典施行前夕，一场法治主题宣讲在浙江安吉余村的绿水青山间热闹开场。</p><p>　　来自浙江大学、清华大学、北京大学等10余所高校的学生讲师、相关地方的团干部、青年律师等近70名青年代表组成宣讲团，结合法典内容，把环境污染责任、生态保护补偿转化等案例讲给老百姓。</p><p>　　“这次由浙江大学牵头，将各校青年聚到这里，就是让大家先一起下基层、一起备课、一起宣讲，再带着故事回到各自的领域，让青年普法的声音传得更远。”浙江大学光华法学院教授钭晓东说。</p><p>　　村干部是乡村治理中的重要力量，其法律知识水平直接影响治理成效。</p><p>　　“很多老百姓遇到借钱、分家继承的纠纷，不知道怎么用法律维护自己的权益，我们得用大家听得懂的方式讲明白。”在重庆梁平区袁驿镇民主村的院坝里，西南政法大学民法典宣讲团成员、本科生陈一诺和同伴们，面向村干部开展普法宣讲。</p><p>　　近年来，西南政法大学大学生法治宣讲团面向村（社区）干部“定制”法治课，紧贴乡村治理中的土地流转、邻里纠纷等现实难题精准释法。其目前累计开展普法活动7000余场，还带动“法律明白人”、村民一起学法用法。</p><p>　　近期，四川省“百名法学家百场报告会”法治宣讲团的法学家、法律工作者深入甘孜、阿坝、凉山等地区，开展“点单式”宣讲。从校园到机关、从高原牧区到田间调解室，宣讲团用身边的法讲身边的事，覆盖群众超2万人次，让法治服务下沉到基层、送到家门口。</p><p>　　党的十八大以来，各地“双百”活动深入机关、高校、企业、社区、乡村，累计开展线上线下活动62万场，受众近2亿人次，覆盖面和影响力持续扩大，为弘扬社会主义法治精神、建设社会主义法治文化、提升全民法治素养发挥了积极作用。</p><p>　　（本报记者张璁、施钰、银燕、李亚楠、刘新吾、田先进、窦瀚洋）</p><!--/enpcontent--><!--enpproperty <date>2026-11-26 00:00:00:0</date><author>本报记者</author><subtitle></subtitle><introtitle><p> 各地深入开展“强国复兴有我”群众性主题宣传教育活动 </p></introtitle><keyword></keyword><paperarticleid>30193230</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/26/content_30193230.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/26/content_30193230.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 法治精神浸润千家万户 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

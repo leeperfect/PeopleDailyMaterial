@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> “赣小橙”的兴农路 </title>
+		<meta name="author" content='第002版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.734248,30.99559925,194.803264,30.99559925,194.803264,82.2332225,3.734248,82.2332225" shape="polygon" href="content_30193536.html"><Area coords="396.452652,74.00990025,396.452652,30.99559925,205.383636,30.99559925,205.383636,74.00990025,205.383636,319.444447,396.452652,319.444447" shape="polygon" href="content_30193537.html"><Area coords="3.734248,92.98679775000001,194.803264,92.98679775000001,194.803264,225.192517,3.734248,225.192517" shape="polygon" href="content_30193538.html"><Area coords="3.734248,235.31352900000002,194.803264,235.31352900000002,194.803264,320.70957350000003,3.734248,320.70957350000003" shape="polygon" href="content_30193539.html"><Area coords="3.734248,329.565459,92.111448,329.565459,92.111448,419.3894405,3.734248,419.3894405" shape="polygon" href="content_30193540.html"><Area coords="102.691816,329.565459,396.452652,329.565459,396.452652,571.2046205,102.691816,571.2046205" shape="polygon" href="content_30193541.html"><Area coords="92.111448,439.6314645,92.111448,425.08250974999993,3.734248,425.08250974999993,3.734248,439.6314645,3.734248,476.320133,92.111448,476.320133" shape="polygon" href="content_30193542.html"><Area coords="92.111448,496.562157,92.111448,482.01320225,92.111448,482.01320225,3.734248,482.01320225,3.734248,482.01320225,3.734248,496.562157,3.734248,519.334434,92.111448,519.334434" shape="polygon" href="content_30193543.html"><Area coords="92.111448,539.576458,92.111448,525.0275032499999,92.111448,525.0275032499999,3.734248,525.0275032499999,3.734248,525.0275032499999,3.734248,539.576458,3.734248,571.2046205,92.111448,571.2046205" shape="polygon" href="content_30193544.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/28/8b5558d1-f7c9-4cd8-a39e-4fda66235595.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第02版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193536.html"> 李强将与全球主要国际经济组织负责人举行“1+10”对话会 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193537.html"> 携手共建现代化人民城市 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193538.html"> 同心共绘新时代中加命运共同体新画卷（大使随笔） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193539.html"> 图片报道 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193540.html"> 陈文清访问奥地利 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193541.html"> “赣小橙”的兴农路 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193542.html"> 中国记协举办第200期新闻茶座  聚焦亚太合作 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193543.html"> “临甲7号沙龙”聚焦APEC“中国年”成果 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193544.html"> 中斯人文交流活动在科伦坡举行 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月28日
+							Sat</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_05.html">05版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_06.html">06版：科技·新知</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_07.html">07版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_08.html">08版：文化遗产</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/28/node_02.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30193540.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193542.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　赣南初冬，连片丘陵披上金黄。江西省赣州市信丰县大塘埠镇长岗村的正大橙园里，山风一吹，果香扑鼻。</p>
+  <p>　　“咔嚓”一声，一颗名叫“赣小橙”的脐橙被果农从枝头剪下，从这里出发，将踏上一段新旅程。这段旅程，一头连着一条年产值超230亿元、品牌价值近700亿元的产业链，一头连着上百万老区群众的幸福生活。</p>
+  <p>　　赣南脐橙树，曾是帮老区拔掉穷根的“当家树”。</p>
+  <p>　　2023年10月，习近平总书记在江西考察时强调：“坚持产业兴农、质量兴农、绿色兴农，把农业建设成为大产业，加快建设农业强省。”</p>
+  <p>　　赣南脐橙，正是殷殷嘱托在红土地上最甜的回响。</p>
+  <p>　　曾经，无论丰年灾年，果农心中多有担忧：怕灾年减产、怕丰产压价、怕质量参差、怕市场起伏……</p>
+  <p>　　硕果飘香时节，跟着“赣小橙”走出果园，走过分选线、加工厂和出海口，能够看到赣南老区脐橙产业的“三级跳”：跳出“看天吃饭”的被动，跳出“卖原果”的低端，跳出“内销内卷”的局限。一步步化解发展中的烦恼，塑造乡村全面振兴的新优势。</p>
+  <p><strong>　　第一站：老果园里的新起点</strong></p>
+  <p>　　刚离枝的“赣小橙”，被装进果筐。接下来的路，不用自己“走”。</p>
+  <p>　　无人机吊着果子越过缓坡，两分钟便轻巧落在运输车前。</p>
+  <p>　　果子长得饱满，秘密藏在中控室里。</p>
+  <p>　　信丰县正大农业发展有限公司总经理肖蒋标，正在盯着他的“新农具”：屏幕上，水肥、虫情、气象数据跳动。管道顺着丘陵蜿蜒起伏。轻点手机，细密的防病电解水雾弥漫林间，宛如仙境。</p>
+  <p>　　“过去要15个人干3天的活，现在3个多小时就收工。”肖蒋标笑言。</p>
+  <p>　　一颗果子，在赣南老区接力种了半个多世纪。</p>
+  <p>　　老区丘陵多、水田少，荒山种不出庄稼，要拔掉穷根就得另找出路。</p>
+  <p>　　1970年，在信丰安西园艺场任技术员的袁守根，赴湖南邵阳选购柑橘苗木。听说当地从国外引进了新品种脐橙，品质好，但挂果率低。</p>
+  <p>　　“能不能试试？”袁守根选下一批树苗，扛回信丰。</p>
+  <p>　　选了一块朝南向阳的小山包，把苗栽下去，袁守根就在旁边搭起棚子，建起“哨岗”，日复一日观察、记录。</p>
+  <p>　　控制夏梢、提高着果率，山地套种绿肥……第三年，156株树苗挂果，次年收获约200公斤。</p>
+  <p>　　1976年，20颗脐橙被送到广交会试销，香港客商一眼看中。随后，在香港市场，每公斤脐橙卖出36港元的高价。</p>
+  <p>　　在袁守根的带动下，县里将脐橙发展作为示范产业。县领导带着党员干部下地示范种苗，不断引育，终于选出适合红土地的当家品种。“赣小橙”的祖辈，扎下了根。<br></p>
+  <p>　　上世纪90年代，“山上再造”“兴果富民”号角吹响，引导老区群众种橙脱贫。1992年，肖蒋标的叔伯看到先种的人家盖起小洋楼，也扛锄头上山，从15亩起步，种下这片果园的第一批橙树。</p>
+  <p>　　2012年，《国务院关于支持赣南等原中央苏区振兴发展的若干意见》出台，明确提出支持脐橙等特色产业发展。</p>
+  <p>　　这一年，在外创业的肖蒋标回到信丰，接手老果园，扩种到2000亩。买苗有补贴，买农机有补助，政策一路托举。他请来袁守根做顾问，红火时年产400万斤。</p>
+  <p>　　然而，一场危机不期而至——黄龙病来了。</p>
+  <p>　　这种病靠木虱传播，染上后只能砍树。2022年，肖蒋标的2000亩果树全砍了。</p>
+  <p>　　面对推倒重来的困境，老区没有认输。为帮助果农重建家园，中央和省市财政累计投入超5亿元专项资金防控黄龙病。</p>
+  <p>　　“砍掉病树、重新买苗都有补贴，市里还引导果农联防联控、推广无毒苗木。”肖蒋标介绍。</p>
+  <p>　　2023年，肖蒋标种下新苗，宽行窄株高起垄，方便机械化操作；1/3果树选育“赣脐5号”早熟品种，比普通脐橙早20天上市。今年第一年挂果，每棵树产量可达三四十斤。</p>
+  <p>　　这一代“赣小橙”，比过去长得更壮了。</p>
+  <p><strong>　　第二站：流水线上的新身价</strong></p>
+  <p>　　眼下正值上市旺季，装满“赣小橙”的果筐，被卡车拖进了果园边的正大农业发展有限公司脐橙分选厂。</p>
+  <p>　　机械臂翻转果筐，橙子“哗啦”一下铺满流水线。清洗、刷干、杀菌，“洗澡”后，“赣小橙”们在4个通道上排着队，迎来体检环节。</p>
+  <p>　　滚轮上，几十个摄像头连续闪烁，看出它果面光洁、色泽均匀，横径82毫米，是个标准的“2L”号果。前方的电子秤动态称重，果大分量足。再往前，是近红外光谱“CT扫描”，光线一打，直接看透果肉，测出“赣小橙”糖度高达14.2%。</p>
+  <p>　　现场，48个分选出口全开，几吨重的橙子如流水般穿梭。中控室的电脑后台正飞速测算每一颗果子的综合得分。</p>
+  <p>　　得分一出，果托“啪”的一声，将“赣小橙”精准拨进“特级果”出口。</p>
+  <p>　　“这套算法，其实是在执行新国标。”看着屏幕上跳跃的数据，肖蒋标说，“好果子终于能证明自己了。”</p>
+  <p>　　说起脐橙分级，赣州市果业发展中心副主任温明生如数家珍：最早只有统货，俗称“一树下”，后来按大小重量分、能识别果皮瑕疵。但糖度藏在里面，只能切开抽样或凭经验估。碰上大年，客商一句“不够甜”，就把整车果压到1.2元一斤，果农只能干瞪眼。</p>
+  <p>　　痛点，逼出了装备升级。</p>
+  <p>　　“赣小橙”用的“体检”设备，来自本地企业绿萌科技股份有限公司。公司董事长朱壹果农出身，深知痛点，带着团队跨界转型，造分选机。</p>
+  <p>　　为了让更多果园买得起分选设备，市级财政先补贴，又帮助纳入国家和省级农机补贴目录。目前，绿萌设备为80%的赣南脐橙做分选，市场份额国内第一。</p>
+  <p>　　机器跑多了，积累的海量数据，成为修订新标准的底气。</p>
+  <p>　　“由市果业发展中心牵头起草的《脐橙》新国标，今年7月1日起实施，顺应了产业从‘看颜值’向‘重品质’的科学转变。”温明生说，把糖度等内在指标拉高，也倒逼果农种出好果子。</p>
+  <p>　　修订国标之前，经过了小范围市场试水。赣州联合深圳开展质量分级试点，两地互认标准。拿到“A+”级评定的果子，可直接进驻深圳高端商超，售价比普通果高出30%——给“赣小橙”发了一张直通粤港澳大湾区市场的“品质身份证”。</p>
+  <p>　　流水线尽头，特级果“赣小橙”，零售一斤最高卖到8元。带着这个新身价，它即将走出大山，走向广阔市场。</p>
+  <p><strong>　　第三站：岔路口前的新赛道</strong></p>
+  <p>　　做完“体检”，那些个头偏小、其貌不扬的等外果“兄弟们”和“赣小橙”走到了分别的岔路口。</p>
+  <p>　　以前，它们常面临“卖不掉、卖不好”的困境。仅赣南，每年就有约40万吨的等外果被拉去马路边贱卖。</p>
+  <p>　　但这次，“兄弟们”坐上运输车，远赴70公里外的安远县，开启了一场“重生”之旅。</p>
+  <p>　　在江西果然食品有限公司，50台自动削皮机同时开工，帮果子脱掉黄色的“外衣”，实现果皮分离。</p>
+  <p>　　过去被当废料扔掉的果皮，现在成了香饽饽。</p>
+  <p>　　皮切成丁，倒入大铁罐，启动冷冻皮油分离——水渣结冰沉底，橙油浮在冰面。这便是能加工成香精、香水的毛油。</p>
+  <p>　　“一天处理1000吨脐橙，能提取两吨毛油，光这一项就能卖20万元！”公司董事长欧阳军指着铁罐说。</p>
+  <p>　　脱了“外衣”的果球在产线上继续翻滚，机械爪灵巧剥瓣，撕开白色“瓣衣”。瓣衣可提取果胶，肉囊可提取膳食纤维——曾经的边角料，现在一吨都在四五百元。</p>
+  <p>　　而透亮的橙汁，则进入零下40摄氏度的大冰库，微冰晶闪冻技术让它在5秒内结成橙冰，迅速锁鲜，去往头部商超和新茶饮品牌。</p>
+  <p>　　这便是“五分离、五重构”的技术魔法，让脐橙浑身是宝。“我们已把研发拓展到烘焙、馅料、冷饮等十大行业，开发出橙饼干、色拉酱等多款高附加值产品。”欧阳军说。</p>
+  <p>　　至此，等外果完成了“重生”。收进来每吨1000元，深加工后值5940元，身价一路追赶“赣小橙”。</p>
+  <p>　　今年，果然食品还拿下了国家优势特色产业集群项目，分3年获530万元中央财政资金支持，从研发到加工如虎添翼。</p>
+  <p>　　从鲜果的20%利润率，到深加工50%以上的利润率，不仅消化了滞销果、挖潜增收，还提升了产业的抗风险韧性。如今，赣南的深加工企业已有27家，助力脐橙实现“季产年销”。</p>
+  <p>　　这条现代化产业链，红利为老区人所共享。</p>
+  <p>　　安远县鹤子镇果农郭祥华，种了320棵脐橙树，往年总有一两万斤等外果卖不上价。2023年，他加入果然食品订单保价收购体系，每年等外果这一项就能增收6000多元。农闲时，老郭还会进果然务工“挣外快”。</p>
+  <p>　　果然食品的150名员工中，既有返乡女工，也有老郭这样种完橙就进厂的季节工。企业以订单保底价收果，带动5000多户农户户均年增收5000元以上。仅安远县，脐橙产业链已带动16万人就业创业。</p>
+  <p>　　从“卖果子”到“卖品牌”“卖精加工”，岔路口上，脐橙“兄弟们”的出路更宽了。</p>
+  <p><strong>　　第四站：报关单上的新舞台</strong></p>
+  <p>　　“画面放大，重点看果箱内部……”</p>
+  <p>　　龙南海关视频会议室，大屏正切换着各地果园抽检画面。屏幕这头是“云端”查验，镜头一转，几十公里外的正大农业脐橙分选厂，海关查验人员熟练地开箱、核对后，一份检验检疫电子底账随即生成。</p>
+  <p>　　“100万斤，准备发往俄罗斯！”肖蒋标坐在电脑前，打开国际贸易单一窗口，指尖轻点，报关完成。这是正大农业首次敲开俄罗斯市场大门。</p>
+  <p>　　为了让鲜果抢“鲜”出国，海关开辟了绿色通道，推行“5+2”预约查检。</p>
+  <p>　　“周六预约，周日工作人员就上门了。”出国手续办妥，“赣小橙”整装待发，肖蒋标为它预约了3天后从赣州国际陆港出发的中欧班列。</p>
+  <p>　　得益于江西内陆开放型经济试验区建设，从赣州国际陆港出发，出海更快、成本更低。“批发出口价每斤3元，到了俄罗斯的商超，身价还能翻倍！”肖蒋标说。</p>
+  <p>　　过去，不少小果园因为规模小，很难拿到出口订单。去年开始，龙南海关创新推出“1+N”集群注册模式。正大农业作为“龙头果园”，带着周边200多家小果园一起干，统一种植标准、共享出口资质……目前，已有6家小果园拿到了出海“通行证”。</p>
+  <p>　　跟着“赣小橙”一起跨海越洋的“发小们”，越来越多了。2025年，龙南海关辖区赣南脐橙出口量达2.31万吨，同比增长77%；今年前10个月，出口量2.29万吨，同比增长1.2倍，足迹遍布24个国家和地区。</p>
+  <p>　　远赴海外的“赣小橙”乘风破浪，留在国内的“手足”同样精彩。</p>
+  <p>　　在龙南，乡镇基层党组织带领果农创新跨界融合消费场景，南武当山景区旁，南亨脐橙场成为许多游客打卡点，挑果、尝鲜、观景，高峰期一周接待超3000人次；桃江乡马槽山脐橙园，城里人花1380元认领一棵树当“橙主”，600多棵树被抢认。</p>
+  <p>　　在更广阔的市场端，电商销售已占三成多。溯源直播、网红带货等新手段层出不穷。“主攻城市营销”正火热：赣州18个县区各自锁定目标，深耕全国36个大中城市。龙南市主攻哈尔滨市场，从最初当地人“没听说过赣南脐橙”，到现在一年卖出500万斤。</p>
+  <p>　　从老党员带头试种第一棵苗，到政策一路托举。目前种植面积达190万亩、种果农户超13万户的百亿大产业，赣南脐橙的每一次跨越，都写着老区群众的韧劲与红土地的沧桑巨变。</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-28 00:00:00:0</date><author>本报记者  杨  义  姚雪青  周  欢</author><subtitle><p> ——从一颗脐橙看赣南老区的产业跃迁 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193541</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193541.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/28/content_30193541.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “赣小橙”的兴农路 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> “赣小橙”的兴农路 </p></h1>
+						<h2><p> ——从一颗脐橙看赣南老区的产业跃迁 </p></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  杨  义  姚雪青  周  欢
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月28日</span>&nbsp;第&nbsp;02&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　赣南初冬，连片丘陵披上金黄。江西省赣州市信丰县大塘埠镇长岗村的正大橙园里，山风一吹，果香扑鼻。</p><p>　　“咔嚓”一声，一颗名叫“赣小橙”的脐橙被果农从枝头剪下，从这里出发，将踏上一段新旅程。这段旅程，一头连着一条年产值超230亿元、品牌价值近700亿元的产业链，一头连着上百万老区群众的幸福生活。</p><p>　　赣南脐橙树，曾是帮老区拔掉穷根的“当家树”。</p><p>　　2023年10月，习近平总书记在江西考察时强调：“坚持产业兴农、质量兴农、绿色兴农，把农业建设成为大产业，加快建设农业强省。”</p><p>　　赣南脐橙，正是殷殷嘱托在红土地上最甜的回响。</p><p>　　曾经，无论丰年灾年，果农心中多有担忧：怕灾年减产、怕丰产压价、怕质量参差、怕市场起伏……</p><p>　　硕果飘香时节，跟着“赣小橙”走出果园，走过分选线、加工厂和出海口，能够看到赣南老区脐橙产业的“三级跳”：跳出“看天吃饭”的被动，跳出“卖原果”的低端，跳出“内销内卷”的局限。一步步化解发展中的烦恼，塑造乡村全面振兴的新优势。</p><p><strong>　　第一站：老果园里的新起点</strong></p><p>　　刚离枝的“赣小橙”，被装进果筐。接下来的路，不用自己“走”。</p><p>　　无人机吊着果子越过缓坡，两分钟便轻巧落在运输车前。</p><p>　　果子长得饱满，秘密藏在中控室里。</p><p>　　信丰县正大农业发展有限公司总经理肖蒋标，正在盯着他的“新农具”：屏幕上，水肥、虫情、气象数据跳动。管道顺着丘陵蜿蜒起伏。轻点手机，细密的防病电解水雾弥漫林间，宛如仙境。</p><p>　　“过去要15个人干3天的活，现在3个多小时就收工。”肖蒋标笑言。</p><p>　　一颗果子，在赣南老区接力种了半个多世纪。</p><p>　　老区丘陵多、水田少，荒山种不出庄稼，要拔掉穷根就得另找出路。</p><p>　　1970年，在信丰安西园艺场任技术员的袁守根，赴湖南邵阳选购柑橘苗木。听说当地从国外引进了新品种脐橙，品质好，但挂果率低。</p><p>　　“能不能试试？”袁守根选下一批树苗，扛回信丰。</p><p>　　选了一块朝南向阳的小山包，把苗栽下去，袁守根就在旁边搭起棚子，建起“哨岗”，日复一日观察、记录。</p><p>　　控制夏梢、提高着果率，山地套种绿肥……第三年，156株树苗挂果，次年收获约200公斤。</p><p>　　1976年，20颗脐橙被送到广交会试销，香港客商一眼看中。随后，在香港市场，每公斤脐橙卖出36港元的高价。</p><p>　　在袁守根的带动下，县里将脐橙发展作为示范产业。县领导带着党员干部下地示范种苗，不断引育，终于选出适合红土地的当家品种。“赣小橙”的祖辈，扎下了根。<br></p><p>　　上世纪90年代，“山上再造”“兴果富民”号角吹响，引导老区群众种橙脱贫。1992年，肖蒋标的叔伯看到先种的人家盖起小洋楼，也扛锄头上山，从15亩起步，种下这片果园的第一批橙树。</p><p>　　2012年，《国务院关于支持赣南等原中央苏区振兴发展的若干意见》出台，明确提出支持脐橙等特色产业发展。</p><p>　　这一年，在外创业的肖蒋标回到信丰，接手老果园，扩种到2000亩。买苗有补贴，买农机有补助，政策一路托举。他请来袁守根做顾问，红火时年产400万斤。</p><p>　　然而，一场危机不期而至——黄龙病来了。</p><p>　　这种病靠木虱传播，染上后只能砍树。2022年，肖蒋标的2000亩果树全砍了。</p><p>　　面对推倒重来的困境，老区没有认输。为帮助果农重建家园，中央和省市财政累计投入超5亿元专项资金防控黄龙病。</p><p>　　“砍掉病树、重新买苗都有补贴，市里还引导果农联防联控、推广无毒苗木。”肖蒋标介绍。</p><p>　　2023年，肖蒋标种下新苗，宽行窄株高起垄，方便机械化操作；1/3果树选育“赣脐5号”早熟品种，比普通脐橙早20天上市。今年第一年挂果，每棵树产量可达三四十斤。</p><p>　　这一代“赣小橙”，比过去长得更壮了。</p><p><strong>　　第二站：流水线上的新身价</strong></p><p>　　眼下正值上市旺季，装满“赣小橙”的果筐，被卡车拖进了果园边的正大农业发展有限公司脐橙分选厂。</p><p>　　机械臂翻转果筐，橙子“哗啦”一下铺满流水线。清洗、刷干、杀菌，“洗澡”后，“赣小橙”们在4个通道上排着队，迎来体检环节。</p><p>　　滚轮上，几十个摄像头连续闪烁，看出它果面光洁、色泽均匀，横径82毫米，是个标准的“2L”号果。前方的电子秤动态称重，果大分量足。再往前，是近红外光谱“CT扫描”，光线一打，直接看透果肉，测出“赣小橙”糖度高达14.2%。</p><p>　　现场，48个分选出口全开，几吨重的橙子如流水般穿梭。中控室的电脑后台正飞速测算每一颗果子的综合得分。</p><p>　　得分一出，果托“啪”的一声，将“赣小橙”精准拨进“特级果”出口。</p><p>　　“这套算法，其实是在执行新国标。”看着屏幕上跳跃的数据，肖蒋标说，“好果子终于能证明自己了。”</p><p>　　说起脐橙分级，赣州市果业发展中心副主任温明生如数家珍：最早只有统货，俗称“一树下”，后来按大小重量分、能识别果皮瑕疵。但糖度藏在里面，只能切开抽样或凭经验估。碰上大年，客商一句“不够甜”，就把整车果压到1.2元一斤，果农只能干瞪眼。</p><p>　　痛点，逼出了装备升级。</p><p>　　“赣小橙”用的“体检”设备，来自本地企业绿萌科技股份有限公司。公司董事长朱壹果农出身，深知痛点，带着团队跨界转型，造分选机。</p><p>　　为了让更多果园买得起分选设备，市级财政先补贴，又帮助纳入国家和省级农机补贴目录。目前，绿萌设备为80%的赣南脐橙做分选，市场份额国内第一。</p><p>　　机器跑多了，积累的海量数据，成为修订新标准的底气。</p><p>　　“由市果业发展中心牵头起草的《脐橙》新国标，今年7月1日起实施，顺应了产业从‘看颜值’向‘重品质’的科学转变。”温明生说，把糖度等内在指标拉高，也倒逼果农种出好果子。</p><p>　　修订国标之前，经过了小范围市场试水。赣州联合深圳开展质量分级试点，两地互认标准。拿到“A+”级评定的果子，可直接进驻深圳高端商超，售价比普通果高出30%——给“赣小橙”发了一张直通粤港澳大湾区市场的“品质身份证”。</p><p>　　流水线尽头，特级果“赣小橙”，零售一斤最高卖到8元。带着这个新身价，它即将走出大山，走向广阔市场。</p><p><strong>　　第三站：岔路口前的新赛道</strong></p><p>　　做完“体检”，那些个头偏小、其貌不扬的等外果“兄弟们”和“赣小橙”走到了分别的岔路口。</p><p>　　以前，它们常面临“卖不掉、卖不好”的困境。仅赣南，每年就有约40万吨的等外果被拉去马路边贱卖。</p><p>　　但这次，“兄弟们”坐上运输车，远赴70公里外的安远县，开启了一场“重生”之旅。</p><p>　　在江西果然食品有限公司，50台自动削皮机同时开工，帮果子脱掉黄色的“外衣”，实现果皮分离。</p><p>　　过去被当废料扔掉的果皮，现在成了香饽饽。</p><p>　　皮切成丁，倒入大铁罐，启动冷冻皮油分离——水渣结冰沉底，橙油浮在冰面。这便是能加工成香精、香水的毛油。</p><p>　　“一天处理1000吨脐橙，能提取两吨毛油，光这一项就能卖20万元！”公司董事长欧阳军指着铁罐说。</p><p>　　脱了“外衣”的果球在产线上继续翻滚，机械爪灵巧剥瓣，撕开白色“瓣衣”。瓣衣可提取果胶，肉囊可提取膳食纤维——曾经的边角料，现在一吨都在四五百元。</p><p>　　而透亮的橙汁，则进入零下40摄氏度的大冰库，微冰晶闪冻技术让它在5秒内结成橙冰，迅速锁鲜，去往头部商超和新茶饮品牌。</p><p>　　这便是“五分离、五重构”的技术魔法，让脐橙浑身是宝。“我们已把研发拓展到烘焙、馅料、冷饮等十大行业，开发出橙饼干、色拉酱等多款高附加值产品。”欧阳军说。</p><p>　　至此，等外果完成了“重生”。收进来每吨1000元，深加工后值5940元，身价一路追赶“赣小橙”。</p><p>　　今年，果然食品还拿下了国家优势特色产业集群项目，分3年获530万元中央财政资金支持，从研发到加工如虎添翼。</p><p>　　从鲜果的20%利润率，到深加工50%以上的利润率，不仅消化了滞销果、挖潜增收，还提升了产业的抗风险韧性。如今，赣南的深加工企业已有27家，助力脐橙实现“季产年销”。</p><p>　　这条现代化产业链，红利为老区人所共享。</p><p>　　安远县鹤子镇果农郭祥华，种了320棵脐橙树，往年总有一两万斤等外果卖不上价。2023年，他加入果然食品订单保价收购体系，每年等外果这一项就能增收6000多元。农闲时，老郭还会进果然务工“挣外快”。</p><p>　　果然食品的150名员工中，既有返乡女工，也有老郭这样种完橙就进厂的季节工。企业以订单保底价收果，带动5000多户农户户均年增收5000元以上。仅安远县，脐橙产业链已带动16万人就业创业。</p><p>　　从“卖果子”到“卖品牌”“卖精加工”，岔路口上，脐橙“兄弟们”的出路更宽了。</p><p><strong>　　第四站：报关单上的新舞台</strong></p><p>　　“画面放大，重点看果箱内部……”</p><p>　　龙南海关视频会议室，大屏正切换着各地果园抽检画面。屏幕这头是“云端”查验，镜头一转，几十公里外的正大农业脐橙分选厂，海关查验人员熟练地开箱、核对后，一份检验检疫电子底账随即生成。</p><p>　　“100万斤，准备发往俄罗斯！”肖蒋标坐在电脑前，打开国际贸易单一窗口，指尖轻点，报关完成。这是正大农业首次敲开俄罗斯市场大门。</p><p>　　为了让鲜果抢“鲜”出国，海关开辟了绿色通道，推行“5+2”预约查检。</p><p>　　“周六预约，周日工作人员就上门了。”出国手续办妥，“赣小橙”整装待发，肖蒋标为它预约了3天后从赣州国际陆港出发的中欧班列。</p><p>　　得益于江西内陆开放型经济试验区建设，从赣州国际陆港出发，出海更快、成本更低。“批发出口价每斤3元，到了俄罗斯的商超，身价还能翻倍！”肖蒋标说。</p><p>　　过去，不少小果园因为规模小，很难拿到出口订单。去年开始，龙南海关创新推出“1+N”集群注册模式。正大农业作为“龙头果园”，带着周边200多家小果园一起干，统一种植标准、共享出口资质……目前，已有6家小果园拿到了出海“通行证”。</p><p>　　跟着“赣小橙”一起跨海越洋的“发小们”，越来越多了。2025年，龙南海关辖区赣南脐橙出口量达2.31万吨，同比增长77%；今年前10个月，出口量2.29万吨，同比增长1.2倍，足迹遍布24个国家和地区。</p><p>　　远赴海外的“赣小橙”乘风破浪，留在国内的“手足”同样精彩。</p><p>　　在龙南，乡镇基层党组织带领果农创新跨界融合消费场景，南武当山景区旁，南亨脐橙场成为许多游客打卡点，挑果、尝鲜、观景，高峰期一周接待超3000人次；桃江乡马槽山脐橙园，城里人花1380元认领一棵树当“橙主”，600多棵树被抢认。</p><p>　　在更广阔的市场端，电商销售已占三成多。溯源直播、网红带货等新手段层出不穷。“主攻城市营销”正火热：赣州18个县区各自锁定目标，深耕全国36个大中城市。龙南市主攻哈尔滨市场，从最初当地人“没听说过赣南脐橙”，到现在一年卖出500万斤。</p><p>　　从老党员带头试种第一棵苗，到政策一路托举。目前种植面积达190万亩、种果农户超13万户的百亿大产业，赣南脐橙的每一次跨越，都写着老区群众的韧劲与红土地的沧桑巨变。</p><!--/enpcontent--><!--enpproperty <date>2026-11-28 00:00:00:0</date><author>本报记者  杨  义  姚雪青  周  欢</author><subtitle><p> ——从一颗脐橙看赣南老区的产业跃迁 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193541</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193541.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/28/content_30193541.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “赣小橙”的兴农路 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

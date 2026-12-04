@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 青春小店  装下生活与梦想（经济聚焦） </title>
+		<meta name="author" content='第011版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.52,31.1075,212.4,31.1075,212.4,291.525,3.52,291.525" shape="polygon" href="content_30192832.html"><Area coords="223.0,31.1075,392.92,31.1075,392.92,148.695,223.0,148.695" shape="polygon" href="content_30192833.html"><Area coords="223.0,159.3325,396.48,159.3325,396.48,281.6925,223.0,281.6925" shape="polygon" href="content_30192834.html"><Area coords="3.52,297.04499999999996,396.08,297.04499999999996,396.08,571.3775,3.52,571.3775" shape="polygon" href="content_30192835.html"><Area coords="223.0,287.5575,396.48,287.5575,396.48,291.18,223.0,291.18" shape="polygon" href="content_30192836.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/24/4f422b88-549e-4483-996b-48ae3e386247.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第11版：经济
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192832.html"> 青春小店  装下生活与梦想（经济聚焦） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192833.html"> 国际酒店集团为何看好新疆（经济时评） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192834.html"> 数据瞄得准  破解融资难 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192835.html"> 四川成都深耕科产融合  培育新质生产力 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192836.html"> 本版责编：吴  燕  韩文榕  胡  芊 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月24日
+							Tue</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_10.html">10版：特别报道</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_11.html">11版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_13.html">13版：生态</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_14.html">14版：专题</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_17.html">17版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_18.html">18版：党建</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/24/node_11.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192833.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　今年4月，共青团中央等15部门联合印发《关于深化青年发展型城市建设&nbsp;&nbsp;助力建设现代化人民城市的意见》，明确提出系统优化青年“进得来、留得下、住得安、能成业”的发展环境；结合15分钟生活圈建设，鼓励“青春小店”等发展。</p>
+  <p>　　助力青春小店有何特色措施？经营者们感受如何？记者走访上海、山东济南、湖南长沙等地，探寻青春小店的成长密码。</p>
+  <p>　　——编&nbsp;&nbsp;者&nbsp;&nbsp;</p>
+  <p>　　</p>
+  <p>　　上海——</p>
+  <p>　　为青年创业提供超低成本机会</p>
+  <p>　　走进上海市长宁区愚园路1046号，不足10平方米的“故事商店”摆满绘本、徽章、卡片。这里是由当地江苏路街道支持打造的公益性共创空间，作为青年创业孵化的“试验田”，同时联动学校、企业等开展公益活动、非遗体验等。</p>
+  <p>　　“只要你有合适的创业想法，我们就给空间、时间。”负责审核店长申请的长宁区社趣更馨营造中心理事长许引兰说，“流水”的店长大多是希望拥有一家店铺的90后、00后，经筛选后在“故事商店”试水。</p>
+  <p>　　开店涉及房租、水电、人工等成本，对于青年创业者来说，都是不小的开支。在“故事商店”试水的一个月里，青年创业者能与顾客共创内容，丰富营业模式。“超旺地段、超好空间、超低成本都给你，能否做出成绩，反映创业实力。”上任店长说。</p>
+  <p>　　百年愚园路，2023年获评为国家级旅游休闲街区。轻餐饮、时尚潮牌、主题快闪、艺术展陈……愚园路上一铺难求。但愚园路更愿意留下这片“苗圃”，让青年群体有更多机会释放创造力。</p>
+  <p>　　“年轻人在哪里聚集，新的消费场景就在哪里生长。”共青团长宁区委常委、服务和权益保护部部长王孝妹说。共青团上海市委联合市商务委等部门出台的支持青春经济创新发展措施提出，加快发展青春经济集聚区，培育青春经济特色商圈、商街、商场，同时提供优质创业空间和针对性创业服务。</p>
+  <p>　　几年下来，“故事商店”成功率不低。独立小众香氛品牌荒核经营快闪店后，增强了开设实体门店的信心；90后店主慧慧，去年因线上粉丝数少未能通过店长申请，今年达标后成功入驻，如今她的“三点花铺”已营业。</p>
+  <p>　　山东济南——</p>
+  <p>　　主理人获评城市高层次人才</p>
+  <p>　　“拿到认定结果特别意外。”在山东济南经营百花洲文创集物社和百小花茶铺的90后小伙杜航，多了一个新身份：济南市高层次人才（E类）。</p>
+  <p>　　杜航出身中医药世家，2024年，百花洲历史文化街区招募青年文创创业者，他动了心：“这片街区文脉深厚，我想让济南历史文化故事活起来。”</p>
+  <p>　　组建创业团队后，伙伴们埋首翻阅方志古籍、搜集口传民俗，把老城往事转化为鲜活文创：酒品“微醺曾太守”、古风首饰青萝簪、“把子肉冰淇淋”、“济南黄河米冰淇淋”……</p>
+  <p>　　创业之路并不轻松。“经营初期流量少，难出圈；经验少，怕走错路；资金少，不敢扩大经营……”杜航一度怀疑自己的决定。</p>
+  <p>　　转机出现在2025年。济南市创新实施“泉城青春小店”培育计划，面向年轻店主量身打造帮扶体系，杜航的店便在其列。团市委组织网络达人和青年博主探店，带来流量扶持；举办小店主理人座谈会，促进跨行业资源互助。多重扶持落地，杜航的小店客流攀升，生意日渐红火。</p>
+  <p>　　为做好青春小店赋能助力工作，济南还优化升级人才政策“双30条”，将优秀青春小店主理人纳入高层次人才评定范畴。2026年4月，首批获评名单出炉，杜航将证书截图发到家庭群。“父母把证书转发给亲戚，大家纷纷点赞。”杜航笑道。</p>
+  <p>　　配套人才红利同步落地：凭海右人才交通卡，杜航可连续3年免费乘坐济南公交、地铁；符合条件即可申领最高80万元人才信用贷……济南“泉城青春小店”培育计划已累计带动就业超500人，间接拉动周边灵活就业近千人。</p>
+  <p>　　身份有了，底气足了，杜航希望更好地回馈这座城市。他和团队用滴胶工艺做出“带走济南一汪泉”摆件，产品一上线，就登上了微博济南本地热搜。“我们正集中研发‘泉、柳、荷’主题系列文创。”杜航说，“我想把济南的故事，讲到更远的地方。”</p>
+  <p>　　湖南长沙——</p>
+  <p>　　让老手艺贴合新生代味蕾与审美</p>
+  <p>　　傍晚，湖南长沙天心区杜甫江阁旁的景观灯次第点亮，街边一家小店里，炒货琳琅满目。这是始于1836年、传承六代的王胖子炒货店旗舰店。近年来，这家百年老店主动寻求年轻化转型，借助湖南共青团青春小店公益计划，蜕变为扎根市井、拥抱新潮的标杆青春小店。</p>
+  <p>　　百年老店，何以激发青春活力？</p>
+  <p>　　“老手艺想要活下去，必须贴合新生代味蕾与审美。”品牌第六代传承人王昕宇说。</p>
+  <p>　　先改产品。她把湘式剁椒直接倒进炒货锅，推出剁椒味怪味豆，这款新品一上市，单店单日最高卖出500余罐。此后，茉莉花瓜子、榴莲瓜子等新口味接连落地。再改店面。80平方米的旗舰店在保留老店标志性筒子楼建筑基础上，外立面增设雅致竹制装饰。</p>
+  <p>　　2026年，湖南共青团青春小店公益计划启动，全省年内优选100家优质小店、打造10个榜样项目，王胖子炒货经过层层遴选登上榜单。金融配套，青春小店公益计划两万元奖励资助金成为门店首轮升级启动资金；长沙农商银行推出的普惠金融产品，为品牌拓店、生产线升级预留融资通道。</p>
+  <p>　　王昕宇带着母亲出镜抖音、视频号，还研发了炒货盲盒套餐，组合坚果、瓜子、特色零食试水新玩法，线上布局稳步推进。如今王胖子炒货手握长沙市级非遗技艺，在长沙开福区捞刀河建有标准化自有工厂，在长沙全市有4家直营门店，从依赖代加工厂转变为自主生产。</p>
+  <p>　　王昕宇还在共青团湖南省委牵头的创业星火营公益培训中，系统学习政策、新媒体运营、合规管理等全链条课程。“我计划继续深挖湘味创新，带着长沙老味道走出湖南。”王昕宇说。 </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  曹玲娟  李  蕊  杨  迅</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192832</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192832.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192832.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 青春小店  装下生活与梦想（经济聚焦） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 青春小店  装下生活与梦想（经济聚焦） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  曹玲娟  李  蕊  杨  迅
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月24日</span>&nbsp;第&nbsp;11&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　今年4月，共青团中央等15部门联合印发《关于深化青年发展型城市建设&nbsp;&nbsp;助力建设现代化人民城市的意见》，明确提出系统优化青年“进得来、留得下、住得安、能成业”的发展环境；结合15分钟生活圈建设，鼓励“青春小店”等发展。</p><p>　　助力青春小店有何特色措施？经营者们感受如何？记者走访上海、山东济南、湖南长沙等地，探寻青春小店的成长密码。</p><p>　　——编&nbsp;&nbsp;者&nbsp;&nbsp;</p><p>　　</p><p>　　上海——</p><p>　　为青年创业提供超低成本机会</p><p>　　走进上海市长宁区愚园路1046号，不足10平方米的“故事商店”摆满绘本、徽章、卡片。这里是由当地江苏路街道支持打造的公益性共创空间，作为青年创业孵化的“试验田”，同时联动学校、企业等开展公益活动、非遗体验等。</p><p>　　“只要你有合适的创业想法，我们就给空间、时间。”负责审核店长申请的长宁区社趣更馨营造中心理事长许引兰说，“流水”的店长大多是希望拥有一家店铺的90后、00后，经筛选后在“故事商店”试水。</p><p>　　开店涉及房租、水电、人工等成本，对于青年创业者来说，都是不小的开支。在“故事商店”试水的一个月里，青年创业者能与顾客共创内容，丰富营业模式。“超旺地段、超好空间、超低成本都给你，能否做出成绩，反映创业实力。”上任店长说。</p><p>　　百年愚园路，2023年获评为国家级旅游休闲街区。轻餐饮、时尚潮牌、主题快闪、艺术展陈……愚园路上一铺难求。但愚园路更愿意留下这片“苗圃”，让青年群体有更多机会释放创造力。</p><p>　　“年轻人在哪里聚集，新的消费场景就在哪里生长。”共青团长宁区委常委、服务和权益保护部部长王孝妹说。共青团上海市委联合市商务委等部门出台的支持青春经济创新发展措施提出，加快发展青春经济集聚区，培育青春经济特色商圈、商街、商场，同时提供优质创业空间和针对性创业服务。</p><p>　　几年下来，“故事商店”成功率不低。独立小众香氛品牌荒核经营快闪店后，增强了开设实体门店的信心；90后店主慧慧，去年因线上粉丝数少未能通过店长申请，今年达标后成功入驻，如今她的“三点花铺”已营业。</p><p>　　山东济南——</p><p>　　主理人获评城市高层次人才</p><p>　　“拿到认定结果特别意外。”在山东济南经营百花洲文创集物社和百小花茶铺的90后小伙杜航，多了一个新身份：济南市高层次人才（E类）。</p><p>　　杜航出身中医药世家，2024年，百花洲历史文化街区招募青年文创创业者，他动了心：“这片街区文脉深厚，我想让济南历史文化故事活起来。”</p><p>　　组建创业团队后，伙伴们埋首翻阅方志古籍、搜集口传民俗，把老城往事转化为鲜活文创：酒品“微醺曾太守”、古风首饰青萝簪、“把子肉冰淇淋”、“济南黄河米冰淇淋”……</p><p>　　创业之路并不轻松。“经营初期流量少，难出圈；经验少，怕走错路；资金少，不敢扩大经营……”杜航一度怀疑自己的决定。</p><p>　　转机出现在2025年。济南市创新实施“泉城青春小店”培育计划，面向年轻店主量身打造帮扶体系，杜航的店便在其列。团市委组织网络达人和青年博主探店，带来流量扶持；举办小店主理人座谈会，促进跨行业资源互助。多重扶持落地，杜航的小店客流攀升，生意日渐红火。</p><p>　　为做好青春小店赋能助力工作，济南还优化升级人才政策“双30条”，将优秀青春小店主理人纳入高层次人才评定范畴。2026年4月，首批获评名单出炉，杜航将证书截图发到家庭群。“父母把证书转发给亲戚，大家纷纷点赞。”杜航笑道。</p><p>　　配套人才红利同步落地：凭海右人才交通卡，杜航可连续3年免费乘坐济南公交、地铁；符合条件即可申领最高80万元人才信用贷……济南“泉城青春小店”培育计划已累计带动就业超500人，间接拉动周边灵活就业近千人。</p><p>　　身份有了，底气足了，杜航希望更好地回馈这座城市。他和团队用滴胶工艺做出“带走济南一汪泉”摆件，产品一上线，就登上了微博济南本地热搜。“我们正集中研发‘泉、柳、荷’主题系列文创。”杜航说，“我想把济南的故事，讲到更远的地方。”</p><p>　　湖南长沙——</p><p>　　让老手艺贴合新生代味蕾与审美</p><p>　　傍晚，湖南长沙天心区杜甫江阁旁的景观灯次第点亮，街边一家小店里，炒货琳琅满目。这是始于1836年、传承六代的王胖子炒货店旗舰店。近年来，这家百年老店主动寻求年轻化转型，借助湖南共青团青春小店公益计划，蜕变为扎根市井、拥抱新潮的标杆青春小店。</p><p>　　百年老店，何以激发青春活力？</p><p>　　“老手艺想要活下去，必须贴合新生代味蕾与审美。”品牌第六代传承人王昕宇说。</p><p>　　先改产品。她把湘式剁椒直接倒进炒货锅，推出剁椒味怪味豆，这款新品一上市，单店单日最高卖出500余罐。此后，茉莉花瓜子、榴莲瓜子等新口味接连落地。再改店面。80平方米的旗舰店在保留老店标志性筒子楼建筑基础上，外立面增设雅致竹制装饰。</p><p>　　2026年，湖南共青团青春小店公益计划启动，全省年内优选100家优质小店、打造10个榜样项目，王胖子炒货经过层层遴选登上榜单。金融配套，青春小店公益计划两万元奖励资助金成为门店首轮升级启动资金；长沙农商银行推出的普惠金融产品，为品牌拓店、生产线升级预留融资通道。</p><p>　　王昕宇带着母亲出镜抖音、视频号，还研发了炒货盲盒套餐，组合坚果、瓜子、特色零食试水新玩法，线上布局稳步推进。如今王胖子炒货手握长沙市级非遗技艺，在长沙开福区捞刀河建有标准化自有工厂，在长沙全市有4家直营门店，从依赖代加工厂转变为自主生产。</p><p>　　王昕宇还在共青团湖南省委牵头的创业星火营公益培训中，系统学习政策、新媒体运营、合规管理等全链条课程。“我计划继续深挖湘味创新，带着长沙老味道走出湖南。”王昕宇说。 </p><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  曹玲娟  李  蕊  杨  迅</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192832</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192832.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192832.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 青春小店  装下生活与梦想（经济聚焦） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 餐饮后厨有了智慧眼（大国小家） </title>
+		<meta name="author" content='第018版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.803488,28.99313875,396.196512,28.99313875,396.196512,129.50267875,3.803488,129.50267875" shape="polygon" href="content_30192275.html"><Area coords="3.803488,144.965688,396.196512,144.965688,396.196512,434.25277074999997,3.803488,434.25277074999997" shape="polygon" href="content_30192276.html"><Area coords="3.803488,443.9171465,396.196512,443.9171465,396.196512,571.4869512500001,3.803488,571.4869512500001" shape="polygon" href="content_30192277.html"><Area coords="322.66244,430.38701699999996,396.196512,430.38701699999996,396.196512,434.25277074999997,322.66244,434.25277074999997" shape="polygon" href="content_30192278.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/20/cf00e7e8-c586-41f4-9882-427af0cbf1ef.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第18版：民生
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192275.html"> “落叶缓扫”，留住秋意的美好（多棱镜） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192276.html"> 餐饮后厨有了智慧眼（大国小家） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192277.html"> 帮游客顺顺利利上山、平平安安下山（枝叶关情） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192278.html"> 本版责编：陆凡冰 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月20日
+							Fri</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_10.html">10版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_11.html">11版：政治</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_13.html">13版：记者调查</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_14.html">14版：生态</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_15.html">15版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_17.html">17版：视觉</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_18.html">18版：民生</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/20/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/20/node_18.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30192275.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192277.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　“舌尖安全”“外卖安全”是大众持续关切的民生问题。但餐饮后厨操作不规范、食材过期、冷链失控等风险隐蔽性强，传统监管多依靠现场抽检、群众举报，问题发现滞后。</p>
+  <p>　　市场监管总局试点推进“互联网+AI（人工智能）监管”，部分地区依托智能识别技术自动捕捉违规风险，实现隐患提前预警。AI开始嵌入食品安全监管全链条。新模式如何补齐传统监管短板，推动食品安全治理关口前移？记者进行了采访。</p>
+  <p>　　“互联网+AI监管”能对餐饮后厨24小时全自动巡检</p>
+  <p>　　“这家店评出来是65分，主要问题是，灶台表面有大量的深色油污，灶台下面有一个垃圾桶没有加盖，员工操作时，头发外露，没有戴工作帽。”浙江省市场监督管理局餐饮服务食品安全监督管理处副处长鲁捷盯着屏幕向记者介绍。</p>
+  <p>　　这是记者在浙江网络餐饮“AI+非现场监管”驾驶舱看到的演示。“AI+非现场监管”系统启动以后，AI就实时对浙江全省的19万多家商户进行随机抽取。鲁捷说，“比如这家店，打分后系统会把抓拍的图片、总体评价和改进建议，以短信的形式发送到商户的手机上，督促改进。”</p>
+  <p>　　去年11月，浙江省市场监督管理局推出“AI+非现场监管”系统，目前已运行一年。这套“AI+非现场监管”系统可以对后厨抓拍，进行静态集成评分，并自动生成整改意见实时推送给商户。同时，还能动态捕捉监控画面中包括夜间出现鼠迹、猫狗闯入、洗菜池洗拖把等12种违规问题，自动抓取、切片、固证后，实时推送给监管人员，实现24小时全自动巡检。</p>
+  <p>　　目前，“AI+非现场监管”系统已覆盖浙江全省所有的外卖商户，累计巡检460余万家次，抓拍鼠迹、从业人员违规行为视频1.3万余例，60分以下商户从近29%降至4%以下。鲁捷介绍，对于60分以下的商户，通过短信和AI呼叫，让商家自主整改，两次不整改的会推给监管人员上门进行监管。比如杭州萧山美霞小吃店，今年3月18日、21日AI抓拍均为59分，2次短信推送后商户自主整改，后厨环境有了明显改善，3月23日AI抓拍达到75分。</p>
+  <p>　　在市场监管总局指导下，多地市场监管部门依托“互联网+AI”技术试点推进食品安全智慧监管。中国消费者报社调研显示：湖北、北京、浙江等地搭建AI明厨亮灶、阳光智厨系统，依托智能摄像头24小时不间断巡检后厨，自动识别未佩戴工帽、生熟混放、环境卫生不达标等违规行为，形成“AI巡查—预警推送—商户整改—复核销号”闭环管理；江苏、福建运用AI开展食品标签智能预审，大幅压缩标签合规审核时长，从源头降低标签违法风险；天津、广西打通政企数据，联动外卖平台排查网络餐饮隐患，吸纳外卖骑手等社会群体以食安监督员等身份参与社会共治。</p>
+  <p>　　“从‘明厨亮灶’到‘互联网+明厨亮灶’，再发展到‘互联网+明厨亮灶+AI监管’，AI的嵌入进一步提高了监管效率，过去只是能看到画面和人工核查，现在能通过算法发现一些问题，包括AI自动巡检、抓拍和预警。”中国人民大学食品安全治理协同创新中心研究员孙娟娟说，“这让非现场检查更有操作性，有助于优化有限行政资源的配置，地方政府也基于此给加入明厨亮灶的入网经营者提供行政便利，比如对加装后未发现问题的餐饮店减少检查频次，联动平台对合规商家进行流量倾斜和宣传曝光，这对商家也是一种激励。”</p>
+  <p>　　提升对“幽灵外卖”“无堂食外卖”的监管效率</p>
+  <p>　　面对海量的外卖商户，“AI+非现场监管”系统能否发挥更大作用？</p>
+  <p>　　记者走进杭州外卖商户最密集的区域——萧山区，该区现有网络餐饮商户7300余家。“我们局能够从事餐饮监管的工作人员只有58人，此前一直面临着网络餐饮食品安全‘管不过来、管不到位、管不长久’的困境。”杭州市萧山区市场监督管理局局长吕意说，“‘AI+非现场监管’系统帮我们解决了大问题。”</p>
+  <p>　　强化网络餐饮食品安全监管要铲除平台上那些租借证照、使用虚假地址，甚至伪造证照的“幽灵外卖”。这些店铺多以低廉的价格吸引消费者，但其后厨往往存在环境脏乱差、食材来源不明、加工操作不规范等问题。</p>
+  <p>　　浙江的“AI+非现场监管”系统跟三大外卖平台打通数据接口，能自动对全省19万多家外卖商户的证照进行校验与比对，比对成功的商户，平台能够调用电子证照在平台上进行公示，杜绝“幽灵外卖”。</p>
+  <p>　　随着外卖产业的发展，出现了只做外卖、不提供现场就餐的“无堂食外卖”，其经营场所通常隐蔽、规模小、变动频繁，是网络餐饮食品安全投诉高发领域。</p>
+  <p>　　浙江没有采取“一刀切”关停的简单做法，在全国首创“无堂食外卖”聚集区“管理方+商户”自治管理模式，推动商户由分散隐蔽转向组团发展、由无人监管转向专业管护，从源头治理。</p>
+  <p>　　比如位于萧山区的“不难食集”是“无堂食外卖”聚集区，曾被许多人视为食品安全治理的“隐秘角落”。今年以来，萧山区创新构建商户自治、平台主治、属地常治、部门综治、清风督治、社会共治的“六治协同”治理体系，推动网络餐饮食品安全持续规范、常态长效。“不难食集”通过墙面地面翻新、管线隐形、档口统一、增设共享仓库，实现从“脏乱差”到“洁净美”的转变。</p>
+  <p>　　记者看到橙色烤漆棚架、雕花护栏和防滑木纹地板构成了小哥驿站，进入室内，商户门口是标准化的不锈钢取餐窗口，再进入商户后厨，则能看到摄像头接入“AI+非现场监管”系统。在“不难食集”经营肉蟹煲店的赵子明说，“装上摄像头能让消费者看到食品加工过程，增加对我们的信任。”</p>
+  <p>　　萧山区对接外卖平台，建立网络餐饮食品安全违规行为分级惩戒机制，明确限流、置休、下架三级惩戒标准，今年以来累计通告平台下架外卖商户160家。</p>
+  <p>　　浙江省市场监督管理局与外卖平台建立信用信息双向共享互认机制，将商户评价结果推送至外卖平台、纳入商户服务评分体系，并与平台流量分配、活动参与资格挂钩。比如美团对杭州“无堂食外卖”聚集区38家管理规范、信用良好的商户给予平台流量激励。</p>
+  <p>　　国家食品质量检验检测中心副主任程劲松建议，外卖平台可以对商户进行分级，没有明厨亮灶的，有明厨亮灶的，还有在明厨亮灶的基础上增加其他服务的，等等，让消费者按需选择，更明白地消费，让规范经营的商家获得正向回报。</p>
+  <p>　　全面推行尚面临AI能力迭代、成本分担等挑战</p>
+  <p>　　“冰箱上如果盖个被子，AI就会将其识别成床铺。”“AI能识别老鼠、猫狗，但对非法添加的物料无法识别。”“AI受光线、遮挡、角度变化影响，识别上还会有误差，能力仍在进阶当中。”……多位专家表示，AI大模型的识别准确度还需要时间训练，潜力仍然很大。</p>
+  <p>　　用“互联网+AI监管”赋能餐饮食品安全监管是一个方向，但全面推广仍面临一些挑战。中国农业大学食品科学与营养工程学院副教授朱毅说：“从实际落地看有一定难度，要钱、要设备、要人工、要时间，还要观念更新，一环都不能少。”</p>
+  <p>　　安装摄像头需要多少成本？杭州萧山区黄力成面馆最近要做网络餐饮，安装了中国电信的明厨亮灶，套餐包年360元，免费送一个摄像头。中国饭店协会副会长宋小溪介绍：“我们在行业调研中了解到，摄像头本身100多元比较正常，加上流量费、存储费，较便宜的一年200多元，较贵的400多元。这对利润微薄的中小商家而言是一笔需要认真权衡的开支。”</p>
+  <p>　　安装成本、流量费用等由谁承担？牵涉商户、运营商、平台等多方。有的运营商根据商户情况提供包宽带、手机流量套餐，免费提供摄像头。有的地方运营商与银行合作，商户开通账户或贷款，银行为部分商户免费提供摄像头。对已有宽带，只安装摄像头的，运营商针对不同使用期限，每年费用200至400元。“平台70%以上是中小微商家，设备采买、数据存储、网络流量这三项成本是每年需要持续投入的，我们对残疾人创业者、放心消费商家等特定群体有公益帮扶措施。”淘宝闪购食安总监田西艳介绍。</p>
+  <p>　　对有一定规模的餐饮连锁店来讲，明厨亮灶是门店管理的一个抓手。花小小品牌联合创始人王宁介绍，“我们安装摄像头的门店将近3600家，每家装三个摄像头，一个在前厅、两个在后厨，后厨一个是固定机位，另外一个由总部做统一AI数字化管理，每15分钟调整一次角度，既可以对门店做督导、做品控，也让消费者安心。”</p>
+  <p>　　“互联网+AI监管”仍处在培育期，面临AI能力迭代等挑战。科信食品与健康信息交流中心主任钟凯认为，这是鼓励商家透明化经营、增进消费者信任的“加分项”，也是一项需要长期培育、循序渐进的工作。 </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-20 00:00:00:0</date><author>本报记者  刘军国  林丽鹂</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192276</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/20/content_30192276.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/20/content_30192276.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 餐饮后厨有了智慧眼（大国小家） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 餐饮后厨有了智慧眼（大国小家） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  刘军国  林丽鹂
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月20日</span>&nbsp;第&nbsp;18&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/20/468446f6-3b7c-4b75-8fa2-86a0601a3c1a.jpg" style="max-width: 100%;" _src="../../../pic/202611/20/468446f6-3b7c-4b75-8fa2-86a0601a3c1a.jpg" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　学生在四川达州市渠县贵福镇第一中心小学食堂用餐，该校通过“互联网+明厨亮灶”让校园餐制作全程可视。</p><p>　　邓良奎摄（人民视觉）</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/20/fa1a1f23-34a0-4964-a7b1-826fd13f6a94.jpg" style="max-width: 100%;" _src="../../../pic/202611/20/fa1a1f23-34a0-4964-a7b1-826fd13f6a94.jpg" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　浙江“AI+非现场监管”系统对餐饮后厨制作智能评分。</p><p>　　本报记者  刘军国摄</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/20/8e462232-932a-4ca4-a680-e4129a9d6621.jpg" style="max-width:100%;"/></p><p> 　　“舌尖安全”“外卖安全”是大众持续关切的民生问题。但餐饮后厨操作不规范、食材过期、冷链失控等风险隐蔽性强，传统监管多依靠现场抽检、群众举报，问题发现滞后。</p><p>　　市场监管总局试点推进“互联网+AI（人工智能）监管”，部分地区依托智能识别技术自动捕捉违规风险，实现隐患提前预警。AI开始嵌入食品安全监管全链条。新模式如何补齐传统监管短板，推动食品安全治理关口前移？记者进行了采访。</p><p>　　“互联网+AI监管”能对餐饮后厨24小时全自动巡检</p><p>　　“这家店评出来是65分，主要问题是，灶台表面有大量的深色油污，灶台下面有一个垃圾桶没有加盖，员工操作时，头发外露，没有戴工作帽。”浙江省市场监督管理局餐饮服务食品安全监督管理处副处长鲁捷盯着屏幕向记者介绍。</p><p>　　这是记者在浙江网络餐饮“AI+非现场监管”驾驶舱看到的演示。“AI+非现场监管”系统启动以后，AI就实时对浙江全省的19万多家商户进行随机抽取。鲁捷说，“比如这家店，打分后系统会把抓拍的图片、总体评价和改进建议，以短信的形式发送到商户的手机上，督促改进。”</p><p>　　去年11月，浙江省市场监督管理局推出“AI+非现场监管”系统，目前已运行一年。这套“AI+非现场监管”系统可以对后厨抓拍，进行静态集成评分，并自动生成整改意见实时推送给商户。同时，还能动态捕捉监控画面中包括夜间出现鼠迹、猫狗闯入、洗菜池洗拖把等12种违规问题，自动抓取、切片、固证后，实时推送给监管人员，实现24小时全自动巡检。</p><p>　　目前，“AI+非现场监管”系统已覆盖浙江全省所有的外卖商户，累计巡检460余万家次，抓拍鼠迹、从业人员违规行为视频1.3万余例，60分以下商户从近29%降至4%以下。鲁捷介绍，对于60分以下的商户，通过短信和AI呼叫，让商家自主整改，两次不整改的会推给监管人员上门进行监管。比如杭州萧山美霞小吃店，今年3月18日、21日AI抓拍均为59分，2次短信推送后商户自主整改，后厨环境有了明显改善，3月23日AI抓拍达到75分。</p><p>　　在市场监管总局指导下，多地市场监管部门依托“互联网+AI”技术试点推进食品安全智慧监管。中国消费者报社调研显示：湖北、北京、浙江等地搭建AI明厨亮灶、阳光智厨系统，依托智能摄像头24小时不间断巡检后厨，自动识别未佩戴工帽、生熟混放、环境卫生不达标等违规行为，形成“AI巡查—预警推送—商户整改—复核销号”闭环管理；江苏、福建运用AI开展食品标签智能预审，大幅压缩标签合规审核时长，从源头降低标签违法风险；天津、广西打通政企数据，联动外卖平台排查网络餐饮隐患，吸纳外卖骑手等社会群体以食安监督员等身份参与社会共治。</p><p>　　“从‘明厨亮灶’到‘互联网+明厨亮灶’，再发展到‘互联网+明厨亮灶+AI监管’，AI的嵌入进一步提高了监管效率，过去只是能看到画面和人工核查，现在能通过算法发现一些问题，包括AI自动巡检、抓拍和预警。”中国人民大学食品安全治理协同创新中心研究员孙娟娟说，“这让非现场检查更有操作性，有助于优化有限行政资源的配置，地方政府也基于此给加入明厨亮灶的入网经营者提供行政便利，比如对加装后未发现问题的餐饮店减少检查频次，联动平台对合规商家进行流量倾斜和宣传曝光，这对商家也是一种激励。”</p><p>　　提升对“幽灵外卖”“无堂食外卖”的监管效率</p><p>　　面对海量的外卖商户，“AI+非现场监管”系统能否发挥更大作用？</p><p>　　记者走进杭州外卖商户最密集的区域——萧山区，该区现有网络餐饮商户7300余家。“我们局能够从事餐饮监管的工作人员只有58人，此前一直面临着网络餐饮食品安全‘管不过来、管不到位、管不长久’的困境。”杭州市萧山区市场监督管理局局长吕意说，“‘AI+非现场监管’系统帮我们解决了大问题。”</p><p>　　强化网络餐饮食品安全监管要铲除平台上那些租借证照、使用虚假地址，甚至伪造证照的“幽灵外卖”。这些店铺多以低廉的价格吸引消费者，但其后厨往往存在环境脏乱差、食材来源不明、加工操作不规范等问题。</p><p>　　浙江的“AI+非现场监管”系统跟三大外卖平台打通数据接口，能自动对全省19万多家外卖商户的证照进行校验与比对，比对成功的商户，平台能够调用电子证照在平台上进行公示，杜绝“幽灵外卖”。</p><p>　　随着外卖产业的发展，出现了只做外卖、不提供现场就餐的“无堂食外卖”，其经营场所通常隐蔽、规模小、变动频繁，是网络餐饮食品安全投诉高发领域。</p><p>　　浙江没有采取“一刀切”关停的简单做法，在全国首创“无堂食外卖”聚集区“管理方+商户”自治管理模式，推动商户由分散隐蔽转向组团发展、由无人监管转向专业管护，从源头治理。</p><p>　　比如位于萧山区的“不难食集”是“无堂食外卖”聚集区，曾被许多人视为食品安全治理的“隐秘角落”。今年以来，萧山区创新构建商户自治、平台主治、属地常治、部门综治、清风督治、社会共治的“六治协同”治理体系，推动网络餐饮食品安全持续规范、常态长效。“不难食集”通过墙面地面翻新、管线隐形、档口统一、增设共享仓库，实现从“脏乱差”到“洁净美”的转变。</p><p>　　记者看到橙色烤漆棚架、雕花护栏和防滑木纹地板构成了小哥驿站，进入室内，商户门口是标准化的不锈钢取餐窗口，再进入商户后厨，则能看到摄像头接入“AI+非现场监管”系统。在“不难食集”经营肉蟹煲店的赵子明说，“装上摄像头能让消费者看到食品加工过程，增加对我们的信任。”</p><p>　　萧山区对接外卖平台，建立网络餐饮食品安全违规行为分级惩戒机制，明确限流、置休、下架三级惩戒标准，今年以来累计通告平台下架外卖商户160家。</p><p>　　浙江省市场监督管理局与外卖平台建立信用信息双向共享互认机制，将商户评价结果推送至外卖平台、纳入商户服务评分体系，并与平台流量分配、活动参与资格挂钩。比如美团对杭州“无堂食外卖”聚集区38家管理规范、信用良好的商户给予平台流量激励。</p><p>　　国家食品质量检验检测中心副主任程劲松建议，外卖平台可以对商户进行分级，没有明厨亮灶的，有明厨亮灶的，还有在明厨亮灶的基础上增加其他服务的，等等，让消费者按需选择，更明白地消费，让规范经营的商家获得正向回报。</p><p>　　全面推行尚面临AI能力迭代、成本分担等挑战</p><p>　　“冰箱上如果盖个被子，AI就会将其识别成床铺。”“AI能识别老鼠、猫狗，但对非法添加的物料无法识别。”“AI受光线、遮挡、角度变化影响，识别上还会有误差，能力仍在进阶当中。”……多位专家表示，AI大模型的识别准确度还需要时间训练，潜力仍然很大。</p><p>　　用“互联网+AI监管”赋能餐饮食品安全监管是一个方向，但全面推广仍面临一些挑战。中国农业大学食品科学与营养工程学院副教授朱毅说：“从实际落地看有一定难度，要钱、要设备、要人工、要时间，还要观念更新，一环都不能少。”</p><p>　　安装摄像头需要多少成本？杭州萧山区黄力成面馆最近要做网络餐饮，安装了中国电信的明厨亮灶，套餐包年360元，免费送一个摄像头。中国饭店协会副会长宋小溪介绍：“我们在行业调研中了解到，摄像头本身100多元比较正常，加上流量费、存储费，较便宜的一年200多元，较贵的400多元。这对利润微薄的中小商家而言是一笔需要认真权衡的开支。”</p><p>　　安装成本、流量费用等由谁承担？牵涉商户、运营商、平台等多方。有的运营商根据商户情况提供包宽带、手机流量套餐，免费提供摄像头。有的地方运营商与银行合作，商户开通账户或贷款，银行为部分商户免费提供摄像头。对已有宽带，只安装摄像头的，运营商针对不同使用期限，每年费用200至400元。“平台70%以上是中小微商家，设备采买、数据存储、网络流量这三项成本是每年需要持续投入的，我们对残疾人创业者、放心消费商家等特定群体有公益帮扶措施。”淘宝闪购食安总监田西艳介绍。</p><p>　　对有一定规模的餐饮连锁店来讲，明厨亮灶是门店管理的一个抓手。花小小品牌联合创始人王宁介绍，“我们安装摄像头的门店将近3600家，每家装三个摄像头，一个在前厅、两个在后厨，后厨一个是固定机位，另外一个由总部做统一AI数字化管理，每15分钟调整一次角度，既可以对门店做督导、做品控，也让消费者安心。”</p><p>　　“互联网+AI监管”仍处在培育期，面临AI能力迭代等挑战。科信食品与健康信息交流中心主任钟凯认为，这是鼓励商家透明化经营、增进消费者信任的“加分项”，也是一项需要长期培育、循序渐进的工作。 </p><!--/enpcontent--><!--enpproperty <date>2026-11-20 00:00:00:0</date><author>本报记者  刘军国  林丽鹂</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192276</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/20/content_30192276.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/20/content_30192276.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 餐饮后厨有了智慧眼（大国小家） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

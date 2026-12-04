@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 耕海筑链护蓝海   互鉴共享促共赢 </title>
+		<meta name="author" content='第003版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="293.760836,74.00990025,293.760836,30.99559925,293.760836,30.99559925,3.734248,30.99559925,3.734248,30.99559925,3.734248,74.00990025,3.734248,234.0484025,293.760836,234.0484025" shape="polygon" href="content_30192793.html"><Area coords="396.452652,40.484048,396.452652,30.99559925,304.341204,30.99559925,304.341204,38.586358249999996,304.341204,40.484048,304.341204,409.90099174999995,396.452652,409.90099174999995" shape="polygon" href="content_30192794.html"><Area coords="3.734248,244.80197775,95.845696,244.80197775,95.845696,366.88669074999996,3.734248,366.88669074999996" shape="polygon" href="content_30192795.html"><Area coords="106.42606400000001,244.80197775,293.760836,244.80197775,293.760836,409.90099174999995,106.42606400000001,409.90099174999995" shape="polygon" href="content_30192796.html"><Area coords="3.734248,373.21232325000005,95.845696,373.21232325000005,95.845696,400.412543,3.734248,400.412543" shape="polygon" href="content_30192797.html"><Area coords="3.734248,406.10561225000004,95.845696,406.10561225000004,95.845696,481.38063900000003,3.734248,481.38063900000003" shape="polygon" href="content_30192798.html"><Area coords="106.42606400000001,420.65456699999993,396.452652,420.65456699999993,396.452652,571.2046205,106.42606400000001,571.2046205" shape="polygon" href="content_30192799.html"><Area coords="3.734248,491.50165100000004,95.845696,491.50165100000004,95.845696,571.2046205,3.734248,571.2046205" shape="polygon" href="content_30192800.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/24/81668c2b-b458-4670-9c7b-edb2c092bd26.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第03版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192793.html"> “深圳把绿色理念真正融入了现代城市建设” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192794.html"> 发挥负责任大国作用，推动止戈为和（国际论坛） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192795.html"> 中国瑞士举行第五轮外长级战略对话 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192796.html"> “坚定信心、勇毅前行，携手建设亚太共同体” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192797.html"> 荷兰外交大臣贝伦德森将访华 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192798.html"> 2026世界市长对话·乌鲁木齐活动在新疆启动 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192799.html"> 耕海筑链护蓝海   互鉴共享促共赢 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192800.html"> 丁薛祥访问新加坡并主持中新双边合作机制会议 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月24日
+							Tue</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_10.html">10版：特别报道</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_11.html">11版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_13.html">13版：生态</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_14.html">14版：专题</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_17.html">17版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_18.html">18版：党建</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/24/node_03.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30192798.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192800.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　11月17日至19日，由农业农村部主办的“外国使节看渔业”活动在浙江省舟山市举办。来自8个国家的11名驻华使节和专家学者通过实地考察中国渔业发展情况、积极交流国际渔业发展经验，为促进全球渔业资源科学养护和可持续利用、携手构建海洋命运共同体贡献力量。</p>
+  <p>　　位于舟山六横的深远海大黄鱼养殖基地，海风掠过连片深蓝网箱，饵料撒落处，成群大黄鱼翻腾争食。该基地正推动传统渔业向规模化、生态化、融合化现代海洋产业转型。</p>
+  <p>　　浙江舟海壹鲜渔业有限公司总经理刘永虎介绍，目前基地已形成从种苗基地、中间育成网箱平台、海上牧场围栏养殖平台，到人工鱼礁建设、渔旅综合体的全链条布局。</p>
+  <p>　　斐济驻华大使李振凡表示：“这里仅用20年就从传统渔业生产方式走向现代化，并完成海上养殖、捕捞和旅游的有机整合，令人震撼。”他认为，发展海洋经济需要建设全链条，不能各自为政。</p>
+  <p>　　循着产业脉络继续向前，参访团走进大洋世家优品园。步入展厅，数字化大屏上，远洋船队正在南太平洋海域作业，现场画面清晰回传；鱼柳罐头加工厂内，全自动化生产线正高速运转……远洋作业、车间生产、冷链物流等产业链各环节置于同一管控视野，质量安全、生产效率、履约能力可见、可查、可控。</p>
+  <p>　　产业链的实体支撑，在舟山国家远洋渔业基地得以直观呈现。“目前基地核心区已建成集远洋捕捞、冷链物流、精深加工、交易贸易、船员和金融服务、监督控制等于一体的全产业链发展示范区。”舟山市远洋渔业集团董事长陈海平向参访团介绍。</p>
+  <p>　　在舟山市远洋共治中心，远洋党建联盟、远洋智治舱、远洋矛调中心、远洋会客厅、远洋宣教中心五大功能区一应俱全，通过与基地派出所合署办公，这里可提供报警求助、政策咨询、政务服务等综合保障，是打造新时代“海上枫桥经验”的舟山样板。</p>
+  <p>　　舟山国家远洋渔业基地派出所教导员叶奇超介绍：“中心以护航远洋渔业高质量发展为核心任务，整合海洋经济、公安、司法、边检、海警、海事等多部门力量，构建了‘海陆多跨融治、远程云上智治、行业协同自治、跨域警务协作、海外利益联合保护’远洋共治模式。”</p>
+  <p>　　治理服务为远洋渔业规范发展提供支撑，而产业发展的成效最终要在市场交易中接受检验。</p>
+  <p>　　走进舟山国际水产城，“一条鱼”直播共富工坊内，商户正对着镜头推介舟山带鱼、红膏呛蟹。屏幕上订单不断滚动，后台打包区里工人按单分拣、贴单发货。据统计，截至目前，“一条鱼”直播共富工坊已吸引25家水产电商企业入驻，年交易额超9亿元，带动就业2000余人。</p>
+  <p>　　牙买加驻华大使馆公使衔参赞杰奎琳·贝尔认为，这样的智慧管理系统对保障渔民、船员和船舶安全非常重要。“牙买加同样需要类似的数字化监测和安全管理手段。我相信这一做法也可以在牙买加推广。”她说。</p>
+  <p>　　水产城的人声渐远，山海间的渔村新景渐次铺开。</p>
+  <p>　　漫步朱家尖岛东端的朱家尖街道樟州村，渔文化博物馆里，渔民生活、生产的老物件、老照片诉说着渔村历史；共富工坊内，渔民画、绳结与海味产品琳琅满目；临海民宿错落分布，游客推窗见海，渔村慢生活触手可及。</p>
+  <p>　　这里是渔旅融合、传统渔村转型发展的生动注脚。</p>
+  <p>　　“樟州村三面环海，自古依渔兴业。近年来，村庄践行绿色发展，主动推动产业转型，从传统捕捞向休闲旅游拓展。”樟州村工作人员沈艳芬介绍，村内发展海上休闲体验、民宿餐饮等新业态，促进渔文化与乡村产业融合，为海岛共同富裕提供实践样本。去年，全村实现旅游收入4500余万元。</p>
+  <p>　　11月19日下午，一场茶话会在这里热闹开场。外宾们围绕此次活动中的所见所闻、所思所感，进行了交流分享。</p>
+  <p>　　所罗门群岛驻华大使萨拉托首次到访舟山。他认为，渔业发展的关键前提是确保渔业资源可持续性，必须把渔业资源养护和管理放在突出位置。“中国政府实施海洋伏季休渔制度，在规定海域、时段和作业类型范围内实行休渔管理，限制捕捞活动，为渔业资源休养生息和再生创造条件，从而保障未来持续产出。”他说。</p>
+  <p>　　阿根廷驻华大使馆一等秘书马丁·科斯坦索表示，此次参访令他感受最深的，是中国渔业在养殖、加工、公共服务与民宿旅游等环节的相互融合。他认为，这种多业态融合和传统渔村向旅游化、综合化转型的路径，值得重点关注。</p>
+  <p>　　从深远海养殖到远洋捕捞，从精深加工到市场交易，从数字治理到渔旅融合，一路走访下来，外宾实地体验到中国渔业现代化建设在养殖、捕捞、加工、流通、治理、文旅等环节取得的丰硕成果。</p>
+  <p>　　密克罗尼西亚联邦驻华公使弗朗西斯·阿内法尔表示，参访团一行深刻感受到中国建设“蓝色粮仓”的扎实成效。中国渔业发展经验值得借鉴，愿同中方深化渔业领域务实合作，共同促进渔业可持续发展。</p>
+  <p>　　（人民网记者方彭依梦参与采写） </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  窦瀚洋</author><subtitle></subtitle><introtitle><p> “外国使节看渔业”活动在浙江省舟山市举行 </p></introtitle><keyword></keyword><paperarticleid>30192799</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192799.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192799.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 耕海筑链护蓝海   互鉴共享促共赢 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3><p> “外国使节看渔业”活动在浙江省舟山市举行 </p></h3>
+						<h1><p> 耕海筑链护蓝海   互鉴共享促共赢 </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  窦瀚洋
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月24日</span>&nbsp;第&nbsp;03&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　11月17日至19日，由农业农村部主办的“外国使节看渔业”活动在浙江省舟山市举办。来自8个国家的11名驻华使节和专家学者通过实地考察中国渔业发展情况、积极交流国际渔业发展经验，为促进全球渔业资源科学养护和可持续利用、携手构建海洋命运共同体贡献力量。</p><p>　　位于舟山六横的深远海大黄鱼养殖基地，海风掠过连片深蓝网箱，饵料撒落处，成群大黄鱼翻腾争食。该基地正推动传统渔业向规模化、生态化、融合化现代海洋产业转型。</p><p>　　浙江舟海壹鲜渔业有限公司总经理刘永虎介绍，目前基地已形成从种苗基地、中间育成网箱平台、海上牧场围栏养殖平台，到人工鱼礁建设、渔旅综合体的全链条布局。</p><p>　　斐济驻华大使李振凡表示：“这里仅用20年就从传统渔业生产方式走向现代化，并完成海上养殖、捕捞和旅游的有机整合，令人震撼。”他认为，发展海洋经济需要建设全链条，不能各自为政。</p><p>　　循着产业脉络继续向前，参访团走进大洋世家优品园。步入展厅，数字化大屏上，远洋船队正在南太平洋海域作业，现场画面清晰回传；鱼柳罐头加工厂内，全自动化生产线正高速运转……远洋作业、车间生产、冷链物流等产业链各环节置于同一管控视野，质量安全、生产效率、履约能力可见、可查、可控。</p><p>　　产业链的实体支撑，在舟山国家远洋渔业基地得以直观呈现。“目前基地核心区已建成集远洋捕捞、冷链物流、精深加工、交易贸易、船员和金融服务、监督控制等于一体的全产业链发展示范区。”舟山市远洋渔业集团董事长陈海平向参访团介绍。</p><p>　　在舟山市远洋共治中心，远洋党建联盟、远洋智治舱、远洋矛调中心、远洋会客厅、远洋宣教中心五大功能区一应俱全，通过与基地派出所合署办公，这里可提供报警求助、政策咨询、政务服务等综合保障，是打造新时代“海上枫桥经验”的舟山样板。</p><p>　　舟山国家远洋渔业基地派出所教导员叶奇超介绍：“中心以护航远洋渔业高质量发展为核心任务，整合海洋经济、公安、司法、边检、海警、海事等多部门力量，构建了‘海陆多跨融治、远程云上智治、行业协同自治、跨域警务协作、海外利益联合保护’远洋共治模式。”</p><p>　　治理服务为远洋渔业规范发展提供支撑，而产业发展的成效最终要在市场交易中接受检验。</p><p>　　走进舟山国际水产城，“一条鱼”直播共富工坊内，商户正对着镜头推介舟山带鱼、红膏呛蟹。屏幕上订单不断滚动，后台打包区里工人按单分拣、贴单发货。据统计，截至目前，“一条鱼”直播共富工坊已吸引25家水产电商企业入驻，年交易额超9亿元，带动就业2000余人。</p><p>　　牙买加驻华大使馆公使衔参赞杰奎琳·贝尔认为，这样的智慧管理系统对保障渔民、船员和船舶安全非常重要。“牙买加同样需要类似的数字化监测和安全管理手段。我相信这一做法也可以在牙买加推广。”她说。</p><p>　　水产城的人声渐远，山海间的渔村新景渐次铺开。</p><p>　　漫步朱家尖岛东端的朱家尖街道樟州村，渔文化博物馆里，渔民生活、生产的老物件、老照片诉说着渔村历史；共富工坊内，渔民画、绳结与海味产品琳琅满目；临海民宿错落分布，游客推窗见海，渔村慢生活触手可及。</p><p>　　这里是渔旅融合、传统渔村转型发展的生动注脚。</p><p>　　“樟州村三面环海，自古依渔兴业。近年来，村庄践行绿色发展，主动推动产业转型，从传统捕捞向休闲旅游拓展。”樟州村工作人员沈艳芬介绍，村内发展海上休闲体验、民宿餐饮等新业态，促进渔文化与乡村产业融合，为海岛共同富裕提供实践样本。去年，全村实现旅游收入4500余万元。</p><p>　　11月19日下午，一场茶话会在这里热闹开场。外宾们围绕此次活动中的所见所闻、所思所感，进行了交流分享。</p><p>　　所罗门群岛驻华大使萨拉托首次到访舟山。他认为，渔业发展的关键前提是确保渔业资源可持续性，必须把渔业资源养护和管理放在突出位置。“中国政府实施海洋伏季休渔制度，在规定海域、时段和作业类型范围内实行休渔管理，限制捕捞活动，为渔业资源休养生息和再生创造条件，从而保障未来持续产出。”他说。</p><p>　　阿根廷驻华大使馆一等秘书马丁·科斯坦索表示，此次参访令他感受最深的，是中国渔业在养殖、加工、公共服务与民宿旅游等环节的相互融合。他认为，这种多业态融合和传统渔村向旅游化、综合化转型的路径，值得重点关注。</p><p>　　从深远海养殖到远洋捕捞，从精深加工到市场交易，从数字治理到渔旅融合，一路走访下来，外宾实地体验到中国渔业现代化建设在养殖、捕捞、加工、流通、治理、文旅等环节取得的丰硕成果。</p><p>　　密克罗尼西亚联邦驻华公使弗朗西斯·阿内法尔表示，参访团一行深刻感受到中国建设“蓝色粮仓”的扎实成效。中国渔业发展经验值得借鉴，愿同中方深化渔业领域务实合作，共同促进渔业可持续发展。</p><p>　　（人民网记者方彭依梦参与采写） </p><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  窦瀚洋</author><subtitle></subtitle><introtitle><p> “外国使节看渔业”活动在浙江省舟山市举行 </p></introtitle><keyword></keyword><paperarticleid>30192799</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192799.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192799.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 耕海筑链护蓝海   互鉴共享促共赢 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

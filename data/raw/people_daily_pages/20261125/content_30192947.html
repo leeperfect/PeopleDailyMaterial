@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> “用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事） </title>
+		<meta name="author" content='第015版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="6.196212,30.788507250000002,297.418244,30.788507250000002,297.418244,444.33410775000004,6.196212,444.33410775000004" shape="polygon" href="content_30192947.html"><Area coords="307.745268,30.788507250000002,396.55766000000006,30.788507250000002,396.55766000000006,443.63436724999997,307.745268,443.63436724999997" shape="polygon" href="content_30192948.html"><Area coords="6.88468,453.43071125,396.55766000000006,453.43071125,396.55766000000006,570.986822,6.88468,570.986822" shape="polygon" href="content_30192949.html"><Area coords="332.53012,449.23227975000003,372.461272,449.23227975000003,372.461272,457.62914275,332.53012,457.62914275" shape="polygon" href="content_30192950.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/25/77cfee76-5def-4da9-a6de-7c2a82217748.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第15版：国际
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192947.html"> “用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192948.html"> 在闽宁镇观察中国扶贫实践（我眼中的中国） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192949.html"> 在“三月三”跳起《大地飞歌》（老外不见外） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192950.html"> 本版责编：白  阳  陈熙芮 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月25日
+							Wed</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_07.html">07版：政治</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_08.html">08版：视觉</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_10.html">10版：特别报道</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_11.html">11版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_13.html">13版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_14.html">14版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_17.html">17版：消费</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_18.html">18版：产经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/25/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/25/node_15.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192948.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　看点</p>
+  <p>　　看脸是“老外”，一张嘴却是“老内”——在广东深圳工作的劳里·皮尔西，中文名字叫金江。24年前他与中国结缘，此后87次往返中国，如今扎根粤港澳大湾区。从促进国际交流，到参与高校书院建设和人才培养，金江见证了深圳的发展，也在日常生活和不断探索中发现了一个宜居、多元和开放包容的深圳。</p>
+  <p>　　</p>
+  <p>　　在位于广东深圳龙岗区的香港中文大学（深圳）（以下简称“港中深”）校园里，有一个名字颇为特别的湖——神仙湖。湖畔不远处，逸夫书院一栋宿舍楼的一层被改造成了咖啡角。工作日下午，这里照例举办“院长茶聚”。金江站在桌边给学生倒茶，用一口流利的普通话招呼道：“来，大家坐近一点。今天聊点什么？”</p>
+  <p>　　从学业、生活到成长中的压力，学生有什么收获、有什么烦恼，都可以畅所欲言。金江亲切地回应，不时还开上几句玩笑，一个多小时的交流转眼过去。书院里的学生早已习惯了这番场景，亲切地称呼他为“金院长”。</p>
+  <p>　　作为英裔澳大利亚人，金江已在龙岗工作两年多，目前担任港中深校长顾问、逸夫书院院长。24年前，他与中国结缘；如今，他逐渐融入中国的教育环境，也在这片土地上找到事业发展的新方向和生活的归属感。</p>
+  <p>　　穿梭港深广——</p>
+  <p>　　融入“一小时生活圈”</p>
+  <p>　　2002年高中毕业后，金江从南半球飞抵北京。到达第二天，他便登上了长城。正值隆冬，当天气温接近零下20摄氏度，大雪覆盖城墙。“我站在长城上，看着漫天白雪，一见倾心。”金江回忆道。原计划前往欧洲的他，就此改变了行程。</p>
+  <p>　　他留下来，在山东淄博一所中学教了一年英语。初来时，金江一句中文都不会讲，后来渐渐可以操着一口山东味儿的中文，和出租车司机“拉呱”。回到澳大利亚后，他进入新南威尔士大学学习国际关系，外语课程毫不犹豫地选择了中文。没想到，他浓重的山东口音曾让他的大学中文老师一度颇感“头疼”。</p>
+  <p>　　2006年，中国全国青联邀请100名澳大利亚青年访华，金江随团第一次来到深圳。“初到深圳，这座充满发展活力的城市就深深吸引了我。”</p>
+  <p>　　让他印象最深的，是深圳当时蓬勃发展的电子产业。“那时，深圳电子产业发展飞快。但说实话，我完全没想到，深圳后来会成为具有全球影响力的创新之都。”</p>
+  <p>　　他更没有想到，这次深圳之行只是个起点。此后，他到清华大学进修，先后87次往返中国，现在则长住粤港澳大湾区。</p>
+  <p>　　2021年，金江加入香港中文大学。第二年春天，他以香港中文大学协理副校长的身份来到龙岗。他的日常生活也成为大湾区跨城流动的一个缩影：清晨，从广州番禺区的家中出发，打车七八分钟到广州南站，搭乘高铁列车来深圳工作；下午再前往香港开会或参加活动，晚上返回深圳或广州。</p>
+  <p>　　“这就是我的‘一小时生活圈’。”金江说，随着大湾区协同发展，人们对区域城市间的距离感正在发生变化。港中深不少老师也过着类似的“双城生活”：香港安家，深圳上班，每天穿梭于不同城市。“这种跨越多城的生活体验，在世界其他地区并不多见，是大湾区的特别生活色彩。”</p>
+  <p>　　40多年前，从香港到广州要坐3个多小时火车；后来两地之间也需要一两个小时的车程。如今从香港西九龙出发，出入境手续“一条龙”办完，15分钟就能到深圳福田，到广州最快仅需40多分钟。金江说：“大湾区轨道交通发展非常快，人员往来很便捷，原本相对独立的城市联系得更为紧密，也让经贸、人才、文化等方面的交流有了更多可能。”</p>
+  <p>　　延续书院传统——</p>
+  <p>　　培养更具国际视野的人才</p>
+  <p>　　逸夫书院是港中深建校后成立的第一所书院，今年恰逢成立10周年。</p>
+  <p>　　神仙湖畔的咖啡角，是书院师生交流的一个重要空间。上午茶、下午茶等活动都由金江主持，他也一直坚持亲自安排。作为该校书院制教育的一项特色活动，“院长茶聚”已持续多年。</p>
+  <p>　　“我始终认为，这种场合对提升学生沟通能力、培养综合素质很有帮助。”金江说。书院里，不同专业、不同国籍的学生共同学习、参与各类活动。“日常相处中，不同学科背景、文化经历和思维方式相互碰撞，往往能带来课堂之外的更多启发。”金江直言。</p>
+  <p>　　在他看来，大学教育绝不止步于专业知识的传授，更重要的是帮助学生形成健全的人格，学会与人相处、沟通合作，理解不同的文化和观点。“无论学人工智能，还是医学、经济、人文，最终都要成为一个真正意义上的‘人’，这正是书院希望教给学生的。”他说，逸夫书院办学的初衷就是既培养学生的专业能力，也重视他们的品格塑造、视野拓展和综合素养提升。</p>
+  <p>　　书院之外，金江还参与学校招生和对外联络工作。对于学校实行“一校两地”的办学模式，他感受颇深：尽管两地办学环境有所不同，“但归根到底，办学标准始终一致。”特别是，港中深在传承优秀学术传统的基础上，融入了深圳的创新创业活力。“就像大树长出了新的枝条”，他如此形容港中深的办学特色。学校设有数据科学学院、人工智能学院等特色学院，专业设置紧贴新兴技术发展趋势，并注重与深圳产业发展衔接。</p>
+  <p>　　每年招生季，金江都奔走于世界各地的中学，向海外学生介绍深圳和港中深。去年在哈萨克斯坦的一场宣讲会上，他通过两个问题与现场学生互动——</p>
+  <p>　　“听说过深圳这座城市的同学，请举手。”金江问，现场只有零星几名学生举手。随后，他又问：“听说过华为、大疆、腾讯、比亚迪这些企业的，请举手。”这一次，几乎全场学生都举起了手。</p>
+  <p>　　金江顺势向学生们介绍，这些他们熟悉的企业，都是在深圳成长起来的。“为什么深圳能在短短几十年里孵化出这么多科技公司？因为这里是一个开放包容的地方，是科技创新的沃土。”金江骄傲地说。</p>
+  <p>　　不久前，亚太经合组织（APEC）第三十三次领导人非正式会议在深圳举行，会前还举办了相关配套活动——APEC大学领导人论坛。刚得知消息，金江就与活动主办方和校方沟通协调，争取港中深和清华大学合办论坛，并主持了论坛闭幕式。“本次APEC会议为亚太地区深化开放合作创造了新的机遇。希望借此机会，地区高校和青年之间可以有更多交流，为亚太繁荣图景注入新的活力。”金江说。</p>
+  <p>　　金江在一条面向学生的短视频中说：“用世界的眼光看中国，用中国的眼光看世界。”这句话体现了他对港中深人才培养方向的期待。今年，港中深招收约460名海外本科生，占本科新生总数的18%。</p>
+  <p>　　“港中深建校只有12年，但依托深圳和大湾区发展优势，已经具备了一定的竞争力。”金江说，“希望能够培养出更多具有国际视野的人才，扎根深圳，开创未来。”</p>
+  <p>　　发现深圳另一面——</p>
+  <p>　　置身宜居开放都市</p>
+  <p>　　“很多外国人说起深圳，首先想到的是密集的工业生产线……”金江说，“但深圳还有很多值得探索的地方，需要被大家进一步认识。”</p>
+  <p>　　今年年初，在深圳的一次会议上，金江和几位与会专家谈起深圳近年来生态环境的转变。一位专家告诉他，几十年前，深圳的鸟类有500多种。随着城市快速发展，鸟类数量一度下降。近年来，公园、水库和植被数量不断增加，水环境、空气质量持续改善，一些曾经离开的鸟类又重新回来了。</p>
+  <p>　　这样的变化，也正是金江每天所见的。金江说，良好的生态环境是这座城市值得对外展示的一面。如今，深圳拥有众多公园，鸟类保护工作也走在全国前列。“平时散步，就能与各类鸟儿不期而遇。”</p>
+  <p>　　文化，是他最想替深圳“辩护”的另一方面。“深圳这座城市虽然年轻，但文化氛围日益浓厚。”去年年底，深圳自然博物馆、深圳湾文化广场相继开放。金江注意到，博物馆、艺术馆等文化设施在不断丰富，为这座现代化城市增添新的文化内涵。</p>
+  <p>　　随着APEC会议在深圳举行，金江认为：深圳在世界舞台闪耀的时间又来到了。“机器人、无人机送外卖，这些大家都能见到，我就不赘述了。”金江笑着说，“我希望大家也能看到深圳的另一面：蓬勃发展的文化产业，宜居的城市环境，以及别具一格的滨海客家文化……这些都值得亲身体验。”</p>
+  <p>　　“外国人在深圳完全不必担心难以融入。”金江切身体会到，深圳对国际人士的吸引力体现在城市服务的细节中。他注意到，近年来，深圳政务服务中心不断完善涉外服务，设置了更多与国际接轨的服务窗口，为外国人在深圳工作、生活和办理各类事务提供便利。</p>
+  <p>　　作为中国改革开放的重要窗口，深圳在金江眼中始终意味着探索与创新。随着越来越多本地企业走向海外，国际化人才的需求不断增长。金江经常在课堂上鼓励学生：“为什么要和来自各国的同学做朋友？因为开放发展，永远需要了解不同国家和文化的人才。”</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-25 00:00:00:0</date><author>本报记者  洪秋婷</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192947</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192947.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/25/content_30192947.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> “用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  洪秋婷
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月25日</span>&nbsp;第&nbsp;15&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/25/4f10211f-e188-4fd8-b171-54c3491ace34.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　金江在香港中文大学（深圳）逸夫书院2025高桌晚宴上致辞。</p><p>　　受访者供图</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/25/5f039935-6ddb-40d6-9e6e-217482878a48.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　金江在香港中文大学（深圳）逸夫书院“院长茶聚”中与书院学生交流。</p><p>　　香港中文大学（深圳）逸夫书院供图</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/25/e2ce969d-bdd7-4e94-8ada-dff880698533.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　金江为学生授课。</p><p>　　受访者供图</p>"></p><p>　　看点</p><p>　　看脸是“老外”，一张嘴却是“老内”——在广东深圳工作的劳里·皮尔西，中文名字叫金江。24年前他与中国结缘，此后87次往返中国，如今扎根粤港澳大湾区。从促进国际交流，到参与高校书院建设和人才培养，金江见证了深圳的发展，也在日常生活和不断探索中发现了一个宜居、多元和开放包容的深圳。</p><p>　　</p><p>　　在位于广东深圳龙岗区的香港中文大学（深圳）（以下简称“港中深”）校园里，有一个名字颇为特别的湖——神仙湖。湖畔不远处，逸夫书院一栋宿舍楼的一层被改造成了咖啡角。工作日下午，这里照例举办“院长茶聚”。金江站在桌边给学生倒茶，用一口流利的普通话招呼道：“来，大家坐近一点。今天聊点什么？”</p><p>　　从学业、生活到成长中的压力，学生有什么收获、有什么烦恼，都可以畅所欲言。金江亲切地回应，不时还开上几句玩笑，一个多小时的交流转眼过去。书院里的学生早已习惯了这番场景，亲切地称呼他为“金院长”。</p><p>　　作为英裔澳大利亚人，金江已在龙岗工作两年多，目前担任港中深校长顾问、逸夫书院院长。24年前，他与中国结缘；如今，他逐渐融入中国的教育环境，也在这片土地上找到事业发展的新方向和生活的归属感。</p><p>　　穿梭港深广——</p><p>　　融入“一小时生活圈”</p><p>　　2002年高中毕业后，金江从南半球飞抵北京。到达第二天，他便登上了长城。正值隆冬，当天气温接近零下20摄氏度，大雪覆盖城墙。“我站在长城上，看着漫天白雪，一见倾心。”金江回忆道。原计划前往欧洲的他，就此改变了行程。</p><p>　　他留下来，在山东淄博一所中学教了一年英语。初来时，金江一句中文都不会讲，后来渐渐可以操着一口山东味儿的中文，和出租车司机“拉呱”。回到澳大利亚后，他进入新南威尔士大学学习国际关系，外语课程毫不犹豫地选择了中文。没想到，他浓重的山东口音曾让他的大学中文老师一度颇感“头疼”。</p><p>　　2006年，中国全国青联邀请100名澳大利亚青年访华，金江随团第一次来到深圳。“初到深圳，这座充满发展活力的城市就深深吸引了我。”</p><p>　　让他印象最深的，是深圳当时蓬勃发展的电子产业。“那时，深圳电子产业发展飞快。但说实话，我完全没想到，深圳后来会成为具有全球影响力的创新之都。”</p><p>　　他更没有想到，这次深圳之行只是个起点。此后，他到清华大学进修，先后87次往返中国，现在则长住粤港澳大湾区。</p><p>　　2021年，金江加入香港中文大学。第二年春天，他以香港中文大学协理副校长的身份来到龙岗。他的日常生活也成为大湾区跨城流动的一个缩影：清晨，从广州番禺区的家中出发，打车七八分钟到广州南站，搭乘高铁列车来深圳工作；下午再前往香港开会或参加活动，晚上返回深圳或广州。</p><p>　　“这就是我的‘一小时生活圈’。”金江说，随着大湾区协同发展，人们对区域城市间的距离感正在发生变化。港中深不少老师也过着类似的“双城生活”：香港安家，深圳上班，每天穿梭于不同城市。“这种跨越多城的生活体验，在世界其他地区并不多见，是大湾区的特别生活色彩。”</p><p>　　40多年前，从香港到广州要坐3个多小时火车；后来两地之间也需要一两个小时的车程。如今从香港西九龙出发，出入境手续“一条龙”办完，15分钟就能到深圳福田，到广州最快仅需40多分钟。金江说：“大湾区轨道交通发展非常快，人员往来很便捷，原本相对独立的城市联系得更为紧密，也让经贸、人才、文化等方面的交流有了更多可能。”</p><p>　　延续书院传统——</p><p>　　培养更具国际视野的人才</p><p>　　逸夫书院是港中深建校后成立的第一所书院，今年恰逢成立10周年。</p><p>　　神仙湖畔的咖啡角，是书院师生交流的一个重要空间。上午茶、下午茶等活动都由金江主持，他也一直坚持亲自安排。作为该校书院制教育的一项特色活动，“院长茶聚”已持续多年。</p><p>　　“我始终认为，这种场合对提升学生沟通能力、培养综合素质很有帮助。”金江说。书院里，不同专业、不同国籍的学生共同学习、参与各类活动。“日常相处中，不同学科背景、文化经历和思维方式相互碰撞，往往能带来课堂之外的更多启发。”金江直言。</p><p>　　在他看来，大学教育绝不止步于专业知识的传授，更重要的是帮助学生形成健全的人格，学会与人相处、沟通合作，理解不同的文化和观点。“无论学人工智能，还是医学、经济、人文，最终都要成为一个真正意义上的‘人’，这正是书院希望教给学生的。”他说，逸夫书院办学的初衷就是既培养学生的专业能力，也重视他们的品格塑造、视野拓展和综合素养提升。</p><p>　　书院之外，金江还参与学校招生和对外联络工作。对于学校实行“一校两地”的办学模式，他感受颇深：尽管两地办学环境有所不同，“但归根到底，办学标准始终一致。”特别是，港中深在传承优秀学术传统的基础上，融入了深圳的创新创业活力。“就像大树长出了新的枝条”，他如此形容港中深的办学特色。学校设有数据科学学院、人工智能学院等特色学院，专业设置紧贴新兴技术发展趋势，并注重与深圳产业发展衔接。</p><p>　　每年招生季，金江都奔走于世界各地的中学，向海外学生介绍深圳和港中深。去年在哈萨克斯坦的一场宣讲会上，他通过两个问题与现场学生互动——</p><p>　　“听说过深圳这座城市的同学，请举手。”金江问，现场只有零星几名学生举手。随后，他又问：“听说过华为、大疆、腾讯、比亚迪这些企业的，请举手。”这一次，几乎全场学生都举起了手。</p><p>　　金江顺势向学生们介绍，这些他们熟悉的企业，都是在深圳成长起来的。“为什么深圳能在短短几十年里孵化出这么多科技公司？因为这里是一个开放包容的地方，是科技创新的沃土。”金江骄傲地说。</p><p>　　不久前，亚太经合组织（APEC）第三十三次领导人非正式会议在深圳举行，会前还举办了相关配套活动——APEC大学领导人论坛。刚得知消息，金江就与活动主办方和校方沟通协调，争取港中深和清华大学合办论坛，并主持了论坛闭幕式。“本次APEC会议为亚太地区深化开放合作创造了新的机遇。希望借此机会，地区高校和青年之间可以有更多交流，为亚太繁荣图景注入新的活力。”金江说。</p><p>　　金江在一条面向学生的短视频中说：“用世界的眼光看中国，用中国的眼光看世界。”这句话体现了他对港中深人才培养方向的期待。今年，港中深招收约460名海外本科生，占本科新生总数的18%。</p><p>　　“港中深建校只有12年，但依托深圳和大湾区发展优势，已经具备了一定的竞争力。”金江说，“希望能够培养出更多具有国际视野的人才，扎根深圳，开创未来。”</p><p>　　发现深圳另一面——</p><p>　　置身宜居开放都市</p><p>　　“很多外国人说起深圳，首先想到的是密集的工业生产线……”金江说，“但深圳还有很多值得探索的地方，需要被大家进一步认识。”</p><p>　　今年年初，在深圳的一次会议上，金江和几位与会专家谈起深圳近年来生态环境的转变。一位专家告诉他，几十年前，深圳的鸟类有500多种。随着城市快速发展，鸟类数量一度下降。近年来，公园、水库和植被数量不断增加，水环境、空气质量持续改善，一些曾经离开的鸟类又重新回来了。</p><p>　　这样的变化，也正是金江每天所见的。金江说，良好的生态环境是这座城市值得对外展示的一面。如今，深圳拥有众多公园，鸟类保护工作也走在全国前列。“平时散步，就能与各类鸟儿不期而遇。”</p><p>　　文化，是他最想替深圳“辩护”的另一方面。“深圳这座城市虽然年轻，但文化氛围日益浓厚。”去年年底，深圳自然博物馆、深圳湾文化广场相继开放。金江注意到，博物馆、艺术馆等文化设施在不断丰富，为这座现代化城市增添新的文化内涵。</p><p>　　随着APEC会议在深圳举行，金江认为：深圳在世界舞台闪耀的时间又来到了。“机器人、无人机送外卖，这些大家都能见到，我就不赘述了。”金江笑着说，“我希望大家也能看到深圳的另一面：蓬勃发展的文化产业，宜居的城市环境，以及别具一格的滨海客家文化……这些都值得亲身体验。”</p><p>　　“外国人在深圳完全不必担心难以融入。”金江切身体会到，深圳对国际人士的吸引力体现在城市服务的细节中。他注意到，近年来，深圳政务服务中心不断完善涉外服务，设置了更多与国际接轨的服务窗口，为外国人在深圳工作、生活和办理各类事务提供便利。</p><p>　　作为中国改革开放的重要窗口，深圳在金江眼中始终意味着探索与创新。随着越来越多本地企业走向海外，国际化人才的需求不断增长。金江经常在课堂上鼓励学生：“为什么要和来自各国的同学做朋友？因为开放发展，永远需要了解不同国家和文化的人才。”</p><!--/enpcontent--><!--enpproperty <date>2026-11-25 00:00:00:0</date><author>本报记者  洪秋婷</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192947</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/25/content_30192947.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/25/content_30192947.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “用世界的眼光看中国，用中国的眼光看世界”（我和中国的故事） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 一门三博士  两代高原情 </title>
+		<meta name="author" content='第001版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.771628,87.92629175,194.867432,87.92629175,194.867432,328.3003325,3.771628,328.3003325" shape="polygon" href="content_30192775.html"><Area coords="396.64952,55.033002749999994,396.64952,3.7953795,396.64952,3.7953795,205.553712,3.7953795,205.553712,3.7953795,205.553712,55.033002749999994,205.553712,63.256325,396.64952,63.256325" shape="polygon" href="content_30192776.html"><Area coords="205.553712,74.00990025,396.64952,74.00990025,396.64952,242.27172475000003,205.553712,242.27172475000003" shape="polygon" href="content_30192777.html"><Area coords="205.553712,253.0253,396.64952,253.0253,396.64952,389.02640450000007,205.553712,389.02640450000007" shape="polygon" href="content_30192778.html"><Area coords="194.867432,337.156218,3.771628,337.156218,3.771628,365.62156425,3.771628,387.761278,194.867432,387.761278" shape="polygon" href="content_30192779.html"><Area coords="265.271152,436.46864824999994,265.271152,398.51485325,265.271152,398.51485325,3.771628,398.51485325,3.771628,398.51485325,3.771628,436.46864824999994,3.771628,571.2046205,265.271152,571.2046205" shape="polygon" href="content_30192780.html"><Area coords="396.64952,553.4928495,396.64952,398.51485325,396.64952,398.51485325,275.957432,398.51485325,275.957432,571.2046205,396.64952,571.2046205" shape="polygon" href="content_30192781.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/24/5367a232-b028-45b4-ad13-8f74156d26cc.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第01版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192775.html"> “培养更多高技能人才和大国工匠”（总书记的人民情怀） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192776.html"> 习近平《在纪念孙中山先生诞辰160周年大会上的讲话》单行本出版 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192777.html"> 上海入境外国人数创新高 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192778.html"> 丁薛祥访问新加坡并主持中新双边合作机制会议 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192779.html"> 前三季度全国经营主体“提质向新” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192780.html"> “坚定信心、勇毅前行，携手建设亚太共同体” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192781.html"> 一门三博士  两代高原情 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月24日
+							Tue</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_10.html">10版：特别报道</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_11.html">11版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_13.html">13版：生态</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_14.html">14版：专题</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_17.html">17版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_18.html">18版：党建</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/24/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/24/node_01.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30192780.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　曲麻莱县平均海拔超4500米，在青海省玉树藏族自治州被称为“天上曲麻莱”。</p>
+  <p>　　入冬后，三江源天气逐渐寒冷。聂恰曲，这条长江上游通天河右岸支流，波光粼粼。老宋站在曲麻莱县城往北的山坡头，山下100多头母牦牛边吃草，边踱步。</p>
+  <p>　　老宋名叫宋仁德，曾多年担任玉树州动物疫病预防控制中心主任、推广研究员。因常年研究生态减畜和牦牛增产，当地人唤他“牦牛博士”。</p>
+  <p>　　今年，宋仁德获评全国“最美科技工作者”，是青海省首位获评该项荣誉的科技工作者。</p>
+  <p>　　“小牛来了！”刚出舍的牛犊，往数百米外的母牛群蹦跶而去。母牛群也放慢脚步，有几头停下，回首低唤。</p>
+  <p>　　牛群是老宋跟高原的羁绊。</p>
+  <p>　　“我奔向高原，高原也拥抱我。‘双向奔赴’，命中注定。”望着远方，老宋呢喃一句。</p>
+  <p>　　<strong>三桥</strong></p>
+  <p>　　腾飞桥下，通天河水汩汩奔流。到了这儿，玉树市便不远了。</p>
+  <p>　　腾飞桥建于2017年，与它平行的还有两座桥，叫幸福桥、生命桥，分别建于20世纪60年代和2005年。</p>
+  <p>　　三座桥，刻在宋仁德“三留高原”的记忆里。</p>
+  <p>　　宋仁德第一次到玉树，是1986年。在共和县、温泉乡、清水河睡了3晚，一路高原反应，走了4天，才到幸福桥。</p>
+  <p>　　刚毕业，本来可以留校或回到老家工作，但他却选择了玉树。“工作总要有人做，你不去，我不去，他也不去，那工作谁来做？”宋仁德很坚定。</p>
+  <p>　　幸福桥见证了宋仁德与妻子李国梅的相遇。在丈夫鼓励下，李国梅一路进修。1997年起，夫妻二人先后出国留学，分别攻读畜牧学和草学，双双拿到博士学位。</p>
+  <p>　　夫妻俩学成再回高原，是2007年。经过生命桥时，李国梅问宋仁德：“上海的大学聘我们留校任教，还解决房子，你仍然回来了。后悔不？”宋仁德嘿嘿一笑，目光坚定。</p>
+  <p>　　2010年，命运抛给了宋仁德第三次选择。当时，在青海省相关部门支持下，宋仁德和李国梅决定调回西宁工作。调动前夕，4月14日，玉树地震。生命桥，在地震中成了名副其实的生命通道。来自全国各地的救援物资源源不断经过它，运往灾区。<br></p>
+  <p>　　李国梅记得，地震发生时，丈夫从里屋冲出来，把正在厨房做饭的她用力往外推。刚出屋，砖墙晃塌，宋仁德将李国梅护在身下。最初几天物资紧缺，李国梅从砖头缝里扒出一根火腿肠，塞给没吃早饭的宋仁德。宋仁德没吃，给了路边的小孩。</p>
+  <p>　　还回西宁不？“各地群众都来了，我们不能当逃兵。”</p>
+  <p>　　宽广的高原，孕育不出狭隘的情感。那天过后，夫妻俩再没提调回西宁的事。</p>
+  <p>　　女儿宋维茹，西宁长大、海外求学。小时候经常见不到父母，开家长会总是奶奶、姨娘来。</p>
+  <p>　　以前的她并不理解，直到她也走过父母的求学路，考取了资源环境科学博士。瞒着家里，宋维茹悄悄走过腾飞桥，报考玉树州畜牧兽医工作站。再后来，她把家也安在高原。“我爸学畜牧，我妈学草学，我研究草畜平衡，一家人当然得在一起！”宋维茹幽默地说。</p>
+  <p>　　三次踌躇，又三次留下。旁人问他为啥？老宋说，习近平总书记的这句话道出了他的心声——“科学成就离不开精神支撑。科学家精神是科技工作者在长期科学实践中积累的宝贵精神财富。”</p>
+  <p>　　<strong>把脉</strong></p>
+  <p>　　20多岁的宋仁德第一次深入玉树草原，是骑着马走过的。白天做测定，晚上睡“马脊梁”帐篷——难挡风也难挡雨，“梦里都有一股湿漉漉的味道”。</p>
+  <p>　　3个月，跑遍全州6个县的宋仁德吃惊地发现，黑土滩在扩大。</p>
+  <p>　　黑土滩多，因为过度放牧。可牧民的想法很朴素——存栏多就是富，至于牧草，啃光了再说。“冬窝子（冬季牧场）”海拔低，村集体草山成争抢焦点，纠纷频繁；“夏窝子（夏季牧场）”离牧民聚集区越来越远——只因那儿尚存能吃的草。</p>
+  <p>　　那时，三江源的草山在退，相对应的，牦牛越养越多、却越养越瘦。冬天一场大雪下来，牦牛整群整群地倒。宋仁德记忆犹新：正常年景，玉树部分地区牦牛死亡率高达5%。</p>
+  <p>　　宋仁德劝牧民减少牲畜存栏量，减轻草山的“痛”。可牦牛是牧民的“命根子”，直接减，凭啥？不用想，效果肯定不好。</p>
+  <p>　　怎么办？妥善处理生态和民生的关系，实现生态保护和民生保障相协调。</p>
+  <p>　　那几年，宋仁德一直在思考“协调”的办法，“既要让群众靠牦牛多赚钱，又要减轻草山负担，守护好三江源的生态。”</p>
+  <p>　　他最初谋划两条减畜路子：一靠畜种优化，二靠牧草种植，“这两点做好，就能养精，减畜就能成，生态恶化才能刹住。”</p>
+  <p>　　牧草种植，要对症施策。玉树州不同区域适种什么牧草？哪种牧草产量高？哪种草籽实多、能量高？这些宋仁德不专业，但李国梅懂。</p>
+  <p>　　那段时间，夫妻俩经常一起下乡，给牧户的草场“把脉”，指导牧户在圈窝科学种植饲草。至于品种改良，他从野血牦牛和扎什加羊入手。</p>
+  <p>　　但宋仁德没想到：通过改良品种和补饲牧草，牛壮了，存栏量“减”起来仍费劲。</p>
+  <p>　　问题在哪？在出栏慢！</p>
+  <p>　　一个数据窥得情况——9岁成年牦牛采食量，是3岁牦牛的12倍。</p>
+  <p>　　“让牦牛的出栏率提升，减少对草山的索取，才是真正管用的减畜方法。”他倾注几十年的科研实践成果，“放牧+补饲”的种子，由此种下。</p>
+  <p>　　切入点在牦牛，落脚点在青山。比起“牦牛博士”，宋仁德更像一位生态哲学家。回头看，他的每步探索，都在践行绿色发展理念。</p>
+  <p>　　<strong>断奶</strong></p>
+  <p>　　将牦牛母子分开，是否有些残忍？</p>
+  <p>　　经宋仁德研究探索，早期断奶恰恰是“放牧+补饲”的核心逻辑。</p>
+  <p>　　高原生态决定了物种形态。过去，玉树牦牛有“死亡螺旋”的说法——夏壮、秋肥、冬瘦、春死。宋仁德称之为“波浪生长”。</p>
+  <p>　　牛犊通过采食牧草和补饲，一年平均便可长到128公斤，比起仅靠母乳喂养，体重高一倍。同时，卸下哺育负担的母牛恢复更快，两年一胎可变一年一胎。</p>
+  <p>　　“断奶为了出栏，出栏为了减畜，减下去才叫草原。”宋仁德像在念顺口溜。</p>
+  <p>　　进曲麻莱县前，能看到通天河大桥。不经意间，老宋提及，他刚到玉树的10多年，夏天进出曲麻莱县要靠皮筏子渡通天河，或者绕行100多公里。</p>
+  <p>　　补饲断奶要落地，困难重重。宋仁德找牧户合作，到处碰壁，“放着母乳不吃，让小牛吃草和饲料？”牧户们个个摆手。</p>
+  <p>　　玉树黄河源良种繁育有限公司的负责人江措，小时候就见过宋仁德。为了试验断奶补饲，宋仁德和团队的人来，晚上就挤在他家羊棚里住。</p>
+  <p>　　牧区条件艰苦，晚上缩在羊棚睡袋里，早上用棚檐滴下的雪水抹把脸，又是新的一天。</p>
+  <p>　　效果并非立竿见影。宋仁德参考相关资料，一开始把小牛补饲量定在每餐补充400克。可是，早早断奶补饲的小牛体重并没有明显增长。</p>
+  <p>　　看他笑话的比信他的人多。有的合作牧户还把他拿过来的补饲饲料喂了狗和其他家畜。“辛辛苦苦运来，白瞎了好饲料！”李国梅气得眼泪直打转。</p>
+  <p>　　气归气，宋仁德认准的事十头牛也拉不回：“实践出真知。我们做个对照试验，准能试出个结果。”他们选取了三组对象，每餐分别补饲400克、800克和1200克。一年之后，补饲800克的小牛胜出——体重增长最快，发病率最低。</p>
+  <p>　　有了定量补饲数字，“水土不服”的问题又找上门。</p>
+  <p>　　有段时间，老宋总被半夜电话吵醒，“牦牛不吃不喝，瘦了一大圈！”赶去牧民家，绕着饲棚仔细盘查了一圈，最后凑近一闻，哭笑不得，“你们吃啥牛吃啥！”</p>
+  <p>　　原来，牧户把日常吃剩的酥油茶渣、玉米都混在饲料里，“牛是瘤胃酸中毒，吸收不良，能长好才怪哩。”</p>
+  <p>　　把每一次失败都当作成功的垫脚石，老宋多年探索，断奶、补饲、驱虫……牦牛冬春死亡的高原“诅咒”，一步步被打破。</p>
+  <p>　　“我国广大科技工作者要有强烈的创新信心和决心，既不妄自菲薄，也不妄自尊大，勇于攻坚克难、追求卓越、赢得胜利”。习近平总书记的铿锵话语，一直激励着宋仁德。</p>
+  <p>　　记者此行，正好碰上曲麻莱县动物疫病预防控制中心的同志们集中给牦牛打疫苗。“我们采取内外驱虫的办法，牦牛驱虫覆盖率达九成以上。”防疫中心主任尕才仁说。</p>
+  <p>　　一茬茬的同行者，让玉树牦牛“脱胎换骨”。“你们看着它们长得都一样。在我看来，这群牛长得真好，体形、毛发，都是极品。”老宋发出由衷感慨。顺着他的话，记者使劲端详，在脑中给好牦牛“画像”。</p>
+  <p>　　这样的牦牛，在三江源越来越多。</p>
+  <p>　　<strong>账本</strong></p>
+  <p>　　牧民才拉格拿过来两页皱皱巴巴的信纸。“1月13日，买3岁牦牛2头，收入18000元。”“1月30日，买牦牛10头，收入9万元。”</p>
+  <p>　　“识字不多，把‘卖’写成了‘买’。”宋仁德在旁笑着解释。</p>
+  <p>　　错归错，但一笔一画之间，写满了才拉格的欣喜，更写下减畜的成效。</p>
+  <p>　　称多县歇武镇下赛巴村的牧户才文，早些年就与宋仁德夫妇合作。他家有200多头牦牛，草场的草不够吃。2011年，宋仁德夫妇在这里帮忙种植饲草和推广补饲，他家的牦牛得以保存。后来，才文又按他们的嘱咐，严格断奶、减畜。</p>
+  <p>　　“科学研究既要追求知识和真理，也要服务于经济社会发展和广大人民群众。广大科技工作者要把论文写在祖国的大地上，把科技成果应用在实现现代化的伟大事业中。”</p>
+  <p>　　把论文写在玉树高原，把百姓的事放在心上，双向奔赴，这也成就了老宋的“牛”事。</p>
+  <p>　　杂多县兽医站站长汪永洲记得，宋仁德和他一块儿下乡时，在春天的翻浆路上陷了车。他们轮流搬石头垫路，一整夜还没脱困。饿急了，从工具箱里翻出一块冻得发硬、带着机油味的干馍，在雪上蹭两下，两人分食干净。</p>
+  <p>　　草变了。最先感知到变化的，是李国梅。</p>
+  <p>　　她的植物监测点，从最初32个，一路做到772个。30年间，她和同事走遍三江源的沟沟梁梁，把玉树有记载的兰科植物丰富到35种。</p>
+  <p>　　“这是珠芽草，这是蒿草，这是披碱草……”李国梅拿枝杈“科普”起来，脚下不足1平方米的范围内，竟长了近20种草，“每种草的营养成分不同，像这种珠芽草，又叫‘高原人参果草’，蛋白质含量高，牛羊喜食。”</p>
+  <p>　　“这片草场，我20年前测过样方。”在玉树市甘达村对面的山坡上，李国梅蹲下身，拨开草丛，“那时候垂穗披碱草1平方米不到20株，现在你看！”草密难数，她笑容满面。</p>
+  <p>　　黑土滩在退缩，曾像伤疤一样蔓延在高原上的裸露土地，正在被垂穗披碱草、中华羊茅一点点收拢。</p>
+  <p>　　还有人的变化。</p>
+  <p>　　一阵喧嚣。才拉格家毡房外，十几口人来向宋仁德夫妇献哈达。2011年，才拉格家的牦牛瘦得肋骨根根分明。如今，他家牦牛出栏率从11%提到23%以上，年收入突破60万元。1岁种公牦牛能卖近2万元，新疆、四川的客商专程开车上来买。</p>
+  <p>　　当年把补饲饲料喂了狗、拿去卖的牧户，现在挤在宋仁德身边问个不停。有人冬天家里损失好几头牦牛，站在才文家的牛圈前不说话。才文家的牛卖得好——他的小本子上记得清清楚楚：2025年，出栏32头。</p>
+  <p>　　曲麻莱县，江措家的良种繁育公司已经成形。小时候见过宋仁德睡羊棚的这个孩子，今年已44岁，成为当地牦牛产业的带头人。公司每年提供600多头优质种牛。当年被人叫“库巴”的地方，现在成了青南牦牛良种的输出地。</p>
+  <p>　　更大的变化写在数字里——犊牛出生重量增加30%，母牦牛初产年龄提前2年、连产率提高78%、出栏时间缩短2年以上，单头牦牛年净收增加2000多元。近10年来，玉树牦牛存栏量减少25.52万头，草原综合植被盖度从57%恢复到62.4%。</p>
+  <p>　　好生态和好日子，就像酥油与糌粑一样密不可分。草长到马肚子一样高，牧民牛养少了，钱挣得多了，这是宋仁德大半辈子的孜孜以求。</p>
+  <p>　　<strong>“好着”</strong></p>
+  <p>　　出玉树4小时，一行人行至半路，已是下午1点多。</p>
+  <p>　　“他不能饿。”李国梅说。停车寻树荫，席地而坐，几个干饼，就着冻干肉，一顿午饭解决了。</p>
+  <p>　　当地人管这叫“浪山”。李国梅兜里，总装着饼干糖果，老宋有糖尿病，不按时吃饭就会低血糖。</p>
+  <p>　　2010年，宋仁德带领团队进行牦牛放牧行为学野外连续观测，连着72小时没睡觉。困了，就拿功能性饮料硬顶。</p>
+  <p>　　观测结束，立马被人抬到医院。医生骂他：“命都不要了！”</p>
+  <p>　　老宋其实不适合待在玉树高原。除了那次诱发的糖尿病，他还患有高血压。高海拔容易导致心率加快，进一步导致血压升高，诱发脑出血和心脏损伤疾病的风险更大。宋仁德每天早上第一件事，就是给自己打针吃药。</p>
+  <p>　　“浪山”时总是放松的。闭上眼，风在耳畔呼吸。老宋随手拨弄一株苜蓿草，哼唱起《陪你一起看草原》，李国梅在旁边像“迷妹”一样鼓掌。</p>
+  <p>　　高原阳光把他那件红色冲锋衣晒得发烫。三次见宋仁德，每次他都穿红衣服。他说，红色显眼，野外被困时容易被发现。</p>
+  <p>　　宋仁德今年本命年，60岁了。</p>
+  <p>　　退休手续是今年办的。但“退休”两字，放在他身上总显得别扭——他的工作节奏没断过，成天还在牧区跑。</p>
+  <p>　　他办公室墙上，满是牧区群众送的各色锦旗。玻璃柜里，“最美科技工作者”“昆仑英才·青海学者”……厚厚的证书，无声诉说着这位“牦牛博士”的过往。</p>
+  <p>　　2024年，习近平总书记在青海考察时指出，“乡村振兴要突出农牧民增收这个重点，加快推进高原特色种业振兴行动”。</p>
+  <p>　　牧民增收，依然最让老宋挂心。每次下乡，宋仁德都通过科技特派员通知，提前根据牧户问题紧迫性设计下乡路线。</p>
+  <p>　　他编了汉藏双语养殖手册，累计印发超万册。近5年办培训班72次，培训牧民8300多人次。最多时候，他一个人兼了5个县的科技特派团团长。</p>
+  <p>　　有时，李国梅会随丈夫、女儿一起下乡。36岁的宋维茹，已是玉树州动物疫病预防控制中心兽医公共卫生部负责人，不仅能熟练捏起牛背打针驱虫，也能把混乱的牛群指挥得井井有条。</p>
+  <p>　　宋仁德站在旁边看着，偶尔搭把手……</p>
+  <p>　　傍晚，我们从曲麻莱县往回走。隆宝滩湿地黑颈鹤傲立，夕阳把河面照成了黑金色。</p>
+  <p>　　远处，领头牦牛沿着河边走，牛群排成一列，一步一步跟过去。</p>
+  <p>　　一家三口在河对岸站着，老宋点了点头：“好着。”</p>
+  <p>　　青海话里，“着”字被拉长发仄音，听起来令人舒坦。</p>
+  <p>　　隆宝河在脚下流淌着，不疾不徐。</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  乔  栋  余星馨</author><subtitle><p> ——“牦牛博士”宋仁德一家扎根青海玉树的故事 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192781</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192781.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192781.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 一门三博士  两代高原情 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 一门三博士  两代高原情 </p></h1>
+						<h2><p> ——“牦牛博士”宋仁德一家扎根青海玉树的故事 </p></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  乔  栋  余星馨
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月24日</span>&nbsp;第&nbsp;01&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　曲麻莱县平均海拔超4500米，在青海省玉树藏族自治州被称为“天上曲麻莱”。</p><p>　　入冬后，三江源天气逐渐寒冷。聂恰曲，这条长江上游通天河右岸支流，波光粼粼。老宋站在曲麻莱县城往北的山坡头，山下100多头母牦牛边吃草，边踱步。</p><p>　　老宋名叫宋仁德，曾多年担任玉树州动物疫病预防控制中心主任、推广研究员。因常年研究生态减畜和牦牛增产，当地人唤他“牦牛博士”。</p><p>　　今年，宋仁德获评全国“最美科技工作者”，是青海省首位获评该项荣誉的科技工作者。</p><p>　　“小牛来了！”刚出舍的牛犊，往数百米外的母牛群蹦跶而去。母牛群也放慢脚步，有几头停下，回首低唤。</p><p>　　牛群是老宋跟高原的羁绊。</p><p>　　“我奔向高原，高原也拥抱我。‘双向奔赴’，命中注定。”望着远方，老宋呢喃一句。</p><p>　　<strong>三桥</strong></p><p>　　腾飞桥下，通天河水汩汩奔流。到了这儿，玉树市便不远了。</p><p>　　腾飞桥建于2017年，与它平行的还有两座桥，叫幸福桥、生命桥，分别建于20世纪60年代和2005年。</p><p>　　三座桥，刻在宋仁德“三留高原”的记忆里。</p><p>　　宋仁德第一次到玉树，是1986年。在共和县、温泉乡、清水河睡了3晚，一路高原反应，走了4天，才到幸福桥。</p><p>　　刚毕业，本来可以留校或回到老家工作，但他却选择了玉树。“工作总要有人做，你不去，我不去，他也不去，那工作谁来做？”宋仁德很坚定。</p><p>　　幸福桥见证了宋仁德与妻子李国梅的相遇。在丈夫鼓励下，李国梅一路进修。1997年起，夫妻二人先后出国留学，分别攻读畜牧学和草学，双双拿到博士学位。</p><p>　　夫妻俩学成再回高原，是2007年。经过生命桥时，李国梅问宋仁德：“上海的大学聘我们留校任教，还解决房子，你仍然回来了。后悔不？”宋仁德嘿嘿一笑，目光坚定。</p><p>　　2010年，命运抛给了宋仁德第三次选择。当时，在青海省相关部门支持下，宋仁德和李国梅决定调回西宁工作。调动前夕，4月14日，玉树地震。生命桥，在地震中成了名副其实的生命通道。来自全国各地的救援物资源源不断经过它，运往灾区。<br></p><p>　　李国梅记得，地震发生时，丈夫从里屋冲出来，把正在厨房做饭的她用力往外推。刚出屋，砖墙晃塌，宋仁德将李国梅护在身下。最初几天物资紧缺，李国梅从砖头缝里扒出一根火腿肠，塞给没吃早饭的宋仁德。宋仁德没吃，给了路边的小孩。</p><p>　　还回西宁不？“各地群众都来了，我们不能当逃兵。”</p><p>　　宽广的高原，孕育不出狭隘的情感。那天过后，夫妻俩再没提调回西宁的事。</p><p>　　女儿宋维茹，西宁长大、海外求学。小时候经常见不到父母，开家长会总是奶奶、姨娘来。</p><p>　　以前的她并不理解，直到她也走过父母的求学路，考取了资源环境科学博士。瞒着家里，宋维茹悄悄走过腾飞桥，报考玉树州畜牧兽医工作站。再后来，她把家也安在高原。“我爸学畜牧，我妈学草学，我研究草畜平衡，一家人当然得在一起！”宋维茹幽默地说。</p><p>　　三次踌躇，又三次留下。旁人问他为啥？老宋说，习近平总书记的这句话道出了他的心声——“科学成就离不开精神支撑。科学家精神是科技工作者在长期科学实践中积累的宝贵精神财富。”</p><p>　　<strong>把脉</strong></p><p>　　20多岁的宋仁德第一次深入玉树草原，是骑着马走过的。白天做测定，晚上睡“马脊梁”帐篷——难挡风也难挡雨，“梦里都有一股湿漉漉的味道”。</p><p>　　3个月，跑遍全州6个县的宋仁德吃惊地发现，黑土滩在扩大。</p><p>　　黑土滩多，因为过度放牧。可牧民的想法很朴素——存栏多就是富，至于牧草，啃光了再说。“冬窝子（冬季牧场）”海拔低，村集体草山成争抢焦点，纠纷频繁；“夏窝子（夏季牧场）”离牧民聚集区越来越远——只因那儿尚存能吃的草。</p><p>　　那时，三江源的草山在退，相对应的，牦牛越养越多、却越养越瘦。冬天一场大雪下来，牦牛整群整群地倒。宋仁德记忆犹新：正常年景，玉树部分地区牦牛死亡率高达5%。</p><p>　　宋仁德劝牧民减少牲畜存栏量，减轻草山的“痛”。可牦牛是牧民的“命根子”，直接减，凭啥？不用想，效果肯定不好。</p><p>　　怎么办？妥善处理生态和民生的关系，实现生态保护和民生保障相协调。</p><p>　　那几年，宋仁德一直在思考“协调”的办法，“既要让群众靠牦牛多赚钱，又要减轻草山负担，守护好三江源的生态。”</p><p>　　他最初谋划两条减畜路子：一靠畜种优化，二靠牧草种植，“这两点做好，就能养精，减畜就能成，生态恶化才能刹住。”</p><p>　　牧草种植，要对症施策。玉树州不同区域适种什么牧草？哪种牧草产量高？哪种草籽实多、能量高？这些宋仁德不专业，但李国梅懂。</p><p>　　那段时间，夫妻俩经常一起下乡，给牧户的草场“把脉”，指导牧户在圈窝科学种植饲草。至于品种改良，他从野血牦牛和扎什加羊入手。</p><p>　　但宋仁德没想到：通过改良品种和补饲牧草，牛壮了，存栏量“减”起来仍费劲。</p><p>　　问题在哪？在出栏慢！</p><p>　　一个数据窥得情况——9岁成年牦牛采食量，是3岁牦牛的12倍。</p><p>　　“让牦牛的出栏率提升，减少对草山的索取，才是真正管用的减畜方法。”他倾注几十年的科研实践成果，“放牧+补饲”的种子，由此种下。</p><p>　　切入点在牦牛，落脚点在青山。比起“牦牛博士”，宋仁德更像一位生态哲学家。回头看，他的每步探索，都在践行绿色发展理念。</p><p>　　<strong>断奶</strong></p><p>　　将牦牛母子分开，是否有些残忍？</p><p>　　经宋仁德研究探索，早期断奶恰恰是“放牧+补饲”的核心逻辑。</p><p>　　高原生态决定了物种形态。过去，玉树牦牛有“死亡螺旋”的说法——夏壮、秋肥、冬瘦、春死。宋仁德称之为“波浪生长”。</p><p>　　牛犊通过采食牧草和补饲，一年平均便可长到128公斤，比起仅靠母乳喂养，体重高一倍。同时，卸下哺育负担的母牛恢复更快，两年一胎可变一年一胎。</p><p>　　“断奶为了出栏，出栏为了减畜，减下去才叫草原。”宋仁德像在念顺口溜。</p><p>　　进曲麻莱县前，能看到通天河大桥。不经意间，老宋提及，他刚到玉树的10多年，夏天进出曲麻莱县要靠皮筏子渡通天河，或者绕行100多公里。</p><p>　　补饲断奶要落地，困难重重。宋仁德找牧户合作，到处碰壁，“放着母乳不吃，让小牛吃草和饲料？”牧户们个个摆手。</p><p>　　玉树黄河源良种繁育有限公司的负责人江措，小时候就见过宋仁德。为了试验断奶补饲，宋仁德和团队的人来，晚上就挤在他家羊棚里住。</p><p>　　牧区条件艰苦，晚上缩在羊棚睡袋里，早上用棚檐滴下的雪水抹把脸，又是新的一天。</p><p>　　效果并非立竿见影。宋仁德参考相关资料，一开始把小牛补饲量定在每餐补充400克。可是，早早断奶补饲的小牛体重并没有明显增长。</p><p>　　看他笑话的比信他的人多。有的合作牧户还把他拿过来的补饲饲料喂了狗和其他家畜。“辛辛苦苦运来，白瞎了好饲料！”李国梅气得眼泪直打转。</p><p>　　气归气，宋仁德认准的事十头牛也拉不回：“实践出真知。我们做个对照试验，准能试出个结果。”他们选取了三组对象，每餐分别补饲400克、800克和1200克。一年之后，补饲800克的小牛胜出——体重增长最快，发病率最低。</p><p>　　有了定量补饲数字，“水土不服”的问题又找上门。</p><p>　　有段时间，老宋总被半夜电话吵醒，“牦牛不吃不喝，瘦了一大圈！”赶去牧民家，绕着饲棚仔细盘查了一圈，最后凑近一闻，哭笑不得，“你们吃啥牛吃啥！”</p><p>　　原来，牧户把日常吃剩的酥油茶渣、玉米都混在饲料里，“牛是瘤胃酸中毒，吸收不良，能长好才怪哩。”</p><p>　　把每一次失败都当作成功的垫脚石，老宋多年探索，断奶、补饲、驱虫……牦牛冬春死亡的高原“诅咒”，一步步被打破。</p><p>　　“我国广大科技工作者要有强烈的创新信心和决心，既不妄自菲薄，也不妄自尊大，勇于攻坚克难、追求卓越、赢得胜利”。习近平总书记的铿锵话语，一直激励着宋仁德。</p><p>　　记者此行，正好碰上曲麻莱县动物疫病预防控制中心的同志们集中给牦牛打疫苗。“我们采取内外驱虫的办法，牦牛驱虫覆盖率达九成以上。”防疫中心主任尕才仁说。</p><p>　　一茬茬的同行者，让玉树牦牛“脱胎换骨”。“你们看着它们长得都一样。在我看来，这群牛长得真好，体形、毛发，都是极品。”老宋发出由衷感慨。顺着他的话，记者使劲端详，在脑中给好牦牛“画像”。</p><p>　　这样的牦牛，在三江源越来越多。</p><p>　　<strong>账本</strong></p><p>　　牧民才拉格拿过来两页皱皱巴巴的信纸。“1月13日，买3岁牦牛2头，收入18000元。”“1月30日，买牦牛10头，收入9万元。”</p><p>　　“识字不多，把‘卖’写成了‘买’。”宋仁德在旁笑着解释。</p><p>　　错归错，但一笔一画之间，写满了才拉格的欣喜，更写下减畜的成效。</p><p>　　称多县歇武镇下赛巴村的牧户才文，早些年就与宋仁德夫妇合作。他家有200多头牦牛，草场的草不够吃。2011年，宋仁德夫妇在这里帮忙种植饲草和推广补饲，他家的牦牛得以保存。后来，才文又按他们的嘱咐，严格断奶、减畜。</p><p>　　“科学研究既要追求知识和真理，也要服务于经济社会发展和广大人民群众。广大科技工作者要把论文写在祖国的大地上，把科技成果应用在实现现代化的伟大事业中。”</p><p>　　把论文写在玉树高原，把百姓的事放在心上，双向奔赴，这也成就了老宋的“牛”事。</p><p>　　杂多县兽医站站长汪永洲记得，宋仁德和他一块儿下乡时，在春天的翻浆路上陷了车。他们轮流搬石头垫路，一整夜还没脱困。饿急了，从工具箱里翻出一块冻得发硬、带着机油味的干馍，在雪上蹭两下，两人分食干净。</p><p>　　草变了。最先感知到变化的，是李国梅。</p><p>　　她的植物监测点，从最初32个，一路做到772个。30年间，她和同事走遍三江源的沟沟梁梁，把玉树有记载的兰科植物丰富到35种。</p><p>　　“这是珠芽草，这是蒿草，这是披碱草……”李国梅拿枝杈“科普”起来，脚下不足1平方米的范围内，竟长了近20种草，“每种草的营养成分不同，像这种珠芽草，又叫‘高原人参果草’，蛋白质含量高，牛羊喜食。”</p><p>　　“这片草场，我20年前测过样方。”在玉树市甘达村对面的山坡上，李国梅蹲下身，拨开草丛，“那时候垂穗披碱草1平方米不到20株，现在你看！”草密难数，她笑容满面。</p><p>　　黑土滩在退缩，曾像伤疤一样蔓延在高原上的裸露土地，正在被垂穗披碱草、中华羊茅一点点收拢。</p><p>　　还有人的变化。</p><p>　　一阵喧嚣。才拉格家毡房外，十几口人来向宋仁德夫妇献哈达。2011年，才拉格家的牦牛瘦得肋骨根根分明。如今，他家牦牛出栏率从11%提到23%以上，年收入突破60万元。1岁种公牦牛能卖近2万元，新疆、四川的客商专程开车上来买。</p><p>　　当年把补饲饲料喂了狗、拿去卖的牧户，现在挤在宋仁德身边问个不停。有人冬天家里损失好几头牦牛，站在才文家的牛圈前不说话。才文家的牛卖得好——他的小本子上记得清清楚楚：2025年，出栏32头。</p><p>　　曲麻莱县，江措家的良种繁育公司已经成形。小时候见过宋仁德睡羊棚的这个孩子，今年已44岁，成为当地牦牛产业的带头人。公司每年提供600多头优质种牛。当年被人叫“库巴”的地方，现在成了青南牦牛良种的输出地。</p><p>　　更大的变化写在数字里——犊牛出生重量增加30%，母牦牛初产年龄提前2年、连产率提高78%、出栏时间缩短2年以上，单头牦牛年净收增加2000多元。近10年来，玉树牦牛存栏量减少25.52万头，草原综合植被盖度从57%恢复到62.4%。</p><p>　　好生态和好日子，就像酥油与糌粑一样密不可分。草长到马肚子一样高，牧民牛养少了，钱挣得多了，这是宋仁德大半辈子的孜孜以求。</p><p>　　<strong>“好着”</strong></p><p>　　出玉树4小时，一行人行至半路，已是下午1点多。</p><p>　　“他不能饿。”李国梅说。停车寻树荫，席地而坐，几个干饼，就着冻干肉，一顿午饭解决了。</p><p>　　当地人管这叫“浪山”。李国梅兜里，总装着饼干糖果，老宋有糖尿病，不按时吃饭就会低血糖。</p><p>　　2010年，宋仁德带领团队进行牦牛放牧行为学野外连续观测，连着72小时没睡觉。困了，就拿功能性饮料硬顶。</p><p>　　观测结束，立马被人抬到医院。医生骂他：“命都不要了！”</p><p>　　老宋其实不适合待在玉树高原。除了那次诱发的糖尿病，他还患有高血压。高海拔容易导致心率加快，进一步导致血压升高，诱发脑出血和心脏损伤疾病的风险更大。宋仁德每天早上第一件事，就是给自己打针吃药。</p><p>　　“浪山”时总是放松的。闭上眼，风在耳畔呼吸。老宋随手拨弄一株苜蓿草，哼唱起《陪你一起看草原》，李国梅在旁边像“迷妹”一样鼓掌。</p><p>　　高原阳光把他那件红色冲锋衣晒得发烫。三次见宋仁德，每次他都穿红衣服。他说，红色显眼，野外被困时容易被发现。</p><p>　　宋仁德今年本命年，60岁了。</p><p>　　退休手续是今年办的。但“退休”两字，放在他身上总显得别扭——他的工作节奏没断过，成天还在牧区跑。</p><p>　　他办公室墙上，满是牧区群众送的各色锦旗。玻璃柜里，“最美科技工作者”“昆仑英才·青海学者”……厚厚的证书，无声诉说着这位“牦牛博士”的过往。</p><p>　　2024年，习近平总书记在青海考察时指出，“乡村振兴要突出农牧民增收这个重点，加快推进高原特色种业振兴行动”。</p><p>　　牧民增收，依然最让老宋挂心。每次下乡，宋仁德都通过科技特派员通知，提前根据牧户问题紧迫性设计下乡路线。</p><p>　　他编了汉藏双语养殖手册，累计印发超万册。近5年办培训班72次，培训牧民8300多人次。最多时候，他一个人兼了5个县的科技特派团团长。</p><p>　　有时，李国梅会随丈夫、女儿一起下乡。36岁的宋维茹，已是玉树州动物疫病预防控制中心兽医公共卫生部负责人，不仅能熟练捏起牛背打针驱虫，也能把混乱的牛群指挥得井井有条。</p><p>　　宋仁德站在旁边看着，偶尔搭把手……</p><p>　　傍晚，我们从曲麻莱县往回走。隆宝滩湿地黑颈鹤傲立，夕阳把河面照成了黑金色。</p><p>　　远处，领头牦牛沿着河边走，牛群排成一列，一步一步跟过去。</p><p>　　一家三口在河对岸站着，老宋点了点头：“好着。”</p><p>　　青海话里，“着”字被拉长发仄音，听起来令人舒坦。</p><p>　　隆宝河在脚下流淌着，不疾不徐。</p><!--/enpcontent--><!--enpproperty <date>2026-11-24 00:00:00:0</date><author>本报记者  乔  栋  余星馨</author><subtitle><p> ——“牦牛博士”宋仁德一家扎根青海玉树的故事 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192781</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/24/content_30192781.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/24/content_30192781.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 一门三博士  两代高原情 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

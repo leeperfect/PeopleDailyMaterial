@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> “把握好新闻工作的基点” </title>
+		<meta name="author" content='第004版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.52,31.1075,194.68,31.1075,194.68,134.435,3.52,134.435" shape="polygon" href="content_30193803.html"><Area coords="205.32,31.1075,396.48,31.1075,396.48,101.2,205.32,101.2" shape="polygon" href="content_30193804.html"><Area coords="3.52,145.0725,396.48,145.0725,396.48,571.3775,3.52,571.3775" shape="polygon" href="content_30193805.html"><Area coords="205.32,111.8375,396.48,111.8375,396.48,135.58499999999998,205.32,135.58499999999998" shape="polygon" href="content_30193806.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/30/2cbbfd89-fd03-4dfd-b0a9-afe40dde5400.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第04版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193803.html"> 2026年全国“宪法宣传周”活动12月1日启动 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193804.html"> 第二十一届中国经济论坛在广州举行 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193805.html"> “把握好新闻工作的基点” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193806.html"> 一版责编：许  诺  赵  政  栾心怡 二版责编：蒋雪婕  祁嘉润  陶宇彬 三版责编：韩晓明  姜  波  时元皓 四版责编：袁振喜  刘静文  张雪妍 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月30日
+							Mon</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_07.html">07版：读者来信</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_11.html">11版：文化</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_13.html">13版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_14.html">14版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_17.html">17版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_18.html">18版：财经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_19.html">19版：科技</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/30/node_04.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30193804.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193806.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　回望波澜壮阔的百年党史，新闻舆论工作在党的工作全局中始终处于十分重要的位置，是党不可或缺的坚强阵地和有力武器。</p>
+  <p>　　党的十八大以来，以习近平同志为核心的党中央高度重视新闻舆论工作，习近平总书记多次发表重要讲话，作出一系列重要指示，特别是在2016年2月19日召开的党的新闻舆论工作座谈会上，全面阐述了党的新闻舆论工作的指导思想、地位作用、职责使命、目标任务、方针原则等一系列重大理论与实践问题，进一步丰富和发展了马克思主义新闻理论。</p>
+  <p>　　溯流从源，其来有自。</p>
+  <p>　　在福建工作期间，习近平就十分重视支持新闻舆论工作，关怀关爱新闻工作者。从特区厦门到闽东宁德，从省会福州到省委、省政府，在不同岗位上，习近平都善待善用善管新闻媒体，同新闻工作者交友、交心、交情，在长期实践中形成了对党的新闻舆论工作的规律性认识并不断丰富发展，留下了宝贵的思想财富、精神财富和实践成果。</p>
+  <p><strong>　　“进一步加强党对新闻工作的领导”</strong></p>
+  <p>　　宁德地处闽东，东临大海、西接崇山，海拔千米以上的高山就有880多座，山多地少、交通不便、信息闭塞，经济长期处于全省末位。1988年6月，习近平担任宁德地委书记后调研发现，全地区没有报纸、广播、电视台，党的方针政策难以及时传达到基层群众中。</p>
+  <p>　　其实，当地原有一份《闽东报》，由于历史原因，1969年被迫停刊。改革开放后，龙岩、三明等其他地市的党报相继复刊，但《闽东报》一停就是20年。</p>
+  <p>　　习近平多次在地委会议上强调：任何工作，舆论先行，宁德没有报纸怎么能行！《闽东报》复刊工作就此提上议事日程。</p>
+  <p>　　经过前期学习、考察、调研，宁德地委形成初步设想，1989年5月12日向福建省委提交《关于恢复〈闽东报〉的报告》，迈出了复刊的实质性一步。</p>
+  <p>　　八天之后，5月20日，宁德地区新闻工作会议召开。</p>
+  <p>　　这是一次不同寻常的会议。当时，社会暗潮涌动，思想舆论混乱。在这种情势下，大家就商量，要不要把会议延迟一下？</p>
+  <p>　　习近平拍板说：大胆开。在这次会议上，他提出，当前要进一步加强对新闻工作地位和作用的认识，进一步加强党对新闻工作的领导。他详细阐述了新闻工作者应如何看待社会主义民主的问题，如何正确认识和对待腐败的问题，还从如何把握党性和人民性、新闻与政治、舆论引导和舆论监督的关系以及新闻队伍建设等方面谈了自己的思考和认识。</p>
+  <p>　　这场特殊时期召开的会议，让宁德干部统一了思想认识。习近平的讲话也引起新华社福建分社记者的关注，经整理后以《把握好新闻工作的基点》为题发表在当年出版的《中国记者》上，后来被收入《摆脱贫困》一书。</p>
+  <p>　　仅仅过了三天，即5月23日，习近平主持召开地委专题办公会，听取《关于〈闽东报〉复刊初步方案》汇报后说：“各地区都要有份报纸，这是趋向，广大新闻界要下决心，不管多大困难都要办起来。”会上，复刊时间、机构规格、人员编制、经费来源等事项也一一议定。</p>
+  <p>　　6月15日，宁德地委专门成立了复刊筹备领导小组。7月，习近平再次主持召开会议，专题研究《闽东报》复刊工作。他还推动解决复刊面临的一系列实际问题，从财政挤出10万元当启动经费；协调租用宁德军分区四间房子作为办公室，并争取免除租金；多种方式解决办报队伍问题……</p>
+  <p>　　1989年11月1日，《闽东报》正式复刊。习近平出席了复刊大会，并给各记者站颁发牌匾。</p>
+  <p>　　《闽东报》复刊的第一期头版头条刊发了习近平的署名文章。在这篇题为《坚定方向&nbsp;&nbsp;弘扬正气&nbsp;&nbsp;振兴闽东——为〈闽东报〉复刊而作》的复刊词里，他写道：“期望《闽东报》重展当年雄姿，紧扣时代脉搏，在坚持四项基本原则，坚持改革开放，建设社会主义新闽东的宏伟大业中奏出时代的强音。”从此，宁德有了宣传党的路线方针政策的主阵地。</p>
+  <p>　　此后，无论是在福州，还是到省里工作，习近平在不同场合多次重申新闻舆论工作的地位作用和特殊重要性，强调：“新闻舆论工作很重要，能否充分地发挥新闻舆论的作用是衡量各级领导素质高低的一个重要标志。”“正确引导舆论是宣传思想战线极其重要的工作。”这些重要论述，深刻阐明了加强党对新闻舆论工作领导的重要性和必要性，有力促进了各级党委进一步加深认识、抓好工作落实。</p>
+  <p>　　党的十八大以来，习近平总书记站在新的历史方位，着眼党和国家事业发展和长治久安，指出“党的新闻舆论工作是党的一项重要工作，是治国理政、定国安邦的大事”，要求“必须从党的工作全局出发把握党的新闻舆论工作，做到思想上高度重视、工作上精准有力”。</p>
+  <p><strong>　　“我们强调的党性，包含着人民性的深刻内涵”</strong></p>
+  <p>　　把握时代的脉搏，认识新闻的作用，要看到新闻媒体是党和人民的喉舌。</p>
+  <p>　　习近平在宁德地区新闻工作会议上指出：“我们强调的党性，包含着人民性的深刻内涵。”“我们党是代表人民利益的党，她没有独立于人民利益的自身利益。但我们党既代表人民的眼前利益，也代表人民的长远利益；既代表人民的局部利益，也代表人民的全局利益；党的路线、方针、政策，党对每一件事情的看法和主张，应该说就是人民愿望、要求的充分体现，就是人民的看法和主张。”</p>
+  <p>　　关于坚持党性和人民性相统一，习近平要求新闻工作者应该更多地起到渠道和桥梁的作用，长期地、耐心地、孜孜不倦地向人民宣传党的路线、方针、政策，解释党对事物的主张和看法，让人民了解党和国家的大事，使党的看法、主张化为人民群众自觉自愿的行动，同时又能把人民群众的意见、要求、愿望反映给党和政府。</p>
+  <p>　　当时，闽东正处于摆脱贫困、加快发展的关键时期，群众反映情况、表达诉求比较多，福建日报社宁德记者站常常帮助群众向地委、行署反映需求，促进许多问题得以解决。</p>
+  <p>　　在宁德工作时，习近平曾赞扬福建日报社宁德记者站是地委、行署接待群众来访的“第一接待站”。地委、行署还特意向记者站赠送了一台空调和一套转角沙发，用于接待群众。</p>
+  <p>　　到福州工作后，习近平依然十分重视群众的批评、意见、建议。他要求各有关单位要发扬“马上就办”的工作精神，认真落实，改进工作，决不允许对群众的意见采取听而不闻、视而不见、文过饰非的态度。</p>
+  <p>　　1991年1月14日，《福州晚报》刊登了一则读者来信——《我们也需要一本“市民办事指南”》。习近平看到报道后，马上批示市委政研室和政改办立即组织力量编写。短短五个月时间，26万字的《福州办事指南》和19万字的《福州市民办事指南》就编印出来了。</p>
+  <p>　　在这期间，《福州晚报》还刊登了多则群众来信，反映果皮箱短缺、部分个体户没有明码实价、出租车不打表等问题。习近平阅后都作了批示，有关部门立即进行研究，采取措施解决这些问题。</p>
+  <p>　　7月9日，习近平看了当日《福州晚报》刊登的《这里脏乱差谁管》《修车岂能乱要价》等几则群众来信后，特地批示：“报刊上刊登的群众来信，反映了群众的呼声和要求，是党和政府及时了解群众意见、建议的重要渠道。各级各部门领导要善于通过这一渠道，掌握群众的脉搏，倾听群众的呼声，克服工作上存在的薄弱环节，进一步改进工作作风和工作方法，努力密切党与群众的联系。”</p>
+  <p>　　他还要求，市委办公厅要加强对报刊上群众来信落实情况的督促检查工作，使群众反映的问题事事有着落、件件有回音。</p>
+  <p>　　这些做法在他担任省领导后一以贯之。</p>
+  <p>　　2000年12月30日，福建日报社旗下的《海峡都市报》记者采写了调查文章《西湖在哭泣》，描述了当时福州西湖变小、变丑、变脏的惨状，同时配发评论文章《西子何时不再哭泣》。之后，《救救西湖》《西湖不治理，市民心中永远有痛！》《园林局长有话要说》等系列稿件陆续刊发。</p>
+  <p>　　七天后，即2001年1月6日，时任省长习近平对报道作出批示：“看了《海峡都市报》关于西湖被严重污染的系列报道，心中感到刺痛。人民群众关注的热点问题一定要及时解决，西湖的污染必须得到根治。”</p>
+  <p>　　1月31日，是春节后上班的第一天。按照习近平的要求，省政府召开了省市有关部门参加的协调会，探讨整治西湖污染的具体事项。</p>
+  <p>　　2月2日，习近平带队沿西湖徒步察看主要污染源及周边污染源，行至开化寺——林则徐当年治理西湖的总指挥部，一行人在营建于明代的宛在堂召开了现场办公会。很快，省委、省政府把根治西湖污染列入了2001年度为民办实事项目。从那时起，治理西湖的行动从未停止过，真正做到了还一湖碧水于民。</p>
+  <p>　　党性和人民性问题，是关乎新闻舆论工作方向与立场的重大理论和实践问题。党的十八大以来，习近平总书记全面深入地阐释：“党性和人民性从来都是一致的、统一的。”“党性寓于人民性之中，没有脱离人民性的党性，也没有脱离党性的人民性。”“宣传党的主张就是宣传人民的主张，坚持党性就是坚持人民性。”他强调，党的新闻舆论媒体的所有工作“都要坚持党性和人民性相统一”。</p>
+  <p><strong>　　“舆论引导和舆论监督是社会主义新闻事业的两大功能”</strong></p>
+  <p>　　在宁德工作期间，习近平明确了《闽东报》的办报宗旨，强调要“正确发挥舆论引导和舆论监督的作用，弘扬正气，全心全意为人民服务，为社会主义服务”。</p>
+  <p>　　怎样才能使舆论引导起到这些作用？他要求记者和媒体多写、多登、多播反映基层干部群众的生动实践和先进典型。据此，福建日报社宁德记者站抓到许多“活鱼”。</p>
+  <p>　　1989年春节前夕，党政机关一年一度的春节慰问活动即将开始。福建日报社宁德记者站记者提出存在重复慰问的问题，比如，有的村既是老区村，又是贫困村，还是少数民族村，就要接待好几批慰问组。</p>
+  <p>　　习近平听罢，立即拍板：马上改革！几天后，宁德地委、行署作出决定，凡属地直机关慰问的重点单位，由地委、行署统一慰问，避免重复与浪费。同时，要求各县也要统一组织慰问，并利用慰问的机会，深入基层同群众交流思想，切实帮助解决实际问题。</p>
+  <p>　　1月18日，宁德九仙山畲村和霍童老区迎来了改革后的首个春节慰问组。习近平领队，带着民委、老区办、扶贫办等多部门负责人与干部、群众亲切座谈，并将“五老”人员提出的问题分门别类交托给各有关部门及时处理解决。四天后，《合并&nbsp;&nbsp;从简&nbsp;&nbsp;节约——宁德地区改革春节慰问活动》的报道，刊发在《福建日报》头版。</p>
+  <p>　　2月23日，宁德八位农民代表受邀坐上行署礼堂的主席台，为地直机关的干部作改革十年的形势报告。两天后，这场会议的报道登上了《福建日报》头版。</p>
+  <p>　　这些报道质朴又鲜活，不仅展现了基层一线的蓬勃生机，更让党的主张成为看得见、摸得着的实践与成效，自然而然地架设起党心和民心的“连心桥”。</p>
+  <p>　　到福州工作后，习近平同样要求坚持“团结、稳定、鼓劲”和正面宣传为主的方针。</p>
+  <p>　　1994年3月8日，福州市组织、宣传思想、统战工作会议召开。习近平在会上强调，坚持正确的舆论导向，要正确把握形势，增强全局观念，全面、准确地宣传党的路线方针政策；对党和政府重大决策的宣传，要周密部署，确保舆论导向在政治上同党中央保持一致；要坚持唯物辩证法，防止片面性，把握好宣传的“度”，保持宣传基调的连续性和稳定性；要加强社会舆论的调查研究，对社会生活中的热点、难点问题要敢于接触、善于引导。</p>
+  <p>　　“舆论引导和舆论监督是社会主义新闻事业的两大功能。”习近平指出，在强调加强党的建设、反对腐败的时候，特别要发挥新闻的舆论监督功能，使腐败现象暴露在光天化日之下。</p>
+  <p>　　习近平到宁德工作后，发现宁德城关及城郊一带有成片违建房，很多是干部利用特权盖的新房，群众对于“马路边的腐败”意见很大。</p>
+  <p>　　清房！1989年初，习近平召开了地委工作会议，决定把查处干部违纪违法占地建房确定为惩治腐败的突破口，并亮明地委的态度：“这里有一个谁得罪谁的问题，你违纪违法占地盖房，为一己之私破坏了党的权威和形象，是你得罪了党，得罪了人民，得罪了党纪国法，而不是代表了党和人民利益查处你的干部得罪了你！”随即，清房工作在宁德地区全面展开。</p>
+  <p>　　同时，习近平大力支持媒体曝光干部非法占地建房问题。《福建日报》多次在头版报道宁德严肃查处违纪违法占地建房的新闻——一批干部受到处理，腐败歪风迅速得到遏制，广大人民群众拍手叫好。</p>
+  <p>　　1990年5月21日，《人民日报》刊发了通讯《办好一件事&nbsp;&nbsp;赢得万人心》，同时配发评论《锲而不舍&nbsp;&nbsp;无坚不摧》，赞扬宁德地区在清理干部违纪违法占地建私房中所体现出的“一竿子插到底”“不达目的不罢休”的精神。</p>
+  <p>　　在福州，“市委书记夜访督察”一事至今仍为当地百姓津津乐道。1995年3月18日，《福建日报》刊发了《污水横流&nbsp;&nbsp;浸满危屋——池乾新村居民紧急求援》一文，反映福州市政府招待所基建施工导致池乾新村污水上涌，严重影响居民生活的问题。</p>
+  <p>　　时任福建省委常委、福州市委书记习近平看到报道后，当即批示有关部门抓紧解决问题。3月19日晚，他还和相关负责人直赴现场查看，要求尽快清理新村公用道路的积水和淤泥，做好工地防污截流工作。没过几天，池乾新村的污水退了，居民的生活秩序恢复正常。</p>
+  <p>　　习近平也十分注重发挥内参报道的作用。</p>
+  <p>　　2000年，闽东日报社记者采写了一篇内部报道，反映城南镇岭头、田中、叶厝等三个行政村交通不便、群众生活困难的情况。习近平阅后作出批示要求核实情况，“采取切实措施加以扶持”。很快，当地政府投入100多万元修通三个村庄通往外界的公路，极大方便了当地群众的生产生活。</p>
+  <p>　　习近平还要求各级党政领导干部正确对待新闻监督，树立开放、开明的态度，把新闻监督看作对地方工作的支持，为新闻监督创造一个良好的政治环境。</p>
+  <p>　　2001年，习近平看望慰问新华社福建分社记者时表示，新华社的内参报道对于福建省的工作很有参考价值。</p>
+  <p>　　党的十八大以来，习近平总书记强调：“舆论监督和正面宣传是统一的，而不是对立的。”“团结稳定鼓劲、正面宣传为主，是党的新闻舆论工作必须遵循的基本方针。”“新闻媒体要直面我们工作中存在的问题，直面社会丑恶现象和阴暗面，激浊扬清，针砭时弊。”这为新时代新闻战线统筹做好舆论监督和正面宣传工作提供了根本遵循。</p>
+  <p><strong>　　“不能抱残守缺，不思改革”</strong></p>
+  <p>　　在很多新闻工作者眼中，习近平不但关心新闻事业，而且很懂新闻规律。</p>
+  <p>　　他指出：“新闻学作为一门科学，与政治的关系很密切。但不是说新闻可以等同于政治，不是说为了政治需要可以不要它的真实性，所以既要强调新闻工作的党性，又不可忽视新闻工作自身的规律性”，并强调新闻工作“不能抱残守缺，不思改革”。</p>
+  <p>　　《福州晚报》作为福州市委机关报，自1982年创刊后一直是四开四版的“小报”，逐渐无法适应发展形势。为此，市委宣传部、福州晚报社一直在酝酿扩版事宜，他们向时任市委书记习近平汇报了思路，得到大力支持。</p>
+  <p>　　1991年3月30日，习近平主持召开福州市委常委会会议，专题讨论扩版工作，决定将《福州晚报》改为对开四版大报。</p>
+  <p>　　为将版面办出特色，他还一一支招：针对时政内容，“所担任的机关报任务，就由一二版全权负责，这两个版面必须有质有量地担当起来”；建议开设理论版，“好的理论文章可以提升晚报的学术水平，也能提高党员干部学习理论、运用理论的兴趣和能力”；针对计划推出的《兰花圃》副刊，“最好找几个知名的作家来当副刊的‘台柱子’，把作品的水平带动一下，增加可读性”……</p>
+  <p>　　习近平这一办报理念直接形成了《福州晚报》扩版后的办报方针——“党报性质、晚报特色”。1992年元旦，对开四版大报《福州晚报》如期与读者见面，此后渐渐地从一个不起眼的“小报”发展成为全国晚报家族中名列前茅的一员。</p>
+  <p>　　习近平充分肯定扩版取得的成效，又提出1993年再扩版的新目标。在他看来，报纸宣传要全面，要掌握分寸；报道要力争雅俗共赏，要有空谷幽兰，也要有人间烟火；不仅要提供足够的信息，还要满足不同受众的阅读需求。他要求福州晚报社“进一步调动一切积极因素，大胆探索、大胆实践、大胆创新”。</p>
+  <p>　　1993年元旦，《福州晚报》再次扩版，从对开四版拓展为对开八版，不但容量扩大了，质量也提高了。一份融思想性、指导性、知识性、服务性于一体的开放型的机关报性质的晚报跃然眼前。</p>
+  <p>　　两次扩版，让福州晚报社锻炼了队伍，客观上给了采编人员展示自己、提高自己的机会，带来人才培养、事业发展比翼齐飞的良好效应。</p>
+  <p>　　习近平不但推动报纸扩版，也十分支持广播电视事业改革创新。</p>
+  <p>　　20世纪90年代初，福州电视台设备匮乏、人手不足，宣传力量很薄弱，每周仅有四天播出新闻节目，遇到报道重大事件时更是捉襟见肘。</p>
+  <p>　　在习近平的推动下，福州电视台得到300万元经费支持，不仅增加新设备，增设新栏目，实现新闻全周播出，而且积极招录人才，步入了发展快车道。</p>
+  <p>　　1993年伊始，福州人民广播电台针对广播节目的传统录播形式进行改革，大力推行直播。</p>
+  <p>　　对电台开辟听众热线电话，习近平很感兴趣，特地到直播间与工作人员试通话。在他的关心下，福州人民广播电台当年就与市委办公厅、市政府办公厅联合开设直播栏目《热线电话办公》，为群众排忧解难办实事。</p>
+  <p>　　新闻舆论工作的改革创新，离不开基础设施建设的支撑。</p>
+  <p>　　1995年，时任福建省委常委、福州市委书记习近平指示要求市规划局重新选址建设电视大楼。经过三年建设，福州电视台中心大楼（一期）落成并投入使用。</p>
+  <p>　　2000年5月16日，时任省长习近平带领省市有关领导调研福建广播电视中心选址，并召开现场会协调建设资金筹措等事宜。两年后，他又出席了福建广播电视中心开工仪式，为其培土奠基。</p>
+  <p>　　大到对新闻单位的宏观指导，小到与记者编辑的业务探讨，习近平体察入微，关怀备至。</p>
+  <p>　　魏章官曾任福建日报社农村采访处处长，在习近平担任福建省委副书记、省长期间，经常跟随调研采访。根据习近平有关“三农”工作的讲话精神，他结合自身多年的积累，撰写了“农业产业化系列谈”，2001年刊发于《福建日报》经济版。</p>
+  <p>　　九篇“系列谈”发表后，魏章官给习近平写了一封信并附上剪报，没想到，仅过了五天就收到回信。</p>
+  <p>　　“农业产业化是农村生产经营方式的一个重大变革，需要在理论上不断深入研究和实践上加快推进。”习近平在回信中对“农业产业化系列谈”予以肯定，并提出需要进一步探讨的四个问题，鼓励他谈得更透彻一些。20多年过去，魏章官还保存着这封已经略微泛黄的信。</p>
+  <p>　　在福建工作期间，习近平强调要加大对外宣传工作的力度和分量，还留下了不少推动中外民间交往和友城交流的故事。</p>
+  <p>　　“鼓岭故事”这段中美友好的佳话，就是在他的推动下走向世界的。</p>
+  <p>　　1992年4月8日，一名中国留美学生写的文章《啊，鼓岭！》在《人民日报》刊发，讲述了美国友人密尔顿·加德纳教授晚年眷恋福州、眷恋鼓岭，渴望故地重游却未能如愿的故事。习近平读后，邀请加德纳遗孀访问福州，帮助她实现了丈夫的遗愿。2012年2月15日，时任国家副主席习近平访问美国，在美国友好团体欢迎午宴上发表演讲时，详细讲述了这段往事。</p>
+  <p>　　近年来，以“鼓岭缘”为主题的中美民间友好论坛、中美青年交流周、中美青少年合唱周接续举行。习近平讲述和续写的鼓岭故事还在继续，为中美民间友好交往凝聚人心、厚植根基，让中美人民友谊像鼓岭上的千年柳杉一样，茁壮成长，生生不息。</p>
+  <p>　　“随着形势发展，党的新闻舆论工作必须创新理念、内容、体裁、形式、方法、手段、业态、体制、机制，增强针对性和实效性。”党的十八大以来，以习近平同志为核心的党中央高度重视主流媒体改革发展，尊重新闻传播规律，创新方法手段，推动媒体深度融合发展，深化主流媒体系统性变革，不断提高党的新闻舆论传播力、引导力、影响力、公信力。</p>
+  <p><strong>　　“新闻界既是我们的益友，又是我们的良师”</strong></p>
+  <p>　　1988年6月底，到宁德工作没多久，习近平为了加强与福建日报社宁德记者站的沟通，提出设立新闻“两会”制度。</p>
+  <p>　　一个是新闻“月谈会”制度，地委书记和记者站负责人每月碰头一次，由地委书记介绍地委一个月的工作安排、重要工作进展和阶段性成果，再由记者站负责人介绍当月的宣传要求、采写计划、报道线索以及新闻界和群众对地委工作的意见、建议和要求。另一个是“新闻通气会”制度，由地委办主任向记者通报每季度地委、行署的重点工作等内容，并当场答复记者需要了解的事情。新闻“两会”制度设立后，习近平经常从这个渠道了解社情民意并将其作为决策参考。闽东的鲜活新闻，也频频亮相《福建日报》。</p>
+  <p>　　到福州工作后，习近平一如既往地重视新闻宣传工作，并通过召开座谈会、沟通会等形式，善待媒体，善用媒体。</p>
+  <p>　　“现代领导需要通过新闻媒介同群众建立联系，任何忽视新闻工作的倾向都是要吃亏的。”“新闻界既是我们的益友，又是我们的良师。”1990年6月，习近平与在榕新闻界同志座谈时强调。</p>
+  <p>　　半年后，习近平在同记者座谈时再次强调，各级各部门和干部群众要把党报党刊作为自己的良师益友，在阅读、学习中了解全局、掌握政策、提高认识、指导工作。他说：“《福建日报》是我最喜欢读的党报之一，是每天必需的‘早餐’。”</p>
+  <p>　　为此，福州市建立了与新闻单位联系的“双月会”制度，规定每逢双月10日前后召开新闻座谈会。</p>
+  <p>　　习近平认为，善于运用新闻推动工作，实际上是一种领导水平和现代工作方法的表现。他曾说：“老书记项南说过一句话：‘不会运用报纸广播的领导，是手工业式的领导’，这对我触动很大。”</p>
+  <p>　　1992年5月，习近平牵头开展福州市发展战略研究，编制《福州市20年经济社会发展战略设想》（简称为“3820”工程）。他要求在《福州晚报》刊发调查问卷，征求市民建议。半个月时间，就回收28785张答好的问卷、24536条建议。《福州市20年经济社会发展战略设想》历时半年、十易其稿，当年11月在福州市委六届六次全会上审议通过。</p>
+  <p>　　早在担任厦门市委常委、副市长期间，习近平在领导编制《1985年—2000年厦门经济社会发展战略》过程中，就曾安排有关方面在《厦门日报》发起一场名为“2000年——我心目中的厦门”的征文活动，吸纳多篇征文中的意见建议。</p>
+  <p>　　不仅关心支持新闻宣传工作，习近平还为媒体撰稿，仅在《福建日报》上就刊发30余篇署名文章，包括《摆脱贫困·跋》《缩小数字鸿沟&nbsp;&nbsp;服务经济建设》《研究借鉴晋江经验&nbsp;&nbsp;加快构建三条战略通道》等。</p>
+  <p>　　习近平以诚待人、细心体贴的风范，许多新闻工作者都曾亲身体会，至今记忆犹新。</p>
+  <p>　　1998年6月17日，时任福建省委副书记习近平率第二批福建援藏干部进藏，同时迎接第一批援藏干部返闽。下了飞机，习近平就率先遣队马不停蹄向林芝地区进发。由于缺氧和行车颠簸，随团采访的福建日报社记者张红和很多同行者开始头昏脑胀。</p>
+  <p>　　安顿下来后，张红觉得精神好多了，还谢绝了氧气袋。不料躺下没多久，难以抑制的胸闷、头晕再次袭来，她咬牙挣扎着到服务台求救……不一会儿，服务台的藏族小伙子拎来了一个大氧气袋。第二天，张红才得知，是习近平把自己的氧气袋让给了她。</p>
+  <p>　　福建电视台记者赖晗也是随团采访的一员。6月22日，他乘坐的越野吉普车不小心冲进路面大坑，车里的人和设备腾空而起又重重落下，摄像机寻像器撞断了。赖晗担心还能不能拍摄和回单位怎么交代。看到他神色紧张，习近平安慰道：“人没事就好。设备坏了，不是你的原因。你已经拍了很多，之后的不能拍也没关系。”</p>
+  <p>　　这样的故事还有不少：他为冒雨工作的福安电视台特约记者郑广萍撑伞；给站在四脚凳上居高拍摄的寿宁县委报道组记者郭晓清扶凳子；摸着福州广播电视台电视发射机房值班室里的被褥，询问在场的值机员施必健等人“暖和不暖和，会不会很潮湿”；在福建日报社原副总编辑张黎洲生病时上门探望……</p>
+  <p>　　对中央新闻单位驻闽机构，习近平也十分关心。2000年、2001年的春节前夕，他先后两次到新华社福建分社看望慰问记者，同大家合影留念，并向大家介绍省里的情况，希望多宣传报道福建。在2001年的那次见面会上，他表示，地方政府应该进一步与新华社加强联系，进一步健全、完善加强联系的制度。</p>
+  <p>　　善待善用善管新闻媒体，是我们党新闻舆论工作的重要经验，也是新时代领导干部的一项基本功。习近平总书记在党的新闻舆论工作座谈会上强调：“领导干部要增强同媒体打交道的能力，善于运用媒体宣讲政策主张、了解社情民意、发现矛盾问题、引导社会情绪、动员人民群众、推动实际工作。”</p>
+  <p>　　党的十八大以来，福建各级党委和宣传思想文化战线深入学习贯彻习近平总书记关于党的新闻舆论工作的重要论述，传承弘扬习近平同志在福建工作期间的重要理念和实践，牢记殷殷嘱托、坚定正确方向，围绕首要任务、深挖理论富矿，坚持守正创新、着力增强“四力”，不断开创新闻舆论工作新局面。</p>
+  <p>　　新时代新征程，福建将深入践行习近平文化思想，用好习近平同志在福建工作期间创造的宝贵思想财富、精神财富和实践成果，牢记党的新闻舆论工作的职责使命，顺应数字化、网络化、智能化趋势，加强全媒体传播体系建设，深化主流媒体系统性变革，不断提升思想引领力、精神凝聚力、价值感召力、国际影响力，巩固壮大奋进新时代的主流思想舆论，更好担负起新时代的文化使命。</p>
+  <p>　　</p>
+  <p>　　（《福建日报》11月29日第一至二版，福建日报采访组：潘抒捷、徐文锦、赵文娟、尤方明、段金柱）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author></author><subtitle><p> ——习近平同志在福建工作期间关于党的新闻舆论工作的探索与实践 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193805</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193805.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193805.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “把握好新闻工作的基点” </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> “把握好新闻工作的基点” </p></h1>
+						<h2><p> ——习近平同志在福建工作期间关于党的新闻舆论工作的探索与实践 </p></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月30日</span>&nbsp;第&nbsp;04&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　回望波澜壮阔的百年党史，新闻舆论工作在党的工作全局中始终处于十分重要的位置，是党不可或缺的坚强阵地和有力武器。</p><p>　　党的十八大以来，以习近平同志为核心的党中央高度重视新闻舆论工作，习近平总书记多次发表重要讲话，作出一系列重要指示，特别是在2016年2月19日召开的党的新闻舆论工作座谈会上，全面阐述了党的新闻舆论工作的指导思想、地位作用、职责使命、目标任务、方针原则等一系列重大理论与实践问题，进一步丰富和发展了马克思主义新闻理论。</p><p>　　溯流从源，其来有自。</p><p>　　在福建工作期间，习近平就十分重视支持新闻舆论工作，关怀关爱新闻工作者。从特区厦门到闽东宁德，从省会福州到省委、省政府，在不同岗位上，习近平都善待善用善管新闻媒体，同新闻工作者交友、交心、交情，在长期实践中形成了对党的新闻舆论工作的规律性认识并不断丰富发展，留下了宝贵的思想财富、精神财富和实践成果。</p><p><strong>　　“进一步加强党对新闻工作的领导”</strong></p><p>　　宁德地处闽东，东临大海、西接崇山，海拔千米以上的高山就有880多座，山多地少、交通不便、信息闭塞，经济长期处于全省末位。1988年6月，习近平担任宁德地委书记后调研发现，全地区没有报纸、广播、电视台，党的方针政策难以及时传达到基层群众中。</p><p>　　其实，当地原有一份《闽东报》，由于历史原因，1969年被迫停刊。改革开放后，龙岩、三明等其他地市的党报相继复刊，但《闽东报》一停就是20年。</p><p>　　习近平多次在地委会议上强调：任何工作，舆论先行，宁德没有报纸怎么能行！《闽东报》复刊工作就此提上议事日程。</p><p>　　经过前期学习、考察、调研，宁德地委形成初步设想，1989年5月12日向福建省委提交《关于恢复〈闽东报〉的报告》，迈出了复刊的实质性一步。</p><p>　　八天之后，5月20日，宁德地区新闻工作会议召开。</p><p>　　这是一次不同寻常的会议。当时，社会暗潮涌动，思想舆论混乱。在这种情势下，大家就商量，要不要把会议延迟一下？</p><p>　　习近平拍板说：大胆开。在这次会议上，他提出，当前要进一步加强对新闻工作地位和作用的认识，进一步加强党对新闻工作的领导。他详细阐述了新闻工作者应如何看待社会主义民主的问题，如何正确认识和对待腐败的问题，还从如何把握党性和人民性、新闻与政治、舆论引导和舆论监督的关系以及新闻队伍建设等方面谈了自己的思考和认识。</p><p>　　这场特殊时期召开的会议，让宁德干部统一了思想认识。习近平的讲话也引起新华社福建分社记者的关注，经整理后以《把握好新闻工作的基点》为题发表在当年出版的《中国记者》上，后来被收入《摆脱贫困》一书。</p><p>　　仅仅过了三天，即5月23日，习近平主持召开地委专题办公会，听取《关于〈闽东报〉复刊初步方案》汇报后说：“各地区都要有份报纸，这是趋向，广大新闻界要下决心，不管多大困难都要办起来。”会上，复刊时间、机构规格、人员编制、经费来源等事项也一一议定。</p><p>　　6月15日，宁德地委专门成立了复刊筹备领导小组。7月，习近平再次主持召开会议，专题研究《闽东报》复刊工作。他还推动解决复刊面临的一系列实际问题，从财政挤出10万元当启动经费；协调租用宁德军分区四间房子作为办公室，并争取免除租金；多种方式解决办报队伍问题……</p><p>　　1989年11月1日，《闽东报》正式复刊。习近平出席了复刊大会，并给各记者站颁发牌匾。</p><p>　　《闽东报》复刊的第一期头版头条刊发了习近平的署名文章。在这篇题为《坚定方向&nbsp;&nbsp;弘扬正气&nbsp;&nbsp;振兴闽东——为〈闽东报〉复刊而作》的复刊词里，他写道：“期望《闽东报》重展当年雄姿，紧扣时代脉搏，在坚持四项基本原则，坚持改革开放，建设社会主义新闽东的宏伟大业中奏出时代的强音。”从此，宁德有了宣传党的路线方针政策的主阵地。</p><p>　　此后，无论是在福州，还是到省里工作，习近平在不同场合多次重申新闻舆论工作的地位作用和特殊重要性，强调：“新闻舆论工作很重要，能否充分地发挥新闻舆论的作用是衡量各级领导素质高低的一个重要标志。”“正确引导舆论是宣传思想战线极其重要的工作。”这些重要论述，深刻阐明了加强党对新闻舆论工作领导的重要性和必要性，有力促进了各级党委进一步加深认识、抓好工作落实。</p><p>　　党的十八大以来，习近平总书记站在新的历史方位，着眼党和国家事业发展和长治久安，指出“党的新闻舆论工作是党的一项重要工作，是治国理政、定国安邦的大事”，要求“必须从党的工作全局出发把握党的新闻舆论工作，做到思想上高度重视、工作上精准有力”。</p><p><strong>　　“我们强调的党性，包含着人民性的深刻内涵”</strong></p><p>　　把握时代的脉搏，认识新闻的作用，要看到新闻媒体是党和人民的喉舌。</p><p>　　习近平在宁德地区新闻工作会议上指出：“我们强调的党性，包含着人民性的深刻内涵。”“我们党是代表人民利益的党，她没有独立于人民利益的自身利益。但我们党既代表人民的眼前利益，也代表人民的长远利益；既代表人民的局部利益，也代表人民的全局利益；党的路线、方针、政策，党对每一件事情的看法和主张，应该说就是人民愿望、要求的充分体现，就是人民的看法和主张。”</p><p>　　关于坚持党性和人民性相统一，习近平要求新闻工作者应该更多地起到渠道和桥梁的作用，长期地、耐心地、孜孜不倦地向人民宣传党的路线、方针、政策，解释党对事物的主张和看法，让人民了解党和国家的大事，使党的看法、主张化为人民群众自觉自愿的行动，同时又能把人民群众的意见、要求、愿望反映给党和政府。</p><p>　　当时，闽东正处于摆脱贫困、加快发展的关键时期，群众反映情况、表达诉求比较多，福建日报社宁德记者站常常帮助群众向地委、行署反映需求，促进许多问题得以解决。</p><p>　　在宁德工作时，习近平曾赞扬福建日报社宁德记者站是地委、行署接待群众来访的“第一接待站”。地委、行署还特意向记者站赠送了一台空调和一套转角沙发，用于接待群众。</p><p>　　到福州工作后，习近平依然十分重视群众的批评、意见、建议。他要求各有关单位要发扬“马上就办”的工作精神，认真落实，改进工作，决不允许对群众的意见采取听而不闻、视而不见、文过饰非的态度。</p><p>　　1991年1月14日，《福州晚报》刊登了一则读者来信——《我们也需要一本“市民办事指南”》。习近平看到报道后，马上批示市委政研室和政改办立即组织力量编写。短短五个月时间，26万字的《福州办事指南》和19万字的《福州市民办事指南》就编印出来了。</p><p>　　在这期间，《福州晚报》还刊登了多则群众来信，反映果皮箱短缺、部分个体户没有明码实价、出租车不打表等问题。习近平阅后都作了批示，有关部门立即进行研究，采取措施解决这些问题。</p><p>　　7月9日，习近平看了当日《福州晚报》刊登的《这里脏乱差谁管》《修车岂能乱要价》等几则群众来信后，特地批示：“报刊上刊登的群众来信，反映了群众的呼声和要求，是党和政府及时了解群众意见、建议的重要渠道。各级各部门领导要善于通过这一渠道，掌握群众的脉搏，倾听群众的呼声，克服工作上存在的薄弱环节，进一步改进工作作风和工作方法，努力密切党与群众的联系。”</p><p>　　他还要求，市委办公厅要加强对报刊上群众来信落实情况的督促检查工作，使群众反映的问题事事有着落、件件有回音。</p><p>　　这些做法在他担任省领导后一以贯之。</p><p>　　2000年12月30日，福建日报社旗下的《海峡都市报》记者采写了调查文章《西湖在哭泣》，描述了当时福州西湖变小、变丑、变脏的惨状，同时配发评论文章《西子何时不再哭泣》。之后，《救救西湖》《西湖不治理，市民心中永远有痛！》《园林局长有话要说》等系列稿件陆续刊发。</p><p>　　七天后，即2001年1月6日，时任省长习近平对报道作出批示：“看了《海峡都市报》关于西湖被严重污染的系列报道，心中感到刺痛。人民群众关注的热点问题一定要及时解决，西湖的污染必须得到根治。”</p><p>　　1月31日，是春节后上班的第一天。按照习近平的要求，省政府召开了省市有关部门参加的协调会，探讨整治西湖污染的具体事项。</p><p>　　2月2日，习近平带队沿西湖徒步察看主要污染源及周边污染源，行至开化寺——林则徐当年治理西湖的总指挥部，一行人在营建于明代的宛在堂召开了现场办公会。很快，省委、省政府把根治西湖污染列入了2001年度为民办实事项目。从那时起，治理西湖的行动从未停止过，真正做到了还一湖碧水于民。</p><p>　　党性和人民性问题，是关乎新闻舆论工作方向与立场的重大理论和实践问题。党的十八大以来，习近平总书记全面深入地阐释：“党性和人民性从来都是一致的、统一的。”“党性寓于人民性之中，没有脱离人民性的党性，也没有脱离党性的人民性。”“宣传党的主张就是宣传人民的主张，坚持党性就是坚持人民性。”他强调，党的新闻舆论媒体的所有工作“都要坚持党性和人民性相统一”。</p><p><strong>　　“舆论引导和舆论监督是社会主义新闻事业的两大功能”</strong></p><p>　　在宁德工作期间，习近平明确了《闽东报》的办报宗旨，强调要“正确发挥舆论引导和舆论监督的作用，弘扬正气，全心全意为人民服务，为社会主义服务”。</p><p>　　怎样才能使舆论引导起到这些作用？他要求记者和媒体多写、多登、多播反映基层干部群众的生动实践和先进典型。据此，福建日报社宁德记者站抓到许多“活鱼”。</p><p>　　1989年春节前夕，党政机关一年一度的春节慰问活动即将开始。福建日报社宁德记者站记者提出存在重复慰问的问题，比如，有的村既是老区村，又是贫困村，还是少数民族村，就要接待好几批慰问组。</p><p>　　习近平听罢，立即拍板：马上改革！几天后，宁德地委、行署作出决定，凡属地直机关慰问的重点单位，由地委、行署统一慰问，避免重复与浪费。同时，要求各县也要统一组织慰问，并利用慰问的机会，深入基层同群众交流思想，切实帮助解决实际问题。</p><p>　　1月18日，宁德九仙山畲村和霍童老区迎来了改革后的首个春节慰问组。习近平领队，带着民委、老区办、扶贫办等多部门负责人与干部、群众亲切座谈，并将“五老”人员提出的问题分门别类交托给各有关部门及时处理解决。四天后，《合并&nbsp;&nbsp;从简&nbsp;&nbsp;节约——宁德地区改革春节慰问活动》的报道，刊发在《福建日报》头版。</p><p>　　2月23日，宁德八位农民代表受邀坐上行署礼堂的主席台，为地直机关的干部作改革十年的形势报告。两天后，这场会议的报道登上了《福建日报》头版。</p><p>　　这些报道质朴又鲜活，不仅展现了基层一线的蓬勃生机，更让党的主张成为看得见、摸得着的实践与成效，自然而然地架设起党心和民心的“连心桥”。</p><p>　　到福州工作后，习近平同样要求坚持“团结、稳定、鼓劲”和正面宣传为主的方针。</p><p>　　1994年3月8日，福州市组织、宣传思想、统战工作会议召开。习近平在会上强调，坚持正确的舆论导向，要正确把握形势，增强全局观念，全面、准确地宣传党的路线方针政策；对党和政府重大决策的宣传，要周密部署，确保舆论导向在政治上同党中央保持一致；要坚持唯物辩证法，防止片面性，把握好宣传的“度”，保持宣传基调的连续性和稳定性；要加强社会舆论的调查研究，对社会生活中的热点、难点问题要敢于接触、善于引导。</p><p>　　“舆论引导和舆论监督是社会主义新闻事业的两大功能。”习近平指出，在强调加强党的建设、反对腐败的时候，特别要发挥新闻的舆论监督功能，使腐败现象暴露在光天化日之下。</p><p>　　习近平到宁德工作后，发现宁德城关及城郊一带有成片违建房，很多是干部利用特权盖的新房，群众对于“马路边的腐败”意见很大。</p><p>　　清房！1989年初，习近平召开了地委工作会议，决定把查处干部违纪违法占地建房确定为惩治腐败的突破口，并亮明地委的态度：“这里有一个谁得罪谁的问题，你违纪违法占地盖房，为一己之私破坏了党的权威和形象，是你得罪了党，得罪了人民，得罪了党纪国法，而不是代表了党和人民利益查处你的干部得罪了你！”随即，清房工作在宁德地区全面展开。</p><p>　　同时，习近平大力支持媒体曝光干部非法占地建房问题。《福建日报》多次在头版报道宁德严肃查处违纪违法占地建房的新闻——一批干部受到处理，腐败歪风迅速得到遏制，广大人民群众拍手叫好。</p><p>　　1990年5月21日，《人民日报》刊发了通讯《办好一件事&nbsp;&nbsp;赢得万人心》，同时配发评论《锲而不舍&nbsp;&nbsp;无坚不摧》，赞扬宁德地区在清理干部违纪违法占地建私房中所体现出的“一竿子插到底”“不达目的不罢休”的精神。</p><p>　　在福州，“市委书记夜访督察”一事至今仍为当地百姓津津乐道。1995年3月18日，《福建日报》刊发了《污水横流&nbsp;&nbsp;浸满危屋——池乾新村居民紧急求援》一文，反映福州市政府招待所基建施工导致池乾新村污水上涌，严重影响居民生活的问题。</p><p>　　时任福建省委常委、福州市委书记习近平看到报道后，当即批示有关部门抓紧解决问题。3月19日晚，他还和相关负责人直赴现场查看，要求尽快清理新村公用道路的积水和淤泥，做好工地防污截流工作。没过几天，池乾新村的污水退了，居民的生活秩序恢复正常。</p><p>　　习近平也十分注重发挥内参报道的作用。</p><p>　　2000年，闽东日报社记者采写了一篇内部报道，反映城南镇岭头、田中、叶厝等三个行政村交通不便、群众生活困难的情况。习近平阅后作出批示要求核实情况，“采取切实措施加以扶持”。很快，当地政府投入100多万元修通三个村庄通往外界的公路，极大方便了当地群众的生产生活。</p><p>　　习近平还要求各级党政领导干部正确对待新闻监督，树立开放、开明的态度，把新闻监督看作对地方工作的支持，为新闻监督创造一个良好的政治环境。</p><p>　　2001年，习近平看望慰问新华社福建分社记者时表示，新华社的内参报道对于福建省的工作很有参考价值。</p><p>　　党的十八大以来，习近平总书记强调：“舆论监督和正面宣传是统一的，而不是对立的。”“团结稳定鼓劲、正面宣传为主，是党的新闻舆论工作必须遵循的基本方针。”“新闻媒体要直面我们工作中存在的问题，直面社会丑恶现象和阴暗面，激浊扬清，针砭时弊。”这为新时代新闻战线统筹做好舆论监督和正面宣传工作提供了根本遵循。</p><p><strong>　　“不能抱残守缺，不思改革”</strong></p><p>　　在很多新闻工作者眼中，习近平不但关心新闻事业，而且很懂新闻规律。</p><p>　　他指出：“新闻学作为一门科学，与政治的关系很密切。但不是说新闻可以等同于政治，不是说为了政治需要可以不要它的真实性，所以既要强调新闻工作的党性，又不可忽视新闻工作自身的规律性”，并强调新闻工作“不能抱残守缺，不思改革”。</p><p>　　《福州晚报》作为福州市委机关报，自1982年创刊后一直是四开四版的“小报”，逐渐无法适应发展形势。为此，市委宣传部、福州晚报社一直在酝酿扩版事宜，他们向时任市委书记习近平汇报了思路，得到大力支持。</p><p>　　1991年3月30日，习近平主持召开福州市委常委会会议，专题讨论扩版工作，决定将《福州晚报》改为对开四版大报。</p><p>　　为将版面办出特色，他还一一支招：针对时政内容，“所担任的机关报任务，就由一二版全权负责，这两个版面必须有质有量地担当起来”；建议开设理论版，“好的理论文章可以提升晚报的学术水平，也能提高党员干部学习理论、运用理论的兴趣和能力”；针对计划推出的《兰花圃》副刊，“最好找几个知名的作家来当副刊的‘台柱子’，把作品的水平带动一下，增加可读性”……</p><p>　　习近平这一办报理念直接形成了《福州晚报》扩版后的办报方针——“党报性质、晚报特色”。1992年元旦，对开四版大报《福州晚报》如期与读者见面，此后渐渐地从一个不起眼的“小报”发展成为全国晚报家族中名列前茅的一员。</p><p>　　习近平充分肯定扩版取得的成效，又提出1993年再扩版的新目标。在他看来，报纸宣传要全面，要掌握分寸；报道要力争雅俗共赏，要有空谷幽兰，也要有人间烟火；不仅要提供足够的信息，还要满足不同受众的阅读需求。他要求福州晚报社“进一步调动一切积极因素，大胆探索、大胆实践、大胆创新”。</p><p>　　1993年元旦，《福州晚报》再次扩版，从对开四版拓展为对开八版，不但容量扩大了，质量也提高了。一份融思想性、指导性、知识性、服务性于一体的开放型的机关报性质的晚报跃然眼前。</p><p>　　两次扩版，让福州晚报社锻炼了队伍，客观上给了采编人员展示自己、提高自己的机会，带来人才培养、事业发展比翼齐飞的良好效应。</p><p>　　习近平不但推动报纸扩版，也十分支持广播电视事业改革创新。</p><p>　　20世纪90年代初，福州电视台设备匮乏、人手不足，宣传力量很薄弱，每周仅有四天播出新闻节目，遇到报道重大事件时更是捉襟见肘。</p><p>　　在习近平的推动下，福州电视台得到300万元经费支持，不仅增加新设备，增设新栏目，实现新闻全周播出，而且积极招录人才，步入了发展快车道。</p><p>　　1993年伊始，福州人民广播电台针对广播节目的传统录播形式进行改革，大力推行直播。</p><p>　　对电台开辟听众热线电话，习近平很感兴趣，特地到直播间与工作人员试通话。在他的关心下，福州人民广播电台当年就与市委办公厅、市政府办公厅联合开设直播栏目《热线电话办公》，为群众排忧解难办实事。</p><p>　　新闻舆论工作的改革创新，离不开基础设施建设的支撑。</p><p>　　1995年，时任福建省委常委、福州市委书记习近平指示要求市规划局重新选址建设电视大楼。经过三年建设，福州电视台中心大楼（一期）落成并投入使用。</p><p>　　2000年5月16日，时任省长习近平带领省市有关领导调研福建广播电视中心选址，并召开现场会协调建设资金筹措等事宜。两年后，他又出席了福建广播电视中心开工仪式，为其培土奠基。</p><p>　　大到对新闻单位的宏观指导，小到与记者编辑的业务探讨，习近平体察入微，关怀备至。</p><p>　　魏章官曾任福建日报社农村采访处处长，在习近平担任福建省委副书记、省长期间，经常跟随调研采访。根据习近平有关“三农”工作的讲话精神，他结合自身多年的积累，撰写了“农业产业化系列谈”，2001年刊发于《福建日报》经济版。</p><p>　　九篇“系列谈”发表后，魏章官给习近平写了一封信并附上剪报，没想到，仅过了五天就收到回信。</p><p>　　“农业产业化是农村生产经营方式的一个重大变革，需要在理论上不断深入研究和实践上加快推进。”习近平在回信中对“农业产业化系列谈”予以肯定，并提出需要进一步探讨的四个问题，鼓励他谈得更透彻一些。20多年过去，魏章官还保存着这封已经略微泛黄的信。</p><p>　　在福建工作期间，习近平强调要加大对外宣传工作的力度和分量，还留下了不少推动中外民间交往和友城交流的故事。</p><p>　　“鼓岭故事”这段中美友好的佳话，就是在他的推动下走向世界的。</p><p>　　1992年4月8日，一名中国留美学生写的文章《啊，鼓岭！》在《人民日报》刊发，讲述了美国友人密尔顿·加德纳教授晚年眷恋福州、眷恋鼓岭，渴望故地重游却未能如愿的故事。习近平读后，邀请加德纳遗孀访问福州，帮助她实现了丈夫的遗愿。2012年2月15日，时任国家副主席习近平访问美国，在美国友好团体欢迎午宴上发表演讲时，详细讲述了这段往事。</p><p>　　近年来，以“鼓岭缘”为主题的中美民间友好论坛、中美青年交流周、中美青少年合唱周接续举行。习近平讲述和续写的鼓岭故事还在继续，为中美民间友好交往凝聚人心、厚植根基，让中美人民友谊像鼓岭上的千年柳杉一样，茁壮成长，生生不息。</p><p>　　“随着形势发展，党的新闻舆论工作必须创新理念、内容、体裁、形式、方法、手段、业态、体制、机制，增强针对性和实效性。”党的十八大以来，以习近平同志为核心的党中央高度重视主流媒体改革发展，尊重新闻传播规律，创新方法手段，推动媒体深度融合发展，深化主流媒体系统性变革，不断提高党的新闻舆论传播力、引导力、影响力、公信力。</p><p><strong>　　“新闻界既是我们的益友，又是我们的良师”</strong></p><p>　　1988年6月底，到宁德工作没多久，习近平为了加强与福建日报社宁德记者站的沟通，提出设立新闻“两会”制度。</p><p>　　一个是新闻“月谈会”制度，地委书记和记者站负责人每月碰头一次，由地委书记介绍地委一个月的工作安排、重要工作进展和阶段性成果，再由记者站负责人介绍当月的宣传要求、采写计划、报道线索以及新闻界和群众对地委工作的意见、建议和要求。另一个是“新闻通气会”制度，由地委办主任向记者通报每季度地委、行署的重点工作等内容，并当场答复记者需要了解的事情。新闻“两会”制度设立后，习近平经常从这个渠道了解社情民意并将其作为决策参考。闽东的鲜活新闻，也频频亮相《福建日报》。</p><p>　　到福州工作后，习近平一如既往地重视新闻宣传工作，并通过召开座谈会、沟通会等形式，善待媒体，善用媒体。</p><p>　　“现代领导需要通过新闻媒介同群众建立联系，任何忽视新闻工作的倾向都是要吃亏的。”“新闻界既是我们的益友，又是我们的良师。”1990年6月，习近平与在榕新闻界同志座谈时强调。</p><p>　　半年后，习近平在同记者座谈时再次强调，各级各部门和干部群众要把党报党刊作为自己的良师益友，在阅读、学习中了解全局、掌握政策、提高认识、指导工作。他说：“《福建日报》是我最喜欢读的党报之一，是每天必需的‘早餐’。”</p><p>　　为此，福州市建立了与新闻单位联系的“双月会”制度，规定每逢双月10日前后召开新闻座谈会。</p><p>　　习近平认为，善于运用新闻推动工作，实际上是一种领导水平和现代工作方法的表现。他曾说：“老书记项南说过一句话：‘不会运用报纸广播的领导，是手工业式的领导’，这对我触动很大。”</p><p>　　1992年5月，习近平牵头开展福州市发展战略研究，编制《福州市20年经济社会发展战略设想》（简称为“3820”工程）。他要求在《福州晚报》刊发调查问卷，征求市民建议。半个月时间，就回收28785张答好的问卷、24536条建议。《福州市20年经济社会发展战略设想》历时半年、十易其稿，当年11月在福州市委六届六次全会上审议通过。</p><p>　　早在担任厦门市委常委、副市长期间，习近平在领导编制《1985年—2000年厦门经济社会发展战略》过程中，就曾安排有关方面在《厦门日报》发起一场名为“2000年——我心目中的厦门”的征文活动，吸纳多篇征文中的意见建议。</p><p>　　不仅关心支持新闻宣传工作，习近平还为媒体撰稿，仅在《福建日报》上就刊发30余篇署名文章，包括《摆脱贫困·跋》《缩小数字鸿沟&nbsp;&nbsp;服务经济建设》《研究借鉴晋江经验&nbsp;&nbsp;加快构建三条战略通道》等。</p><p>　　习近平以诚待人、细心体贴的风范，许多新闻工作者都曾亲身体会，至今记忆犹新。</p><p>　　1998年6月17日，时任福建省委副书记习近平率第二批福建援藏干部进藏，同时迎接第一批援藏干部返闽。下了飞机，习近平就率先遣队马不停蹄向林芝地区进发。由于缺氧和行车颠簸，随团采访的福建日报社记者张红和很多同行者开始头昏脑胀。</p><p>　　安顿下来后，张红觉得精神好多了，还谢绝了氧气袋。不料躺下没多久，难以抑制的胸闷、头晕再次袭来，她咬牙挣扎着到服务台求救……不一会儿，服务台的藏族小伙子拎来了一个大氧气袋。第二天，张红才得知，是习近平把自己的氧气袋让给了她。</p><p>　　福建电视台记者赖晗也是随团采访的一员。6月22日，他乘坐的越野吉普车不小心冲进路面大坑，车里的人和设备腾空而起又重重落下，摄像机寻像器撞断了。赖晗担心还能不能拍摄和回单位怎么交代。看到他神色紧张，习近平安慰道：“人没事就好。设备坏了，不是你的原因。你已经拍了很多，之后的不能拍也没关系。”</p><p>　　这样的故事还有不少：他为冒雨工作的福安电视台特约记者郑广萍撑伞；给站在四脚凳上居高拍摄的寿宁县委报道组记者郭晓清扶凳子；摸着福州广播电视台电视发射机房值班室里的被褥，询问在场的值机员施必健等人“暖和不暖和，会不会很潮湿”；在福建日报社原副总编辑张黎洲生病时上门探望……</p><p>　　对中央新闻单位驻闽机构，习近平也十分关心。2000年、2001年的春节前夕，他先后两次到新华社福建分社看望慰问记者，同大家合影留念，并向大家介绍省里的情况，希望多宣传报道福建。在2001年的那次见面会上，他表示，地方政府应该进一步与新华社加强联系，进一步健全、完善加强联系的制度。</p><p>　　善待善用善管新闻媒体，是我们党新闻舆论工作的重要经验，也是新时代领导干部的一项基本功。习近平总书记在党的新闻舆论工作座谈会上强调：“领导干部要增强同媒体打交道的能力，善于运用媒体宣讲政策主张、了解社情民意、发现矛盾问题、引导社会情绪、动员人民群众、推动实际工作。”</p><p>　　党的十八大以来，福建各级党委和宣传思想文化战线深入学习贯彻习近平总书记关于党的新闻舆论工作的重要论述，传承弘扬习近平同志在福建工作期间的重要理念和实践，牢记殷殷嘱托、坚定正确方向，围绕首要任务、深挖理论富矿，坚持守正创新、着力增强“四力”，不断开创新闻舆论工作新局面。</p><p>　　新时代新征程，福建将深入践行习近平文化思想，用好习近平同志在福建工作期间创造的宝贵思想财富、精神财富和实践成果，牢记党的新闻舆论工作的职责使命，顺应数字化、网络化、智能化趋势，加强全媒体传播体系建设，深化主流媒体系统性变革，不断提升思想引领力、精神凝聚力、价值感召力、国际影响力，巩固壮大奋进新时代的主流思想舆论，更好担负起新时代的文化使命。</p><p>　　</p><p>　　（《福建日报》11月29日第一至二版，福建日报采访组：潘抒捷、徐文锦、赵文娟、尤方明、段金柱）</p><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author></author><subtitle><p> ——习近平同志在福建工作期间关于党的新闻舆论工作的探索与实践 </p></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193805</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193805.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193805.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “把握好新闻工作的基点” </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

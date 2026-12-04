@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 一方茶桌，助力世界更好读懂中国 </title>
+		<meta name="author" content='第013版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="261.806656,68.93923975,261.806656,30.926012749999998,261.806656,30.926012749999998,3.803488,30.926012749999998,3.803488,30.926012749999998,3.803488,68.93923975,3.803488,295.73000375,261.806656,295.73000375" shape="polygon" href="content_30193982.html"><Area coords="272.5832,30.926012749999998,396.196512,30.926012749999998,396.196512,201.663379,272.5832,201.663379" shape="polygon" href="content_30193983.html"><Area coords="396.196512,226.14647075000002,396.196512,211.97204800000003,396.196512,211.97204800000003,272.5832,211.97204800000003,272.5832,211.97204800000003,272.5832,226.14647075000002,272.5832,286.7099155,396.196512,286.7099155" shape="polygon" href="content_30193984.html"><Area coords="3.803488,300.240045,198.415212,300.240045,198.415212,571.4869512500001,3.803488,571.4869512500001" shape="polygon" href="content_30193985.html"><Area coords="202.2187,300.240045,396.830428,300.240045,396.830428,571.4869512500001,202.2187,571.4869512500001" shape="polygon" href="content_30193986.html"><Area coords="272.5832,292.50854325,396.196512,292.50854325,396.196512,295.73000375,272.5832,295.73000375" shape="polygon" href="content_30193987.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202612/01/86f2e64a-211b-438e-8c65-d7b9bf6b236c.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第13版：国际
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193982.html"> 一方茶桌，助力世界更好读懂中国 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193983.html"> 一纸混动配额，治不好欧洲车企的“转型焦虑”（环球走笔） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193984.html"> 《中国与亚太经合组织18个成员经济体交流合作成果案例》在广州发布 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193985.html"> 智平方通用智能机器人  规模化上岗，交出中国具身智能“实战答卷” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193986.html">黑龙江鸡西市 “煤城”蝶变启新程</a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193987.html"> 本版责编：邹志鹏  张慧中  褚  君 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年12月01日
+							Tue</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_10.html">10版：政治</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_11.html">11版：文件</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_13.html">13版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_14.html">14版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_15.html">15版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_17.html">17版：教育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_18.html">18版：党建</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/01/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202612/01/node_13.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193983.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　11月27日，中华全国新闻工作者协会（中国记协）在北京举办第200期新闻茶座。</p>
+  <p>　　2008年11月，中国记协创办新闻茶座，为境外记者提供持续、权威的信息服务。历经十八载、举办200期，活动已成为世界读懂中国的重要窗口。</p>
+  <p>　　在新闻茶座里读懂亚太合作</p>
+  <p>　　当天，第200期新闻茶座在北京开讲，主题为“建设亚太共同体&nbsp;&nbsp;促进共同繁荣”。</p>
+  <p>　　日前，亚太经合组织（APEC）第三十三次领导人非正式会议及相关活动在深圳成功举行。21个APEC经济体的领导人和代表齐聚深圳，共同协商合作大计；深圳APEC会议达成《亚太经合组织领导人深圳展望》，成为区域合作新的里程碑；APEC工商领导人峰会创办30年来首次以倡议形式发布成果文件，提出亚太工商界携手共建亚太共同体……近5000名中外记者汇集深圳，记录和传播了这场盛会。</p>
+  <p>　　“如何评价深圳APEC会议对亚太经贸格局的长期影响？”“各经济体在亚太价值链中应如何平衡分工？”“未来在贸易领域中国应从哪些方面发力？”“亚太合作面临哪些新形势？”“区域经济合作机制如何持续推动开放融通、互利共赢？”茶座现场，这些话题被中外记者追问，现场交流热烈坦诚。</p>
+  <p>　　中国人民大学经济学院教授王孝松表示，当前，全球经济格局深刻调整、国际产业分工体系加速重构，亚太区域价值链正从以效率为中心转向效率、安全、韧性和可持续并重的新型分工模式。APEC在重塑亚太区域价值链中发挥的作用日益突出，表现为推动贸易投资自由化便利化、促进区域规则协调、加强区域互联互通、推进数字与绿色化合作及加强供应链韧性建设等。</p>
+  <p>　　王孝松说，中国深化同亚太经济体产业合作，推动高水平制度型开放，积极参与区域经贸规则制定，在亚太区域价值链重塑中实现由重要生产者、参与者向产业链协同推动者和区域经济治理引领者的转变。APEC的核心价值在于通过开放、包容、协商和自愿合作，持续降低区域经济合作的制度性障碍，推动成员经济体形成更加稳定紧密的生产网络。未来，APEC应进一步强化区域产业协同、制度规则协调和供应链公共治理，在保持开放合作的基础上促进产业链多元化和价值链升级。</p>
+  <p>　　中国人民大学国际关系学院副教授梁雪村则从国际关系角度解读深圳APEC会议主要成果。</p>
+  <p>　　摩洛哥通讯社驻京记者奥马尔·埃鲁什告诉记者，他日前刚结束在深圳的报道工作返回北京，新一期新闻茶座的内容很丰富，为一线记者提供了解读深圳APEC会议和亚太合作新形势的学者视角。他希望以后经常参加新闻茶座活动，寻找更多报道资源。</p>
+  <p>　　当前，国际舆论场风云激荡。形势越是复杂，越需要平等对话的渠道；分歧越是凸显，越需要坦诚交流的平台。一方茶桌，正是这样的渠道与平台。</p>
+  <p>　　向世界讲述一个真实、立体、全面的中国</p>
+  <p>　　这里，是读懂中国的权威窗口。</p>
+  <p>　　2008年11月，一间不大的会议室、十几名记者、一名主讲人，从这里起步，中国记协创办新闻茶座品牌活动，为境外记者搭建起一个兼具专业性与开放性的新闻交流与信息传播平台。</p>
+  <p>　　到今天，新闻茶座迎来200期，已累计邀请200多名政府官员、专家学者主讲，以融通中外的表达方式，向世界讲述一个真实、立体、全面的中国。</p>
+  <p>　　中国智造何以链动世界，人工智能如何赋能服贸行业，破解老龄化难题需“投资于人”，中国在全球治理中正从参与者、融入者成为推动者……18年来，从经济发展到科技创新，从民生热点到民族团结，从周边外交到全球治理，新闻茶座始终紧跟时代步伐，热点在哪里，议题就在哪里。</p>
+  <p>　　今年是中国共产党成立105周年。从成立之初只有50多名党员，到如今成为领导14亿多人口大国的世界第一大执政党，世界不禁要问：中国共产党为什么“能”？新闻茶座从中国共产党领导力的文明根基、党的建设理论与实践等层面切入，阐述中国式现代化深厚底蕴。</p>
+  <p>　　“十五五”开局之年，中国经济以什么节奏起步，宏观政策向何处加力？全国两会后，新闻茶座聚焦“解读‘十五五’高质量发展路径”“积极财政政策助力‘十五五’开局”等议题，阐释未来5年中国高质量发展的战略重点与政策导向。</p>
+  <p>　　每逢重要会议召开、重大政策发布等节点，新闻茶座从国内外舆论高频关切出发，把政策要义、事实真相与中方立场传递出去，为广大记者新闻采编提供可靠信源。</p>
+  <p>　　新闻茶座不只在会议室里，也在中国现实生活里。脚步向外，茶座要听，也要到现场去。</p>
+  <p>　　今年2月，“走读中国·走进海南自贸港”新闻茶座举办，中外记者深入一线，从政策解码到实地探访，感受海南自贸港封关运作后的开放活力。</p>
+  <p>　　在海口复兴城互联网信息产业园，与园区跨境电商代表面对面交流，看产业培育；在洋浦国际集装箱码头有限公司，关注港航物流发展“样板间”打造情况；在博鳌乐城国际医疗旅游先行区，了解医疗技术与康养服务融合创新的前沿实践……印尼安塔拉通讯社驻京记者戴思佳感慨：“过去我对海南的印象就是旅游胜地，通过这次活动，我了解到海南正在加快构建现代化产业体系、积极吸引外资，相信将来会发展得更好。”</p>
+  <p>　　7月，新闻茶座被搬进内蒙古通辽治沙一线，让中外记者实地感受这座北方城市从“黄沙”到“绿电”的转型故事。</p>
+  <p>　　在蒙东新能源装备制造基地，观摩巨型风机轮毂，探究生态底色转化为产业动能的具体路径；沿绿意铺展的奈曼旗穿沙公路，采访当地“以路治沙”的治理实践；在现代农牧业科技服务示范农场，看科技融入玉米种植，如何形成可复制的增产方案……“中国持续优化能源结构，不断提高可再生能源占比，构筑‘绿色长城’的治沙模式，为全球荒漠地区生态治理提供范本。”奥马尔·埃鲁什说，世界各国应深化生态合作，加强治理经验交流互鉴。</p>
+  <p>　　为民心相通架起长久之桥</p>
+  <p>　　这里，是沟通世界的对话平台。</p>
+  <p>　　18年来，新闻茶座的“朋友圈”不断壮大。从最初的驻华记者，扩展到驻华使节、全球南方同行，迄今已吸引1万多人次参与。</p>
+  <p>　　“开放”“包容”“坦诚”“放松”……这些词，常被用来形容新闻茶座的现场。</p>
+  <p>　　所谓“茶座”，重在一个氛围。上一盏热茶，留足互动时间，大家坐下来聊聊、碰碰观点，也透着“记者之家”的人文底蕴和“家”的温馨。记者自由提问、深入访谈，获取鲜活翔实的一手信息；嘉宾坦诚回应，传递真实的中国声音。一来一往间，不同视角彼此照见，多元观点相互倾听。误解在沟通中消融，理解在交流中生长，文明互鉴亦由此点滴而成。</p>
+  <p>　　韩国《中央日报》驻京分社首席记者申庚振分享说，两次驻华、前后9年间，他参加新闻茶座30余次，从地区局势到大国关系，翻开采访笔记，记得满满当当。“常言道，记者最懂记者。中国记协在驻华外国记者最需要的时候，帮助大家联系到采访所需的专家、搭建交流平台，为记者的采访工作提供了很大帮助。”他举例说，今年9月中美元首华盛顿会晤前夕，新闻茶座聚焦“高层交往与中美关系”，为其撰写报道提供了新的视角。“最难忘的是2024年秋天深入福建采访中国核电项目，走进‘华龙一号’，《中央日报》用一个整版刊发报道，在韩国读者中引起很大反响。”申庚振表示，期待新闻茶座开设更多议题，权威解读与一线走访相结合，进一步帮助海外读者更准确了解中国。</p>
+  <p>　　印度驻华大使馆教育处一等秘书卫博熙表示，作为一名外交官，他十分关注中国的发展理念、实践和经验，特别是经济、教育领域。在他看来，新闻茶座有助于外方从多元视角观察中国发展道路，也为理解相关政策提供了更多参考。希望这一平台能够持续办下去、发挥更大作用。</p>
+  <p>　　十八载春秋，步履不辍、深耕不息，一路笃行致远。200期，从一方茶桌到世界视野，新闻茶座以交流超越隔阂，以互鉴凝聚共识，让中国被更多人读懂、认同，为民心相通架起长久之桥。</p>
+  <p>　　中国记协书记处书记吴旭表示，站在新的起点，新闻茶座将持续发挥常态化对话交流平台作用，畅通中外沟通渠道，用中国理论阐释中国实践，用中国实践升华中国理论。中国记协将坚守初心、稳步前行，以对话为桥、以真诚相交，面向世界传递心声，持续深化国际交流，与各国媒体同行一道，促进不同文明相知相融。 </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-12-01 00:00:00:0</date><author>本报记者  陈尚文</author><subtitle></subtitle><introtitle><p> 中国记协新闻茶座迎来200期—— </p></introtitle><keyword></keyword><paperarticleid>30193982</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30193982.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202612/01/content_30193982.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 一方茶桌，助力世界更好读懂中国 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3><p> 中国记协新闻茶座迎来200期—— </p></h3>
+						<h1><p> 一方茶桌，助力世界更好读懂中国 </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  陈尚文
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年12月01日</span>&nbsp;第&nbsp;13&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　11月27日，中华全国新闻工作者协会（中国记协）在北京举办第200期新闻茶座。</p><p>　　2008年11月，中国记协创办新闻茶座，为境外记者提供持续、权威的信息服务。历经十八载、举办200期，活动已成为世界读懂中国的重要窗口。</p><p>　　在新闻茶座里读懂亚太合作</p><p>　　当天，第200期新闻茶座在北京开讲，主题为“建设亚太共同体&nbsp;&nbsp;促进共同繁荣”。</p><p>　　日前，亚太经合组织（APEC）第三十三次领导人非正式会议及相关活动在深圳成功举行。21个APEC经济体的领导人和代表齐聚深圳，共同协商合作大计；深圳APEC会议达成《亚太经合组织领导人深圳展望》，成为区域合作新的里程碑；APEC工商领导人峰会创办30年来首次以倡议形式发布成果文件，提出亚太工商界携手共建亚太共同体……近5000名中外记者汇集深圳，记录和传播了这场盛会。</p><p>　　“如何评价深圳APEC会议对亚太经贸格局的长期影响？”“各经济体在亚太价值链中应如何平衡分工？”“未来在贸易领域中国应从哪些方面发力？”“亚太合作面临哪些新形势？”“区域经济合作机制如何持续推动开放融通、互利共赢？”茶座现场，这些话题被中外记者追问，现场交流热烈坦诚。</p><p>　　中国人民大学经济学院教授王孝松表示，当前，全球经济格局深刻调整、国际产业分工体系加速重构，亚太区域价值链正从以效率为中心转向效率、安全、韧性和可持续并重的新型分工模式。APEC在重塑亚太区域价值链中发挥的作用日益突出，表现为推动贸易投资自由化便利化、促进区域规则协调、加强区域互联互通、推进数字与绿色化合作及加强供应链韧性建设等。</p><p>　　王孝松说，中国深化同亚太经济体产业合作，推动高水平制度型开放，积极参与区域经贸规则制定，在亚太区域价值链重塑中实现由重要生产者、参与者向产业链协同推动者和区域经济治理引领者的转变。APEC的核心价值在于通过开放、包容、协商和自愿合作，持续降低区域经济合作的制度性障碍，推动成员经济体形成更加稳定紧密的生产网络。未来，APEC应进一步强化区域产业协同、制度规则协调和供应链公共治理，在保持开放合作的基础上促进产业链多元化和价值链升级。</p><p>　　中国人民大学国际关系学院副教授梁雪村则从国际关系角度解读深圳APEC会议主要成果。</p><p>　　摩洛哥通讯社驻京记者奥马尔·埃鲁什告诉记者，他日前刚结束在深圳的报道工作返回北京，新一期新闻茶座的内容很丰富，为一线记者提供了解读深圳APEC会议和亚太合作新形势的学者视角。他希望以后经常参加新闻茶座活动，寻找更多报道资源。</p><p>　　当前，国际舆论场风云激荡。形势越是复杂，越需要平等对话的渠道；分歧越是凸显，越需要坦诚交流的平台。一方茶桌，正是这样的渠道与平台。</p><p>　　向世界讲述一个真实、立体、全面的中国</p><p>　　这里，是读懂中国的权威窗口。</p><p>　　2008年11月，一间不大的会议室、十几名记者、一名主讲人，从这里起步，中国记协创办新闻茶座品牌活动，为境外记者搭建起一个兼具专业性与开放性的新闻交流与信息传播平台。</p><p>　　到今天，新闻茶座迎来200期，已累计邀请200多名政府官员、专家学者主讲，以融通中外的表达方式，向世界讲述一个真实、立体、全面的中国。</p><p>　　中国智造何以链动世界，人工智能如何赋能服贸行业，破解老龄化难题需“投资于人”，中国在全球治理中正从参与者、融入者成为推动者……18年来，从经济发展到科技创新，从民生热点到民族团结，从周边外交到全球治理，新闻茶座始终紧跟时代步伐，热点在哪里，议题就在哪里。</p><p>　　今年是中国共产党成立105周年。从成立之初只有50多名党员，到如今成为领导14亿多人口大国的世界第一大执政党，世界不禁要问：中国共产党为什么“能”？新闻茶座从中国共产党领导力的文明根基、党的建设理论与实践等层面切入，阐述中国式现代化深厚底蕴。</p><p>　　“十五五”开局之年，中国经济以什么节奏起步，宏观政策向何处加力？全国两会后，新闻茶座聚焦“解读‘十五五’高质量发展路径”“积极财政政策助力‘十五五’开局”等议题，阐释未来5年中国高质量发展的战略重点与政策导向。</p><p>　　每逢重要会议召开、重大政策发布等节点，新闻茶座从国内外舆论高频关切出发，把政策要义、事实真相与中方立场传递出去，为广大记者新闻采编提供可靠信源。</p><p>　　新闻茶座不只在会议室里，也在中国现实生活里。脚步向外，茶座要听，也要到现场去。</p><p>　　今年2月，“走读中国·走进海南自贸港”新闻茶座举办，中外记者深入一线，从政策解码到实地探访，感受海南自贸港封关运作后的开放活力。</p><p>　　在海口复兴城互联网信息产业园，与园区跨境电商代表面对面交流，看产业培育；在洋浦国际集装箱码头有限公司，关注港航物流发展“样板间”打造情况；在博鳌乐城国际医疗旅游先行区，了解医疗技术与康养服务融合创新的前沿实践……印尼安塔拉通讯社驻京记者戴思佳感慨：“过去我对海南的印象就是旅游胜地，通过这次活动，我了解到海南正在加快构建现代化产业体系、积极吸引外资，相信将来会发展得更好。”</p><p>　　7月，新闻茶座被搬进内蒙古通辽治沙一线，让中外记者实地感受这座北方城市从“黄沙”到“绿电”的转型故事。</p><p>　　在蒙东新能源装备制造基地，观摩巨型风机轮毂，探究生态底色转化为产业动能的具体路径；沿绿意铺展的奈曼旗穿沙公路，采访当地“以路治沙”的治理实践；在现代农牧业科技服务示范农场，看科技融入玉米种植，如何形成可复制的增产方案……“中国持续优化能源结构，不断提高可再生能源占比，构筑‘绿色长城’的治沙模式，为全球荒漠地区生态治理提供范本。”奥马尔·埃鲁什说，世界各国应深化生态合作，加强治理经验交流互鉴。</p><p>　　为民心相通架起长久之桥</p><p>　　这里，是沟通世界的对话平台。</p><p>　　18年来，新闻茶座的“朋友圈”不断壮大。从最初的驻华记者，扩展到驻华使节、全球南方同行，迄今已吸引1万多人次参与。</p><p>　　“开放”“包容”“坦诚”“放松”……这些词，常被用来形容新闻茶座的现场。</p><p>　　所谓“茶座”，重在一个氛围。上一盏热茶，留足互动时间，大家坐下来聊聊、碰碰观点，也透着“记者之家”的人文底蕴和“家”的温馨。记者自由提问、深入访谈，获取鲜活翔实的一手信息；嘉宾坦诚回应，传递真实的中国声音。一来一往间，不同视角彼此照见，多元观点相互倾听。误解在沟通中消融，理解在交流中生长，文明互鉴亦由此点滴而成。</p><p>　　韩国《中央日报》驻京分社首席记者申庚振分享说，两次驻华、前后9年间，他参加新闻茶座30余次，从地区局势到大国关系，翻开采访笔记，记得满满当当。“常言道，记者最懂记者。中国记协在驻华外国记者最需要的时候，帮助大家联系到采访所需的专家、搭建交流平台，为记者的采访工作提供了很大帮助。”他举例说，今年9月中美元首华盛顿会晤前夕，新闻茶座聚焦“高层交往与中美关系”，为其撰写报道提供了新的视角。“最难忘的是2024年秋天深入福建采访中国核电项目，走进‘华龙一号’，《中央日报》用一个整版刊发报道，在韩国读者中引起很大反响。”申庚振表示，期待新闻茶座开设更多议题，权威解读与一线走访相结合，进一步帮助海外读者更准确了解中国。</p><p>　　印度驻华大使馆教育处一等秘书卫博熙表示，作为一名外交官，他十分关注中国的发展理念、实践和经验，特别是经济、教育领域。在他看来，新闻茶座有助于外方从多元视角观察中国发展道路，也为理解相关政策提供了更多参考。希望这一平台能够持续办下去、发挥更大作用。</p><p>　　十八载春秋，步履不辍、深耕不息，一路笃行致远。200期，从一方茶桌到世界视野，新闻茶座以交流超越隔阂，以互鉴凝聚共识，让中国被更多人读懂、认同，为民心相通架起长久之桥。</p><p>　　中国记协书记处书记吴旭表示，站在新的起点，新闻茶座将持续发挥常态化对话交流平台作用，畅通中外沟通渠道，用中国理论阐释中国实践，用中国实践升华中国理论。中国记协将坚守初心、稳步前行，以对话为桥、以真诚相交，面向世界传递心声，持续深化国际交流，与各国媒体同行一道，促进不同文明相知相融。 </p><!--/enpcontent--><!--enpproperty <date>2026-12-01 00:00:00:0</date><author>本报记者  陈尚文</author><subtitle></subtitle><introtitle><p> 中国记协新闻茶座迎来200期—— </p></introtitle><keyword></keyword><paperarticleid>30193982</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202612/01/content_30193982.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202612/01/content_30193982.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 一方茶桌，助力世界更好读懂中国 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

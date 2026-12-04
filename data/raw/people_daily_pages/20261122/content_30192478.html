@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 看，这些生活深处的执笔人（文化中国行·人文观察） </title>
+		<meta name="author" content='第005版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="2.4895,26.5676565,316.16632,26.5676565,316.16632,571.2046205,2.4895,571.2046205" shape="polygon" href="content_30192478.html"><Area coords="318.65582,30.99559925,396.452652,30.99559925,396.452652,485.80858175000003,318.65582,485.80858175000003" shape="polygon" href="content_30192479.html"><Area coords="318.65582,496.562157,392.718404,496.562157,392.718404,506.05060575000005,318.65582,506.05060575000005" shape="polygon" href="content_30192480.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/22/804b8d1c-4950-4cb1-803c-c0653a492097.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第05版：人文
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30192478.html"> 看，这些生活深处的执笔人（文化中国行·人文观察） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192479.html"> 这个道理，我记了一辈子（人文茶座·文艺大家谈） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30192480.html"> 本版责编：李卓尔 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月22日
+							Sun</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_05.html">05版：人文</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_06.html">06版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_07.html">07版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/22/node_08.html">08版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/22/node_05.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30192479.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　“文艺创作方法有一百条、一千条，但最根本、最关键、最牢靠的办法是扎根人民、扎根生活。”</p>
+  <p>　　“十五五”规划纲要提出“繁荣互联网条件下新大众文艺”。新时代蓬勃兴起的新大众文艺，是扎根生活沃土、呼应时代脉搏的文艺新形态。</p>
+  <p>　　如今，越来越多普通人由“被书写”转为“书写者”，把灶台边的烟火、街巷里的吆喝、田垄上的四季写成带着体温的文字。本期人文版，邀请四位新大众文艺创作者，听他们谈：生活在哪里，文艺就在哪里。</p>
+  <p>　　——编&nbsp;&nbsp;者&nbsp;&nbsp;</p>
+  <p>　　</p>
+  <p>　　不弯腰，“货”不会自己跑出来</p>
+  <p>　　姜淑梅</p>
+  <p>　　我叫姜淑梅，1937年出生在山东省巨野县百时屯。小时候赶上战乱，我没机会念书。1960年来东北，在今天的黑龙江绥化安达市落脚。我在砖厂做了20年临时工，还养过奶牛，和老伴一起把6个孩子养大。</p>
+  <p>　　1996年秋天，老伴出车祸走了，我睡不着觉，瘦得不像样。大女儿劝我：“娘，学认字吧！”我60岁开始认字，有时间就学点。牌匾上的字，广告单的字，我逮着谁就问谁。我还编顺口溜、编歌词，让外孙女给我写下来，我指着认，这样认字最快。认的字多了，我能给小孩子念故事书。</p>
+  <p>　　75岁那年，我想让大女儿把我讲的故事写出来，她说：“你自己写呗。”我当时生气了，说：“我要是会写还用你？”她反复开导我，说我有一肚子故事，咋给她讲的咋写出来就行，不会写的字她给填上。</p>
+  <p>　　我先写自己的故事，写自己经历的饥荒，没想到发表了，2013年还出版了第一本书《乱时候，穷时候》。北京有个读者见面会，来了很多人，多大年纪的都有。他们都说喜欢我的书，没有废话，实实在在，能让他们看见祖辈的苦难和坚韧。有个女孩子举手提问，她拿起话筒边哭边说，我一句话都没听清。我告诉她：“看我的书不要难过了，不要流泪，事都过去了。要是不经历这些苦难，我也写不出这本书。”</p>
+  <p>　　自己的故事写完了，我开始“上货”，女儿给我买了录音笔，回家以后可以反复听。我们五次回老家搜集素材，找人“拉呱”，讲故事的人和我年纪差不多，有的比我还年长。我要是不去“上货”，那些稀罕故事没人知道。绥化的街坊邻居、小区门卫、村屯的老百姓、火车上遇到的陌生人也给我讲了很多好故事。有的是他们的亲身经历，有的是家族传说，还有他们听来的传奇故事。那些真实发生的故事，我原原本本地写，写完了还让讲故事的人看看，有没有写错的地方，有错就改；老家和东北的民间传说感觉像聊斋故事，我写的时候会添加自己的想象。</p>
+  <p>　　2015年我加入中国作家协会，可我从不把“作家”头衔挂心上，我就是个喜欢听故事、写故事的老太太。我知道，好故事闷在书房写不出来，都藏在炕头、车厢、街头闲聊里。你不弯腰，“货”不会自己跑出来，你端着架子，故事就烂在土里。</p>
+  <p>　　我快80岁的时候，女儿又让我学画画，说我有剪纸的功底能学成。老年大学觉得我年纪大不收我，女儿给我请回来的“老师”是画家们的画册，她买回很多，我自己琢磨。她让我画石磨、纺车这些老物件，可这些物件离不开人，我开始画人物。画笔越来越听话，我开始画我的亲身经历，画我写的故事，画山东民俗、东北民俗。</p>
+  <p>　　我已经写了60多万字，出版6本书，画出300多幅画。现在正打磨新的民间故事集，还要配上我的手绘插图。《乱时候，穷时候》今年再版，里面有30多幅插图，很快就要面世。只要眼睛看得见，手里握得住笔，我就会一直写、一直画，记录生我养我的大地变迁和大地上的传奇往事。</p>
+  <p>　　（作者为中国作家协会会员，本报记者方圆采访整理）</p>
+  <p>　　</p>
+  <p>　　小小馄饨店，大大人世间</p>
+  <p>　　常玫瑰</p>
+  <p>　　女儿两岁时，我把她变成了留守儿童，和爱人一起怀揣着借来的2000元，去东北开启了漂泊异乡的生活。在走街串巷卖货的日子里，唯一慰藉我的就是阅读。我捡过地上的报纸，追过收破烂的人，用车上的货换来过几本破旧的书。在寒风袭骨的日子里，因为有阅读的相伴，我从没有放弃对生命生活的热爱。</p>
+  <p>　　一本高尔基的《童年》，我反反复复地翻，想女儿时难过，不想女儿时也难过。就在女儿六年级那年，当她哭着对我说：“妈，我不羡慕别的同学吃好的、穿好的，我只羡慕他们有爸妈相伴的日子。”于是，我和爱人放弃了在东北的一切，回到家乡江苏泰州，从此在女儿的学校门口，开了一间茅山馄饨店。</p>
+  <p>　　馄饨店不大，但每天人来人往。有人说，馄饨店的生活枯燥无味，但不同的顾客会带来不同的故事。</p>
+  <p>　　小小的馄饨店里，我看到的是大大的人世间。我观察他们的一言一行，我俯身书写他们的故事。我每天被顾客的故事感动着，也丰盈着。我提笔书写的是他们的故事，我俯身落笔的也是我的人生故事。</p>
+  <p>　　留下美好，记录美好，我把这些感动或打动我的美好，变成我笔下的文字，去传播，去唤醒更多人的美好。一朵云推动一朵云，一个故事唤醒一个故事，这人间美好便越发丰盈了我的馄饨店。</p>
+  <p>　　老袁和老钱是老两口，他们相恋在同一个厂里。这一爱，就从乌丝走到了白发。老袁发福了，老钱瘦弱了；老袁失明了，老钱成了他出行的拐杖。他们手拉手进来，手拉手出去，我便用笔书写他们相依相伴中最美的相守。</p>
+  <p>　　环卫工老李挺能吃，可他从不舍得点大份馄饨。为了填饱肚子，他一碗馄饨能添上三次馄饨汤。他说，一个月挣2000多元，唯一的儿子还没成家，自己不省，哪攒得下钱来。老李时常高兴地说，每天光从垃圾堆里捡的宝，换成钱，就够他生活了。在老李身上，我看到了曾经在东北讨生活的我。我把这故事写下来，只为让更多的人来关心这些在风中讨生活的人。</p>
+  <p>　　小店地处中国医药城，我的顾客中有很多高科技人才，他们衣着朴素，他们的言行不简单。有一次，一位留美博士连着来吃了二十几天的小馄饨。他说，终于吃到了家乡的味道。后来，我跟他聊天，他有一句话让我特别难忘。他说：“在外漂泊久了，我只想要回到我的祖国。”</p>
+  <p>　　2024年，我成为泰州高新区全民阅读推广大使，我把更多的顾客发展成读者、文学爱好者、文字书写者，我们建起了一个又一个阅读群。从此后，我不再是一个人阅读，我是和一群人一起阅读。我们在书香泰州的氛围里，我们在全民阅读的氛围里，不断发出自己的芬芳，也不断在追逐别人的芬芳。</p>
+  <p>　　馄饨店很小，世界很大。馄饨店里的故事听不完，也写不完。</p>
+  <p>　　故事在身边，文字到远方，在时间无涯的日子里，我和更多的我们吹着四季的风，努力踏实地行走在全民阅读的道路上，共同感受文字带给我们的美好生活！往后，我继续在我的馄饨店里，扎着我生活的根，舒展着我文学的梦。</p>
+  <p>　　（作者为江苏省作家协会会员）</p>
+  <p>　　</p>
+  <p>　　这些字，都是一步步走出来的</p>
+  <p>　　张树民</p>
+  <p>　　我的文学，是从一张报纸开始的。</p>
+  <p>　　1971年我读高一，一天，同桌把我拽到僻静处，从怀里掏出一张《承德群众报》，指着副刊说：咱们也投稿吧。</p>
+  <p>　　我们订了“约法三章”：一保密，怕同学耻笑；二联名，每首诗署两个人的名字；三分工，他做信封，我跑邮电局。3分钱一个的信封买不起，就满街拾废旧牛皮纸，回家用剪刀剪、用手折，右上角写上“稿件”二字。那些诗，多半是在大杨树下的青石板上，趁饭后午休写成的。抗旱写《小水稍》，“七一”写《党旗颂》——那时讲“赶趟儿”，什么时令写什么。</p>
+  <p>　　那年“八一”，报社来信了。短诗《补军装》登了出来：“夜深人声静，一盏油灯亮。大娘戴花镜，缝补绿军装。针针心相连，线线情谊长。”</p>
+  <p>　　村里住着一支解放军汽车训练队，战士白天出去练车，房东的大娘大嫂就趁空儿蹲在村口老井、老槐树下，洗那些带着油污的军衣。是我们上下学天天路过看见的，看见了，记下了，写出来了，最后发表了。</p>
+  <p>　　1984年，我在双山子中学任教。我写报告文学《拓荒牛》，写的是我的老师高思斌。我上小学二年级时他挑合唱队员，我把脖子梗得老高，他摸着我的“梳子背儿”头轻声说：好，好，我看见了。</p>
+  <p>　　再往后工作几经转岗，青龙的山山水水我几乎走遍。在教育局做通讯报道时，我写过一所叫“山羊犄角”的深山小学：公办教师派不进去，一位女老师以两年为期上山，一守7年，孩子也在山上长到了5岁。她返城那天，孩子们送到村口。全文三百来字，其中有这样两句：“山羊村的山羊犄角挑着鸡鸣、晓月、疏星”“依旧挑着云螺、挑着古槐树宏阔的上课钟声”。</p>
+  <p>　　1999年，县里筹建花厂峪抗日战争纪念馆，我被派到靴脚沟村采访。那是当年凌青绥联合县的所在地，我在山沟里听老人们一段一段地讲，攒下满本子的史料。后来有了电影文学剧本《红兜肚》，再后来拍成电影《祖山魂》。这些字，都是脚底板一步步走出来的。</p>
+  <p>　　回想我的写作时光，50多年，我没写出什么像样的作品，“作家”不成，“杂家”有余。后半程多是在编志：教育志、军事志、镇村志、校志。志书不署名，也不动人，可一个县的家底，就靠这些不署名的字托着。</p>
+  <p>　　记得儿时我在月光下的玉米地里蹲着看蚯蚓。它白天在土里打洞，吃土，饮泉；夜深人静，把头钻出地面吐土，把板结的土松了，给庄稼当肥料。荀子说“蚓无爪牙之利，筋骨之强，上食埃土，下饮黄泉，用心一也”。我这辈子，大抵就是学着做一条“土龙”——居于土，食于土，馈于土。</p>
+  <p>　　（作者为河北秦皇岛青龙满族自治县本土文学创作者）</p>
+  <p>　　</p>
+  <p>　　讲着讲着，便化干戈为玉帛</p>
+  <p>　　杜志榜</p>
+  <p>　　我叫杜志榜，1950年生在四川平昌，参军退伍后，把家安在了重庆市南岸区广阳镇。广阳历史厚重，先民在这里渔耕劳作，留下金紫山大佛寺摩崖造像、穿山古堰、干溪沟新石器遗址等文物。千百年来，很多民间故事就在乡民之间口耳相传，滋养着一代又一代人。</p>
+  <p>　　我搜集这些故事，源于一份惋惜。</p>
+  <p>　　这些年，村里会讲故事的老人一个个走了。他们肚子里的东西没有文字，全凭一张嘴传。人一走，故事也就跟着走了。我那时在镇上做文化工作，觉得记录这些故事责无旁贷，便背上录音机、揣好手稿本，往田间地头跑、往农户屋里钻，寻访乡间老者，把故事一句一句记下来。</p>
+  <p>　　老人们多半不觉得自己在讲故事，随口一提就是：某块地为啥叫这个名，某年长江涨水渔船上出了什么事，某家兄弟没分心、某家儿媳孝顺。这些话落到纸上，就是最鲜活的素材。</p>
+  <p>　　原始素材多半零散粗糙。我整理时先把乡土味保住，再理顺情节、打磨语言，让它朗朗上口，老百姓愿意听、听得懂。</p>
+  <p>　　日积月累，我灌录了磁带200余盒，收集整理民间故事4800余则、歌谣800余首、谚语2000余条。经过多年的努力，2014年，广阳镇民间故事被列入第四批国家级非物质文化遗产代表性项目名录，我也被评为国家级非遗代表性传承人。</p>
+  <p>　　在和乡亲们聊天时我发现，不少邻里矛盾等问题靠生硬说教难以解决，但把法律法规、惠民政策、文明新风融入传统故事，就容易被乡亲们接受。</p>
+  <p>　　记得有一次，广阳镇机关的退休老同志蒋顺才和老伴拌了嘴，儿女说父亲不体贴母亲，蒋顺才却觉得儿女不懂感恩。一家人各说各的理，谁也不肯先服软。</p>
+  <p>　　我去配合调解，没有急着评谁是谁非，把《左传·隐公元年》里“黄泉认母”的旧事讲了一遍。一桩2000多年前的悔事，落到一家人耳朵里，就成了各自的一面镜子。那天的结，也就这么解开了：父子、父女冰释前嫌，一家人重归和睦。</p>
+  <p>　　还有大佛村的周家两兄弟，分家时为一片林地摊多摊少，闹得见面不说话。我便讲了安徽桐城“六尺巷”的故事。两兄弟听完，都为争那点林地感到羞愧，末了握手言和。</p>
+  <p>　　在乡间，故事往往就有这样的作用，讲着讲着，便化干戈为玉帛。</p>
+  <p>　　文化传承从来不是一个人的事——得有人讲，得有人听，更得有人接着往下讲。几十年跑下来，我留心发掘会讲故事的本土人才，带出了一批市、区级民间故事传承人。牵头的广阳故事大王宣讲团，深入田间、广场进行流动宣讲，将党和国家的方针、政策、理论等及时向群众宣传普及。</p>
+  <p>　　如今，我年近杖朝，还愿意一趟趟走村入户。因为故事不在我肚子里，在乡亲们的嘴里，你不坐到他们的院坝里、火塘边去听，它一辈子也不会自己跑出来。长江水日夜向东，岸上的故事不能断。我就做那个接着往下讲的人。</p>
+  <p>　　（作者为广阳镇民间故事国家级代表性传承人）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-22 00:00:00:0</date><author></author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192478</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/22/content_30192478.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/22/content_30192478.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 看，这些生活深处的执笔人（文化中国行·人文观察） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 看，这些生活深处的执笔人（文化中国行·人文观察） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月22日</span>&nbsp;第&nbsp;05&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/22/8ff86ebc-9309-431e-9a92-38918f80b9dc.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　姜淑梅。</p><p>　　受访者供图</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/22/aaf2fb79-f47d-41b3-ae98-87f09f1fd8c8.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　常玫瑰。</p><p>　　受访者供图</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/22/f7e44a42-8125-4084-af9f-2e28af8c7a24.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　张树民。</p><p>　　受访者供图</p>"></p><p class="not-indent patt" style="max-width:100%;"><img src="../../../pic/202611/22/f845c27b-7816-4077-962b-97904359acdc.jpg" style="max-width: 100%;" class="picture-illustrating not-indent patt" data-toggle="tooltip" placement="bottom" trigger="hover focus" html="true" data-original-title="<p>　　杜志榜。</p><p>　　受访者供图</p>"></p><p>　　“文艺创作方法有一百条、一千条，但最根本、最关键、最牢靠的办法是扎根人民、扎根生活。”</p><p>　　“十五五”规划纲要提出“繁荣互联网条件下新大众文艺”。新时代蓬勃兴起的新大众文艺，是扎根生活沃土、呼应时代脉搏的文艺新形态。</p><p>　　如今，越来越多普通人由“被书写”转为“书写者”，把灶台边的烟火、街巷里的吆喝、田垄上的四季写成带着体温的文字。本期人文版，邀请四位新大众文艺创作者，听他们谈：生活在哪里，文艺就在哪里。</p><p>　　——编&nbsp;&nbsp;者&nbsp;&nbsp;</p><p>　　</p><p>　　不弯腰，“货”不会自己跑出来</p><p>　　姜淑梅</p><p>　　我叫姜淑梅，1937年出生在山东省巨野县百时屯。小时候赶上战乱，我没机会念书。1960年来东北，在今天的黑龙江绥化安达市落脚。我在砖厂做了20年临时工，还养过奶牛，和老伴一起把6个孩子养大。</p><p>　　1996年秋天，老伴出车祸走了，我睡不着觉，瘦得不像样。大女儿劝我：“娘，学认字吧！”我60岁开始认字，有时间就学点。牌匾上的字，广告单的字，我逮着谁就问谁。我还编顺口溜、编歌词，让外孙女给我写下来，我指着认，这样认字最快。认的字多了，我能给小孩子念故事书。</p><p>　　75岁那年，我想让大女儿把我讲的故事写出来，她说：“你自己写呗。”我当时生气了，说：“我要是会写还用你？”她反复开导我，说我有一肚子故事，咋给她讲的咋写出来就行，不会写的字她给填上。</p><p>　　我先写自己的故事，写自己经历的饥荒，没想到发表了，2013年还出版了第一本书《乱时候，穷时候》。北京有个读者见面会，来了很多人，多大年纪的都有。他们都说喜欢我的书，没有废话，实实在在，能让他们看见祖辈的苦难和坚韧。有个女孩子举手提问，她拿起话筒边哭边说，我一句话都没听清。我告诉她：“看我的书不要难过了，不要流泪，事都过去了。要是不经历这些苦难，我也写不出这本书。”</p><p>　　自己的故事写完了，我开始“上货”，女儿给我买了录音笔，回家以后可以反复听。我们五次回老家搜集素材，找人“拉呱”，讲故事的人和我年纪差不多，有的比我还年长。我要是不去“上货”，那些稀罕故事没人知道。绥化的街坊邻居、小区门卫、村屯的老百姓、火车上遇到的陌生人也给我讲了很多好故事。有的是他们的亲身经历，有的是家族传说，还有他们听来的传奇故事。那些真实发生的故事，我原原本本地写，写完了还让讲故事的人看看，有没有写错的地方，有错就改；老家和东北的民间传说感觉像聊斋故事，我写的时候会添加自己的想象。</p><p>　　2015年我加入中国作家协会，可我从不把“作家”头衔挂心上，我就是个喜欢听故事、写故事的老太太。我知道，好故事闷在书房写不出来，都藏在炕头、车厢、街头闲聊里。你不弯腰，“货”不会自己跑出来，你端着架子，故事就烂在土里。</p><p>　　我快80岁的时候，女儿又让我学画画，说我有剪纸的功底能学成。老年大学觉得我年纪大不收我，女儿给我请回来的“老师”是画家们的画册，她买回很多，我自己琢磨。她让我画石磨、纺车这些老物件，可这些物件离不开人，我开始画人物。画笔越来越听话，我开始画我的亲身经历，画我写的故事，画山东民俗、东北民俗。</p><p>　　我已经写了60多万字，出版6本书，画出300多幅画。现在正打磨新的民间故事集，还要配上我的手绘插图。《乱时候，穷时候》今年再版，里面有30多幅插图，很快就要面世。只要眼睛看得见，手里握得住笔，我就会一直写、一直画，记录生我养我的大地变迁和大地上的传奇往事。</p><p>　　（作者为中国作家协会会员，本报记者方圆采访整理）</p><p>　　</p><p>　　小小馄饨店，大大人世间</p><p>　　常玫瑰</p><p>　　女儿两岁时，我把她变成了留守儿童，和爱人一起怀揣着借来的2000元，去东北开启了漂泊异乡的生活。在走街串巷卖货的日子里，唯一慰藉我的就是阅读。我捡过地上的报纸，追过收破烂的人，用车上的货换来过几本破旧的书。在寒风袭骨的日子里，因为有阅读的相伴，我从没有放弃对生命生活的热爱。</p><p>　　一本高尔基的《童年》，我反反复复地翻，想女儿时难过，不想女儿时也难过。就在女儿六年级那年，当她哭着对我说：“妈，我不羡慕别的同学吃好的、穿好的，我只羡慕他们有爸妈相伴的日子。”于是，我和爱人放弃了在东北的一切，回到家乡江苏泰州，从此在女儿的学校门口，开了一间茅山馄饨店。</p><p>　　馄饨店不大，但每天人来人往。有人说，馄饨店的生活枯燥无味，但不同的顾客会带来不同的故事。</p><p>　　小小的馄饨店里，我看到的是大大的人世间。我观察他们的一言一行，我俯身书写他们的故事。我每天被顾客的故事感动着，也丰盈着。我提笔书写的是他们的故事，我俯身落笔的也是我的人生故事。</p><p>　　留下美好，记录美好，我把这些感动或打动我的美好，变成我笔下的文字，去传播，去唤醒更多人的美好。一朵云推动一朵云，一个故事唤醒一个故事，这人间美好便越发丰盈了我的馄饨店。</p><p>　　老袁和老钱是老两口，他们相恋在同一个厂里。这一爱，就从乌丝走到了白发。老袁发福了，老钱瘦弱了；老袁失明了，老钱成了他出行的拐杖。他们手拉手进来，手拉手出去，我便用笔书写他们相依相伴中最美的相守。</p><p>　　环卫工老李挺能吃，可他从不舍得点大份馄饨。为了填饱肚子，他一碗馄饨能添上三次馄饨汤。他说，一个月挣2000多元，唯一的儿子还没成家，自己不省，哪攒得下钱来。老李时常高兴地说，每天光从垃圾堆里捡的宝，换成钱，就够他生活了。在老李身上，我看到了曾经在东北讨生活的我。我把这故事写下来，只为让更多的人来关心这些在风中讨生活的人。</p><p>　　小店地处中国医药城，我的顾客中有很多高科技人才，他们衣着朴素，他们的言行不简单。有一次，一位留美博士连着来吃了二十几天的小馄饨。他说，终于吃到了家乡的味道。后来，我跟他聊天，他有一句话让我特别难忘。他说：“在外漂泊久了，我只想要回到我的祖国。”</p><p>　　2024年，我成为泰州高新区全民阅读推广大使，我把更多的顾客发展成读者、文学爱好者、文字书写者，我们建起了一个又一个阅读群。从此后，我不再是一个人阅读，我是和一群人一起阅读。我们在书香泰州的氛围里，我们在全民阅读的氛围里，不断发出自己的芬芳，也不断在追逐别人的芬芳。</p><p>　　馄饨店很小，世界很大。馄饨店里的故事听不完，也写不完。</p><p>　　故事在身边，文字到远方，在时间无涯的日子里，我和更多的我们吹着四季的风，努力踏实地行走在全民阅读的道路上，共同感受文字带给我们的美好生活！往后，我继续在我的馄饨店里，扎着我生活的根，舒展着我文学的梦。</p><p>　　（作者为江苏省作家协会会员）</p><p>　　</p><p>　　这些字，都是一步步走出来的</p><p>　　张树民</p><p>　　我的文学，是从一张报纸开始的。</p><p>　　1971年我读高一，一天，同桌把我拽到僻静处，从怀里掏出一张《承德群众报》，指着副刊说：咱们也投稿吧。</p><p>　　我们订了“约法三章”：一保密，怕同学耻笑；二联名，每首诗署两个人的名字；三分工，他做信封，我跑邮电局。3分钱一个的信封买不起，就满街拾废旧牛皮纸，回家用剪刀剪、用手折，右上角写上“稿件”二字。那些诗，多半是在大杨树下的青石板上，趁饭后午休写成的。抗旱写《小水稍》，“七一”写《党旗颂》——那时讲“赶趟儿”，什么时令写什么。</p><p>　　那年“八一”，报社来信了。短诗《补军装》登了出来：“夜深人声静，一盏油灯亮。大娘戴花镜，缝补绿军装。针针心相连，线线情谊长。”</p><p>　　村里住着一支解放军汽车训练队，战士白天出去练车，房东的大娘大嫂就趁空儿蹲在村口老井、老槐树下，洗那些带着油污的军衣。是我们上下学天天路过看见的，看见了，记下了，写出来了，最后发表了。</p><p>　　1984年，我在双山子中学任教。我写报告文学《拓荒牛》，写的是我的老师高思斌。我上小学二年级时他挑合唱队员，我把脖子梗得老高，他摸着我的“梳子背儿”头轻声说：好，好，我看见了。</p><p>　　再往后工作几经转岗，青龙的山山水水我几乎走遍。在教育局做通讯报道时，我写过一所叫“山羊犄角”的深山小学：公办教师派不进去，一位女老师以两年为期上山，一守7年，孩子也在山上长到了5岁。她返城那天，孩子们送到村口。全文三百来字，其中有这样两句：“山羊村的山羊犄角挑着鸡鸣、晓月、疏星”“依旧挑着云螺、挑着古槐树宏阔的上课钟声”。</p><p>　　1999年，县里筹建花厂峪抗日战争纪念馆，我被派到靴脚沟村采访。那是当年凌青绥联合县的所在地，我在山沟里听老人们一段一段地讲，攒下满本子的史料。后来有了电影文学剧本《红兜肚》，再后来拍成电影《祖山魂》。这些字，都是脚底板一步步走出来的。</p><p>　　回想我的写作时光，50多年，我没写出什么像样的作品，“作家”不成，“杂家”有余。后半程多是在编志：教育志、军事志、镇村志、校志。志书不署名，也不动人，可一个县的家底，就靠这些不署名的字托着。</p><p>　　记得儿时我在月光下的玉米地里蹲着看蚯蚓。它白天在土里打洞，吃土，饮泉；夜深人静，把头钻出地面吐土，把板结的土松了，给庄稼当肥料。荀子说“蚓无爪牙之利，筋骨之强，上食埃土，下饮黄泉，用心一也”。我这辈子，大抵就是学着做一条“土龙”——居于土，食于土，馈于土。</p><p>　　（作者为河北秦皇岛青龙满族自治县本土文学创作者）</p><p>　　</p><p>　　讲着讲着，便化干戈为玉帛</p><p>　　杜志榜</p><p>　　我叫杜志榜，1950年生在四川平昌，参军退伍后，把家安在了重庆市南岸区广阳镇。广阳历史厚重，先民在这里渔耕劳作，留下金紫山大佛寺摩崖造像、穿山古堰、干溪沟新石器遗址等文物。千百年来，很多民间故事就在乡民之间口耳相传，滋养着一代又一代人。</p><p>　　我搜集这些故事，源于一份惋惜。</p><p>　　这些年，村里会讲故事的老人一个个走了。他们肚子里的东西没有文字，全凭一张嘴传。人一走，故事也就跟着走了。我那时在镇上做文化工作，觉得记录这些故事责无旁贷，便背上录音机、揣好手稿本，往田间地头跑、往农户屋里钻，寻访乡间老者，把故事一句一句记下来。</p><p>　　老人们多半不觉得自己在讲故事，随口一提就是：某块地为啥叫这个名，某年长江涨水渔船上出了什么事，某家兄弟没分心、某家儿媳孝顺。这些话落到纸上，就是最鲜活的素材。</p><p>　　原始素材多半零散粗糙。我整理时先把乡土味保住，再理顺情节、打磨语言，让它朗朗上口，老百姓愿意听、听得懂。</p><p>　　日积月累，我灌录了磁带200余盒，收集整理民间故事4800余则、歌谣800余首、谚语2000余条。经过多年的努力，2014年，广阳镇民间故事被列入第四批国家级非物质文化遗产代表性项目名录，我也被评为国家级非遗代表性传承人。</p><p>　　在和乡亲们聊天时我发现，不少邻里矛盾等问题靠生硬说教难以解决，但把法律法规、惠民政策、文明新风融入传统故事，就容易被乡亲们接受。</p><p>　　记得有一次，广阳镇机关的退休老同志蒋顺才和老伴拌了嘴，儿女说父亲不体贴母亲，蒋顺才却觉得儿女不懂感恩。一家人各说各的理，谁也不肯先服软。</p><p>　　我去配合调解，没有急着评谁是谁非，把《左传·隐公元年》里“黄泉认母”的旧事讲了一遍。一桩2000多年前的悔事，落到一家人耳朵里，就成了各自的一面镜子。那天的结，也就这么解开了：父子、父女冰释前嫌，一家人重归和睦。</p><p>　　还有大佛村的周家两兄弟，分家时为一片林地摊多摊少，闹得见面不说话。我便讲了安徽桐城“六尺巷”的故事。两兄弟听完，都为争那点林地感到羞愧，末了握手言和。</p><p>　　在乡间，故事往往就有这样的作用，讲着讲着，便化干戈为玉帛。</p><p>　　文化传承从来不是一个人的事——得有人讲，得有人听，更得有人接着往下讲。几十年跑下来，我留心发掘会讲故事的本土人才，带出了一批市、区级民间故事传承人。牵头的广阳故事大王宣讲团，深入田间、广场进行流动宣讲，将党和国家的方针、政策、理论等及时向群众宣传普及。</p><p>　　如今，我年近杖朝，还愿意一趟趟走村入户。因为故事不在我肚子里，在乡亲们的嘴里，你不坐到他们的院坝里、火塘边去听，它一辈子也不会自己跑出来。长江水日夜向东，岸上的故事不能断。我就做那个接着往下讲的人。</p><p>　　（作者为广阳镇民间故事国家级代表性传承人）</p><!--/enpcontent--><!--enpproperty <date>2026-11-22 00:00:00:0</date><author></author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30192478</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/22/content_30192478.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/22/content_30192478.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 看，这些生活深处的执笔人（文化中国行·人文观察） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

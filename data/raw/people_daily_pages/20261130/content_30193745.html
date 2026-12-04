@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 福建  海丝起点再出发 </title>
+		<meta name="author" content='第012版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.803488,21.26163125,396.196512,21.26163125,396.196512,572.77553775,3.803488,572.77553775" shape="polygon" href="content_30193745.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/30/0079f3eb-f1e7-4413-9ca2-1a82ce2581c9.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第12版：广告
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193745.html"> 福建  海丝起点再出发 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月30日
+							Mon</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_07.html">07版：读者来信</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_11.html">11版：文化</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_13.html">13版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_14.html">14版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_17.html">17版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_18.html">18版：财经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_19.html">19版：科技</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/30/node_12.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　文脉潮生，群贤毕至。11月30日至12月5日，联合国教科文组织保护非物质文化遗产政府间委员会第二十一届常会（简称“非遗大会”）在福建省厦门市举办。这是非遗大会首次在我国举办。</p>
+  <p>　　福建是海上丝绸之路的起点之一。千百年前，丝绸、瓷器、茶叶从这里扬帆出海；千百年后，非遗大会首次走进中国便花落厦门。</p>
+  <p>　　福建非物质文化遗产资源丰富，共有10个项目列入联合国教科文组织非遗名录（名册），是我国迄今在该组织三个类型名录（名册）均有项目列入的唯一省份。福建拥有国家级非遗代表性项目145项，国家级非遗代表性传承人187人，国家级文化生态保护区2个。</p>
+  <p>　　八闽非遗灿若星河，正以不同方式延续海丝文脉，讲述中华文化走向世界的故事。</p>
+  <p><br></p>
+  <p>　　一出好戏，世界上演</p>
+  <p>　　傍晚的泉州木偶剧院，华灯初上，500个座位座无虚席。这里每周有10场左右的惠民公演，节假日甚至一天加演八九场，仍一票难求。</p>
+  <p>　　时光倒回至1992年，泉州市木偶剧团陷入低谷，全年只剩11场演出。</p>
+  <p>　　为守护千年技艺，剧团主动破局，将目光投向海外演出市场。1993年至1995年，剧团赴多个国家和地区巡演，所到之处好评如潮，既摆脱了生存困境，又促进了文化交流。</p>
+  <p>　　迄今，泉州市木偶剧团已在五大洲80多个国家和地区累计演出350多次。2012年，“福建木偶戏后继人才培养计划”列入联合国教科文组织优秀实践名册，成为我国首个列入该名册的项目。</p>
+  <p>　　传统艺术不仅要走得远，更要走得稳。如今，剧团通过“师带徒、团带班、团校结合”等方式培养传承人才，并不断探索传统艺术的当代表达形式。</p>
+  <p>　　一种乡愁，跨越山海</p>
+  <p>　　妈祖文化蕴含着立德、行善、大爱的寓意，是中华优秀传统文化的重要组成部分。千百年来，妈祖文化随着商船、渔船和移民船漂洋过海。对于跨海归来的乡亲，妈祖文化代表着一种乡愁。</p>
+  <p>　　2009年，“妈祖信俗”被列入联合国教科文组织《人类非物质文化遗产代表作名录》，妈祖信俗成为全人类的共同文化遗产。如今，妈祖文化已传至51个国家和地区，海外的妈祖庙承载了海外华人的祈福心愿，也见证了中华文化在海外落地生根。</p>
+  <p>　　远播海外的妈祖文化，让海外同胞更紧密地联系在一起，让海内外华人华侨内心的距离越来越近，推动形成跨越国界、跨越世代的文化认同。</p>
+  <p>　　一艘王船，联通中马</p>
+  <p>　　厦门市思明区沙坡尾，一艘10.58米长的王船静静陈列在厦港龙珠殿海洋文化展示厅。</p>
+  <p>　　一艘王船，连接着一方水土的海洋记忆，也让远道而来的人有机会读懂闽南人与海共生的生活方式。“送王船——有关人与海洋可持续联系的仪式及相关实践”被列入联合国教科文组织《人类非物质文化遗产代表作名录》后，中国、马来西亚双方又出台联合保护行动计划和纲要，共同开展普查建档、编制履约报告，形成“一项遗产、两地共护、同步履约”的合作机制。</p>
+  <p>　　共同的文化记忆也在一代代年轻人中传递。厦门市与马六甲市的多所学校开设海洋非遗课程、举办冬夏令营，让新生代在交流中感受文化的温度，走出了一条跨国平等共护、活态代代相传、人海和谐共生的人类非遗保护路径。</p>
+  <p>　　非遗大会期间，厦门市何厝片区将举办送王船相关实践活动，邀请各国嘉宾实地观看完整仪式，直观展现非遗保护成果。</p>
+  <p>　　从传统技艺的代代相传，到跨越山海的情感联结，再到跨国携手的共同保护，八闽非遗展现出中华优秀传统文化的生命力，也为文明交流互鉴搭建起桥梁。</p>
+  <p>　　海丝潮起，千年不息。从这里出发的，不只是船队与货物，更是中华文明走向世界的脚步。</p>
+  <p>　　这一次，海丝起点，再出发。</p>
+  <p><br></p>
+  <p>　　八闽非遗“雨林”活力迸发</p>
+  <p>　　闽南文化、客家文化、妈祖文化、朱子文化……福建的文化景观呈现中原文化与海洋文化交融、本土文化与外来文化共生的特点。八闽非遗不只是“量多”，而且门类多、特点明。目前，福建省列入联合国教科文组织非遗名录（名册）项目达10个，是我国迄今获得联合国教科文组织三个类型名录（名册）“大满贯”的唯一省份。</p>
+  <p>　　育文化如同育“雨林”，根深干壮方能枝繁叶茂。福建用“阳光雨露”的持续滋养、“引水培土”的精准呵护，让八闽非遗“雨林”迸发新活力。</p>
+  <p>　　因地制宜固“沃土”。八闽非遗浩如烟海，闽剧、高甲戏、莆仙戏等各具特色。量体裁衣，方能各美其美。福州市托底闽剧发展，建立起“名师带徒+院校二元制+戏曲本科班”人才链；莆田市出台首部历史文化保护法规，推动“专业院团+民营剧团+校园新苗”同台传承……福建因地制宜厚植沃土，让非遗“雨林”愈发繁茂。</p>
+  <p>　　守正创新引“活水”。在福建，“周末戏相逢”走进公园、广场、社区、景区、古厝、博物馆等地，一出好戏不止在戏院里，也在街巷间。文化传播要想走得远，得走近百姓身边。福建找准传统文化和现代生活的连接点，推动非遗文化嵌入文旅业态、接轨现代时尚。簪花上头、漆器上身、岩茶入镜、船政入剧，福建将非遗创新运用现代审美方式、营销模式、多元形式丰富文化表达方式，打造了多个热门IP，也让八闽非遗从“养在深闺”走向“寻常烟火”。</p>
+  <p>　　和合共生育“雨林”。2020年，“送王船——有关人与海洋可持续联系的仪式及相关实践”项目由中国与马来西亚联合申报，被列入联合国教科文组织《人类非物质文化遗产代表作名录》。这场跨国联合申遗的成功，是对“各美其美、美美与共”的生动诠释。</p>
+  <p>　　打造“清新福建&nbsp;&nbsp;共享非遗”品牌、举办海上丝绸之路国际文化旅游节、举行泉州国际南音大会唱……福建以容山纳海的胸怀广泛开展文化交流活动，让八闽故事更加深入人心，践行“和合共生”理念，以海为媒，让非遗走向世界，让同源文明跨越国界对话。</p>
+  <p>　　而今，“和合共生”的乐章在鹭岛奏响，福建正加速打造中国非遗走向世界的重要窗口，书写文明交流互鉴璀璨新篇。</p>
+  <p>　　数据来源：福建省文化和旅游厅</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author></author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193745</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193745.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193745.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 福建  海丝起点再出发 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 福建  海丝起点再出发 </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月30日</span>&nbsp;第&nbsp;12&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p style="text-align:center;" class="not-indent"><img src="../../../pic/202611/30/04579ff9-3994-40a9-b1de-debeef732c95.jpg" style="max-width:100%;"></p><p>　　文脉潮生，群贤毕至。11月30日至12月5日，联合国教科文组织保护非物质文化遗产政府间委员会第二十一届常会（简称“非遗大会”）在福建省厦门市举办。这是非遗大会首次在我国举办。</p><p>　　福建是海上丝绸之路的起点之一。千百年前，丝绸、瓷器、茶叶从这里扬帆出海；千百年后，非遗大会首次走进中国便花落厦门。</p><p>　　福建非物质文化遗产资源丰富，共有10个项目列入联合国教科文组织非遗名录（名册），是我国迄今在该组织三个类型名录（名册）均有项目列入的唯一省份。福建拥有国家级非遗代表性项目145项，国家级非遗代表性传承人187人，国家级文化生态保护区2个。</p><p>　　八闽非遗灿若星河，正以不同方式延续海丝文脉，讲述中华文化走向世界的故事。</p><p><br></p><p>　　一出好戏，世界上演</p><p>　　傍晚的泉州木偶剧院，华灯初上，500个座位座无虚席。这里每周有10场左右的惠民公演，节假日甚至一天加演八九场，仍一票难求。</p><p>　　时光倒回至1992年，泉州市木偶剧团陷入低谷，全年只剩11场演出。</p><p>　　为守护千年技艺，剧团主动破局，将目光投向海外演出市场。1993年至1995年，剧团赴多个国家和地区巡演，所到之处好评如潮，既摆脱了生存困境，又促进了文化交流。</p><p>　　迄今，泉州市木偶剧团已在五大洲80多个国家和地区累计演出350多次。2012年，“福建木偶戏后继人才培养计划”列入联合国教科文组织优秀实践名册，成为我国首个列入该名册的项目。</p><p>　　传统艺术不仅要走得远，更要走得稳。如今，剧团通过“师带徒、团带班、团校结合”等方式培养传承人才，并不断探索传统艺术的当代表达形式。</p><p>　　一种乡愁，跨越山海</p><p>　　妈祖文化蕴含着立德、行善、大爱的寓意，是中华优秀传统文化的重要组成部分。千百年来，妈祖文化随着商船、渔船和移民船漂洋过海。对于跨海归来的乡亲，妈祖文化代表着一种乡愁。</p><p>　　2009年，“妈祖信俗”被列入联合国教科文组织《人类非物质文化遗产代表作名录》，妈祖信俗成为全人类的共同文化遗产。如今，妈祖文化已传至51个国家和地区，海外的妈祖庙承载了海外华人的祈福心愿，也见证了中华文化在海外落地生根。</p><p>　　远播海外的妈祖文化，让海外同胞更紧密地联系在一起，让海内外华人华侨内心的距离越来越近，推动形成跨越国界、跨越世代的文化认同。</p><p>　　一艘王船，联通中马</p><p>　　厦门市思明区沙坡尾，一艘10.58米长的王船静静陈列在厦港龙珠殿海洋文化展示厅。</p><p>　　一艘王船，连接着一方水土的海洋记忆，也让远道而来的人有机会读懂闽南人与海共生的生活方式。“送王船——有关人与海洋可持续联系的仪式及相关实践”被列入联合国教科文组织《人类非物质文化遗产代表作名录》后，中国、马来西亚双方又出台联合保护行动计划和纲要，共同开展普查建档、编制履约报告，形成“一项遗产、两地共护、同步履约”的合作机制。</p><p>　　共同的文化记忆也在一代代年轻人中传递。厦门市与马六甲市的多所学校开设海洋非遗课程、举办冬夏令营，让新生代在交流中感受文化的温度，走出了一条跨国平等共护、活态代代相传、人海和谐共生的人类非遗保护路径。</p><p>　　非遗大会期间，厦门市何厝片区将举办送王船相关实践活动，邀请各国嘉宾实地观看完整仪式，直观展现非遗保护成果。</p><p>　　从传统技艺的代代相传，到跨越山海的情感联结，再到跨国携手的共同保护，八闽非遗展现出中华优秀传统文化的生命力，也为文明交流互鉴搭建起桥梁。</p><p>　　海丝潮起，千年不息。从这里出发的，不只是船队与货物，更是中华文明走向世界的脚步。</p><p>　　这一次，海丝起点，再出发。</p><p><br></p><p>　　八闽非遗“雨林”活力迸发</p><p>　　闽南文化、客家文化、妈祖文化、朱子文化……福建的文化景观呈现中原文化与海洋文化交融、本土文化与外来文化共生的特点。八闽非遗不只是“量多”，而且门类多、特点明。目前，福建省列入联合国教科文组织非遗名录（名册）项目达10个，是我国迄今获得联合国教科文组织三个类型名录（名册）“大满贯”的唯一省份。</p><p>　　育文化如同育“雨林”，根深干壮方能枝繁叶茂。福建用“阳光雨露”的持续滋养、“引水培土”的精准呵护，让八闽非遗“雨林”迸发新活力。</p><p>　　因地制宜固“沃土”。八闽非遗浩如烟海，闽剧、高甲戏、莆仙戏等各具特色。量体裁衣，方能各美其美。福州市托底闽剧发展，建立起“名师带徒+院校二元制+戏曲本科班”人才链；莆田市出台首部历史文化保护法规，推动“专业院团+民营剧团+校园新苗”同台传承……福建因地制宜厚植沃土，让非遗“雨林”愈发繁茂。</p><p>　　守正创新引“活水”。在福建，“周末戏相逢”走进公园、广场、社区、景区、古厝、博物馆等地，一出好戏不止在戏院里，也在街巷间。文化传播要想走得远，得走近百姓身边。福建找准传统文化和现代生活的连接点，推动非遗文化嵌入文旅业态、接轨现代时尚。簪花上头、漆器上身、岩茶入镜、船政入剧，福建将非遗创新运用现代审美方式、营销模式、多元形式丰富文化表达方式，打造了多个热门IP，也让八闽非遗从“养在深闺”走向“寻常烟火”。</p><p>　　和合共生育“雨林”。2020年，“送王船——有关人与海洋可持续联系的仪式及相关实践”项目由中国与马来西亚联合申报，被列入联合国教科文组织《人类非物质文化遗产代表作名录》。这场跨国联合申遗的成功，是对“各美其美、美美与共”的生动诠释。</p><p>　　打造“清新福建&nbsp;&nbsp;共享非遗”品牌、举办海上丝绸之路国际文化旅游节、举行泉州国际南音大会唱……福建以容山纳海的胸怀广泛开展文化交流活动，让八闽故事更加深入人心，践行“和合共生”理念，以海为媒，让非遗走向世界，让同源文明跨越国界对话。</p><p>　　而今，“和合共生”的乐章在鹭岛奏响，福建正加速打造中国非遗走向世界的重要窗口，书写文明交流互鉴璀璨新篇。</p><p>　　数据来源：福建省文化和旅游厅</p><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author></author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193745</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193745.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193745.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 福建  海丝起点再出发 </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

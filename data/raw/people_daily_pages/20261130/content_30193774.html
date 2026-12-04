@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 走向深海之路（大家谈人生） </title>
+		<meta name="author" content='第020版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.111872,32.26072575,299.98458,32.26072575,299.98458,320.70957350000003,3.111872,320.70957350000003" shape="polygon" href="content_30193774.html"><Area coords="311.8097,34.158415500000004,392.718404,34.158415500000004,392.718404,364.35643775000005,311.8097,364.35643775000005" shape="polygon" href="content_30193775.html"><Area coords="3.734248,329.565459,141.90142,329.565459,141.90142,562.98129825,3.734248,562.98129825" shape="polygon" href="content_30193776.html"><Area coords="152.481788,329.565459,232.76812,329.565459,232.76812,452.91529275,152.481788,452.91529275" shape="polygon" href="content_30193777.html"><Area coords="240.85898800000004,372.57976,396.452652,372.57976,396.452652,561.0836085,240.85898800000004,561.0836085" shape="polygon" href="content_30193778.html"><Area coords="168.041156,463.03630475,220.94300000000004,463.03630475,220.94300000000004,557.92079225,168.041156,557.92079225" shape="polygon" href="content_30193779.html"><Area coords="242.10374,333.36083849999994,298.739832,333.36083849999994,298.739832,360.56105825,242.10374,360.56105825" shape="polygon" href="content_30193780.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/30/56a7c025-c088-4cc6-a9c4-a71456caaee7.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第20版：副刊
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193774.html"> 走向深海之路（大家谈人生） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193775.html"> 有一种“得意”（金台随感） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193776.html"> 飞来的墩柱（遇见） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193777.html"> 图片报道 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193778.html"> 早题巷 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193779.html"> 高铁正接近诗 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193780.html"> 本版责编：程  红 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月30日
+							Mon</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_07.html">07版：读者来信</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_11.html">11版：文化</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_13.html">13版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_14.html">14版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_17.html">17版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_18.html">18版：财经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_19.html">19版：科技</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/30/node_20.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193775.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　小时候，我是个弄堂孩子，住在上海，现在属于南京路步行街、那时是英租界的闹市区。虽然我后来学地质，但其实我小时候从没见过山和海，甚至没有认真看见过月亮——弄堂的夜空被霓虹灯反光照亮，根本看不到什么阴晴圆缺。</p>
+  <p>　　至于海洋地质那就更远了。1960年，我从莫斯科大学毕业回到上海，参与筹建海洋地质专业。总共大约40位青年教师，可没有一个懂什么是海洋地质。我在莫斯科是学古生物的，那里也没有海洋地质专业。</p>
+  <p>　　可有时候也会“歪打正着”。我在上海郊区打沼气的钻孔里，拿回点泥巴用水一冲，在显微镜下居然就看到了微小的有孔虫化石——那是一种海里才有的单细胞动物。含有孔虫的层位就是当年高海平面的产物，于是给上海的浅地层找到了可供对比的标志层。</p>
+  <p>　　后来，我又从长江口、从黄海要来了海底泥巴，发现那里的有孔虫，不同水深有不同的属种。接着我和同事合作，得出了黄海、东海海岸线变迁的位置，提供了杭州西湖曾经是海湾的证据，发现了东部陆相油田的海水踪迹，得到了石油部门的重视。接着我分析了黄海和南海第一口石油钻井的有孔虫。就这样，我靠着显微镜开始“走向海洋”。</p>
+  <p>　　重大的转机发生在1978年秋天，我参加中国石油科技代表团访问美、法两个月。接待十分隆重，在巴黎住凡尔赛宫，在美国参观了大石油公司和十几个顶尖实验室。虽然因为缺乏国际交流的经验，我们也出过洋相，比如在飞机上全团上下都打紧领带正襟危坐，在业务上却真的是“茅塞顿开”：原来他们都把新目标定在海洋，包括深海的勘探上。</p>
+  <p>　　1981年，我获得洪堡奖学金，到德国基尔大学进修，那是德国海洋科学的中心。尽管我定的研究题目还是有孔虫，但是兴奋点已经从化石跳到了环境：利用有孔虫等探索海洋环境的演变，这就是古海洋学。第一项成果是分析美国船采来的样品，重建我国南海深水区域13万年以来的演变过程。</p>
+  <p>　　然而，更大的吸引力来自国际大洋钻探。那是个国际合作计划，由美国牵头提供钻探船在深海打钻，欧洲多国、日本等发达国家共同出资运行，取得了划时代的成果：为板块构造学说提供了证据，证实了小行星撞击导致恐龙灭绝、地中海曾经干涸等假说……总之，“一条船革了地球科学的命”。</p>
+  <p>　　但那是个“富国俱乐部”，想要加入大洋钻探计划，每年至少要交50万美元成员费。这笔外汇在我国改革开放早期简直像天文数字，并不现实。另外一条路就是和发达国家合作，用他们的调查船来探索深海。1992年我获洪堡基金会的二次邀请，到德国进行为期3个月的学术访问。我利用这次机会，由基尔大学教授出面，成功申请到中德两国的联合航次、德国船“太阳号”上工作两个月，系统研究南海古海洋学。</p>
+  <p>　　这两个月的收获不只是40个站位的深海底样品，更重要的是发现了我们在海洋调查理念上的差距。当时我们也有调查船，科学家平时在舱里，到了站位取上海底沉积柱状样，忙着切成若干段，分头装进塑料袋等着回实验室分析。但德国船要求高分辨率取样，沉积柱状样摊放在实验室，对准标尺，每隔2厘米，用医用针管取样。平时科学家也是在甲板上讨论业务，调查船就像一座学校。</p>
+  <p>　　进一步说，海上作业的两种方式代表两种不同的理念。经典的海洋事业目标是“鱼盐之利，舟楫之便”，对象是海岸与海面。而新一代的海洋事业，目标是水下的油气与矿产，对象是海底，尤其是深海底。15世纪地理大发现，是在水平尺度上进入海洋，跨越大洋抵达彼岸，而当代海洋探索，是从垂向维度进入海洋，深入海洋内部。</p>
+  <p>　　我国要从传统的方向转到新方向，当时唯一的途径就是国际合作，主要目标当然是大洋钻探计划。但是我也意识到，困难不仅在于外汇，还有更重要的意识问题：我们的传统海洋意识，那时和国际趋势是脱节的。</p>
+  <p>　　这时候又出现了另一种机会。从上世纪80年代到21世纪初，我曾先后担任两届全国人大代表、三届全国政协委员。每年参会，我都以建议、提案或书面发言的形式发声，呼吁我国强化当代海洋意识，参与国际深海事业。这些建议引起了新闻媒体的关注，先后见诸多家报刊。之后，上海党校邀请我前去授课，地点也从最初的小教室，换到了大礼堂，主题都是一个——发展海洋事业，增强海洋意识。</p>
+  <p>　　到上世纪90年代中期，我国外汇储备已初具规模，于是我再次提交建议书，申请参与国际大洋钻探计划，1997年获得国务院批准。不过，获准参与仅仅是迈出第一步，我们真正的目标，是让大洋钻探船到中国海域开展钻探，而这需要通过国际竞争来争取。大洋钻探每年安排6个航次，钻探点位依靠各国提交建议书，经由学术评审竞争产生。依托中德古海洋学航次的基础，我们提交了在南海开展钻探、重建东亚季风演化历史的建议书。这份建议书在1997年学术委员会投票中名列第一。收到祝贺信后，大洋钻探管理方随即安排1999年春季来南海钻探，并邀请我与一位美国教授共同担任首席科学家，主持该航次的工作。</p>
+  <p>　　那时候的我真是喜忧交加。中国刚加入就赢得航次，简直是鸿运当头，要知道那是百里挑一的竞争，有的建议书修改了10多年还没有执行。而同时又为肩负的重任深感担心，因为我只是在照片上见过这条船，现在要在船上指挥各国科学家，真是如履薄冰。</p>
+  <p>　　果然，天下没有永远的顺风。大洋钻探船刚进入南海，就收到警告：南海南部出了海盗。船长召集全船开会，宣布取消预定在南沙深海区的第一个钻探站位，直奔南海北部，因为“我们船上一条枪都没有”。我是全船唯一的反对者，理由是“南沙不打等于丢掉了半个航次”。我赶紧和北京各个主管部门联系，终于在中国科学院学部支持下找到了渠道，国家海洋局回答说“中国会留心你们的航次”，船长这才同意南沙的钻探。开钻的早晨，美国船长命令在桅杆上升起五星红旗。这口井从近2300米的深海取得500米高质量岩心，取得了上千万年的珍贵记录，至今还是南海南部唯一的科学深井。</p>
+  <p>　　大洋钻探航次的成功，极大地鼓舞了探索南海深部的热情。2011年到2018年间，国家自然科学基金组织“南海深海过程演变”重大研究计划，全国32个实验室、累计700多人次参加，是我国迄今规模最大的深海基础研究，也使我国赢得了南海深水科研的国际主导权。我作为指导专家组长，在此期间促成了三个半大洋钻探航次，探索南海海盆的成因。世界流行的是大西洋模型，南海航次的任务就是检验大西洋模型的普适性，而钻得的岩心却给出了否定的结果。我们随即发表文章指出“南海不是小大西洋”，因为大西洋海盆张裂是在大陆板块的中央，而南海张裂是在板块边缘的俯冲带，由此我们对海盆成因提出了“板缘张裂”的新概念。</p>
+  <p>　　其实这不是第一回。1999年南海大洋钻探研究气候演变，结果也发现大西洋模式并不适用。大西洋的记录反映的是北极冰盖的消长，取决于高纬度区太阳辐射量的变化；而南海的记录却反映了低纬区季风的演变，属于气候演变的“低纬驱动”。于是我们提出了“全球季风演变”的新概念，组织了国际“全球季风工作组”，挑战传统的通用模式。</p>
+  <p>　　这类挑战，本质上反映了地区的差异性。和物理、化学不同，地球科学是有地区性的，科学家只能从某个地区着手形成观点。因为地球科学在欧洲产生，所得的“全球模式”往往带有欧洲的胎记。因此我呼吁要“建设中国学派”，充分评估西太平洋和北大西洋的不同。</p>
+  <p>　　深海是地球科学的新领域，但是不能“自娱自乐”，其成果只有放在全球背景下才有价值。2010年，我们在上海创办了全国地球系统大会，科学上把海洋和陆地、现代与历史的研究连接起来，技术上把“深钻、深潜、深网”这“三深”手段结合起来。现在“三深”三大方面都大有进展，中国有了自己的大洋钻探船（“深钻”），我们的深潜器已经进入世界多地的深渊海沟（“深潜”），而国家海底科学观测网（“深网”）也即将建成。</p>
+  <p>　　至今，两年一次的“地球系统科学大会”已经举办8次，规模越办越大，海内外华人共聚一堂，坚持“用汉语进行国际交流”。为了推进地球系统科学研究，2018年还出版了《地球系统与演变》的汉语教材。从2025年起，我们又提出“地球系统升级版”，主张将空天科学、地球深部和微生物等科学的最新进展融入地球系统，突破地球表面的局限性，揭示演变机制，建立地球科学自身的理论。</p>
+  <p>　　科学交流绕不开语言问题。2015年，我在《文汇报》发起了“汉语被挤出科学，还是科学融入汉语”的讨论，建议在用英语做国际交流的同时，提倡用汉语进行思考和讨论。与模仿不同，创新思考要求有文化底蕴，而文化必然和科学家的母语紧密相连。尽管我自己在不同场合，用英语、德语、俄语都做过报告，但到了深层次尤其是独创性的学术思考时，用的还是汉语。再说，中国的国际软实力也不能光靠孔夫子和太极拳，还需要结合现代科学，建立与时俱进的汉语文化。为此，科学家用汉语写高质量的科普作品，就是在现代科学与传统文化之间架筑桥梁。</p>
+  <p>　　2020年以来，我陆续发表了《深海浅说》《科坛趣话》《南海演义》等科普作品；从2017年至今，还开设了“科学与文化”“地球春秋”等课程，都是希望通过身体力行，为我国科学与文化的结合尽绵薄之力。本质上这是涉及传统文化前景的重大问题。当前世界科学的通用语是英语，科学研究中英语是必修科目，但这是二战以来美国学术发达的结果。回顾历史，通用语是在变的。牛顿力学用的是拉丁语，爱因斯坦相对论用的是德语，都不是英语。如果中国学术界自己排除汉语，那就堵死了传统文化发展的途径。</p>
+  <p>　　回顾自己几十年的深海研究，感慨万千。我发现有两个特点。一是受条件限制起步太晚，进入角色已经是后半生，该下场的年龄反而“粉墨登场”。主持大洋钻探时63岁，已是全船最老；深潜南海时82岁，至少全国最老。二是从显微镜到地球系统，我的视野是逐渐拓宽的，总是“这山望见那山高”，眼睛里永远是新起点。如今大讲“中国学派”“建立地球科学自己的理论”，那都是前瞻几十年、鼓励后人去完成的事。人生苦短，如何唱好这一曲“天鹅之歌”，就是我现在的兴奋中心。</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>汪品先</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193774</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193774.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193774.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 走向深海之路（大家谈人生） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 走向深海之路（大家谈人生） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							汪品先
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月30日</span>&nbsp;第&nbsp;20&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　小时候，我是个弄堂孩子，住在上海，现在属于南京路步行街、那时是英租界的闹市区。虽然我后来学地质，但其实我小时候从没见过山和海，甚至没有认真看见过月亮——弄堂的夜空被霓虹灯反光照亮，根本看不到什么阴晴圆缺。</p><p>　　至于海洋地质那就更远了。1960年，我从莫斯科大学毕业回到上海，参与筹建海洋地质专业。总共大约40位青年教师，可没有一个懂什么是海洋地质。我在莫斯科是学古生物的，那里也没有海洋地质专业。</p><p>　　可有时候也会“歪打正着”。我在上海郊区打沼气的钻孔里，拿回点泥巴用水一冲，在显微镜下居然就看到了微小的有孔虫化石——那是一种海里才有的单细胞动物。含有孔虫的层位就是当年高海平面的产物，于是给上海的浅地层找到了可供对比的标志层。</p><p>　　后来，我又从长江口、从黄海要来了海底泥巴，发现那里的有孔虫，不同水深有不同的属种。接着我和同事合作，得出了黄海、东海海岸线变迁的位置，提供了杭州西湖曾经是海湾的证据，发现了东部陆相油田的海水踪迹，得到了石油部门的重视。接着我分析了黄海和南海第一口石油钻井的有孔虫。就这样，我靠着显微镜开始“走向海洋”。</p><p>　　重大的转机发生在1978年秋天，我参加中国石油科技代表团访问美、法两个月。接待十分隆重，在巴黎住凡尔赛宫，在美国参观了大石油公司和十几个顶尖实验室。虽然因为缺乏国际交流的经验，我们也出过洋相，比如在飞机上全团上下都打紧领带正襟危坐，在业务上却真的是“茅塞顿开”：原来他们都把新目标定在海洋，包括深海的勘探上。</p><p>　　1981年，我获得洪堡奖学金，到德国基尔大学进修，那是德国海洋科学的中心。尽管我定的研究题目还是有孔虫，但是兴奋点已经从化石跳到了环境：利用有孔虫等探索海洋环境的演变，这就是古海洋学。第一项成果是分析美国船采来的样品，重建我国南海深水区域13万年以来的演变过程。</p><p>　　然而，更大的吸引力来自国际大洋钻探。那是个国际合作计划，由美国牵头提供钻探船在深海打钻，欧洲多国、日本等发达国家共同出资运行，取得了划时代的成果：为板块构造学说提供了证据，证实了小行星撞击导致恐龙灭绝、地中海曾经干涸等假说……总之，“一条船革了地球科学的命”。</p><p>　　但那是个“富国俱乐部”，想要加入大洋钻探计划，每年至少要交50万美元成员费。这笔外汇在我国改革开放早期简直像天文数字，并不现实。另外一条路就是和发达国家合作，用他们的调查船来探索深海。1992年我获洪堡基金会的二次邀请，到德国进行为期3个月的学术访问。我利用这次机会，由基尔大学教授出面，成功申请到中德两国的联合航次、德国船“太阳号”上工作两个月，系统研究南海古海洋学。</p><p>　　这两个月的收获不只是40个站位的深海底样品，更重要的是发现了我们在海洋调查理念上的差距。当时我们也有调查船，科学家平时在舱里，到了站位取上海底沉积柱状样，忙着切成若干段，分头装进塑料袋等着回实验室分析。但德国船要求高分辨率取样，沉积柱状样摊放在实验室，对准标尺，每隔2厘米，用医用针管取样。平时科学家也是在甲板上讨论业务，调查船就像一座学校。</p><p>　　进一步说，海上作业的两种方式代表两种不同的理念。经典的海洋事业目标是“鱼盐之利，舟楫之便”，对象是海岸与海面。而新一代的海洋事业，目标是水下的油气与矿产，对象是海底，尤其是深海底。15世纪地理大发现，是在水平尺度上进入海洋，跨越大洋抵达彼岸，而当代海洋探索，是从垂向维度进入海洋，深入海洋内部。</p><p>　　我国要从传统的方向转到新方向，当时唯一的途径就是国际合作，主要目标当然是大洋钻探计划。但是我也意识到，困难不仅在于外汇，还有更重要的意识问题：我们的传统海洋意识，那时和国际趋势是脱节的。</p><p>　　这时候又出现了另一种机会。从上世纪80年代到21世纪初，我曾先后担任两届全国人大代表、三届全国政协委员。每年参会，我都以建议、提案或书面发言的形式发声，呼吁我国强化当代海洋意识，参与国际深海事业。这些建议引起了新闻媒体的关注，先后见诸多家报刊。之后，上海党校邀请我前去授课，地点也从最初的小教室，换到了大礼堂，主题都是一个——发展海洋事业，增强海洋意识。</p><p>　　到上世纪90年代中期，我国外汇储备已初具规模，于是我再次提交建议书，申请参与国际大洋钻探计划，1997年获得国务院批准。不过，获准参与仅仅是迈出第一步，我们真正的目标，是让大洋钻探船到中国海域开展钻探，而这需要通过国际竞争来争取。大洋钻探每年安排6个航次，钻探点位依靠各国提交建议书，经由学术评审竞争产生。依托中德古海洋学航次的基础，我们提交了在南海开展钻探、重建东亚季风演化历史的建议书。这份建议书在1997年学术委员会投票中名列第一。收到祝贺信后，大洋钻探管理方随即安排1999年春季来南海钻探，并邀请我与一位美国教授共同担任首席科学家，主持该航次的工作。</p><p>　　那时候的我真是喜忧交加。中国刚加入就赢得航次，简直是鸿运当头，要知道那是百里挑一的竞争，有的建议书修改了10多年还没有执行。而同时又为肩负的重任深感担心，因为我只是在照片上见过这条船，现在要在船上指挥各国科学家，真是如履薄冰。</p><p>　　果然，天下没有永远的顺风。大洋钻探船刚进入南海，就收到警告：南海南部出了海盗。船长召集全船开会，宣布取消预定在南沙深海区的第一个钻探站位，直奔南海北部，因为“我们船上一条枪都没有”。我是全船唯一的反对者，理由是“南沙不打等于丢掉了半个航次”。我赶紧和北京各个主管部门联系，终于在中国科学院学部支持下找到了渠道，国家海洋局回答说“中国会留心你们的航次”，船长这才同意南沙的钻探。开钻的早晨，美国船长命令在桅杆上升起五星红旗。这口井从近2300米的深海取得500米高质量岩心，取得了上千万年的珍贵记录，至今还是南海南部唯一的科学深井。</p><p>　　大洋钻探航次的成功，极大地鼓舞了探索南海深部的热情。2011年到2018年间，国家自然科学基金组织“南海深海过程演变”重大研究计划，全国32个实验室、累计700多人次参加，是我国迄今规模最大的深海基础研究，也使我国赢得了南海深水科研的国际主导权。我作为指导专家组长，在此期间促成了三个半大洋钻探航次，探索南海海盆的成因。世界流行的是大西洋模型，南海航次的任务就是检验大西洋模型的普适性，而钻得的岩心却给出了否定的结果。我们随即发表文章指出“南海不是小大西洋”，因为大西洋海盆张裂是在大陆板块的中央，而南海张裂是在板块边缘的俯冲带，由此我们对海盆成因提出了“板缘张裂”的新概念。</p><p>　　其实这不是第一回。1999年南海大洋钻探研究气候演变，结果也发现大西洋模式并不适用。大西洋的记录反映的是北极冰盖的消长，取决于高纬度区太阳辐射量的变化；而南海的记录却反映了低纬区季风的演变，属于气候演变的“低纬驱动”。于是我们提出了“全球季风演变”的新概念，组织了国际“全球季风工作组”，挑战传统的通用模式。</p><p>　　这类挑战，本质上反映了地区的差异性。和物理、化学不同，地球科学是有地区性的，科学家只能从某个地区着手形成观点。因为地球科学在欧洲产生，所得的“全球模式”往往带有欧洲的胎记。因此我呼吁要“建设中国学派”，充分评估西太平洋和北大西洋的不同。</p><p>　　深海是地球科学的新领域，但是不能“自娱自乐”，其成果只有放在全球背景下才有价值。2010年，我们在上海创办了全国地球系统大会，科学上把海洋和陆地、现代与历史的研究连接起来，技术上把“深钻、深潜、深网”这“三深”手段结合起来。现在“三深”三大方面都大有进展，中国有了自己的大洋钻探船（“深钻”），我们的深潜器已经进入世界多地的深渊海沟（“深潜”），而国家海底科学观测网（“深网”）也即将建成。</p><p>　　至今，两年一次的“地球系统科学大会”已经举办8次，规模越办越大，海内外华人共聚一堂，坚持“用汉语进行国际交流”。为了推进地球系统科学研究，2018年还出版了《地球系统与演变》的汉语教材。从2025年起，我们又提出“地球系统升级版”，主张将空天科学、地球深部和微生物等科学的最新进展融入地球系统，突破地球表面的局限性，揭示演变机制，建立地球科学自身的理论。</p><p>　　科学交流绕不开语言问题。2015年，我在《文汇报》发起了“汉语被挤出科学，还是科学融入汉语”的讨论，建议在用英语做国际交流的同时，提倡用汉语进行思考和讨论。与模仿不同，创新思考要求有文化底蕴，而文化必然和科学家的母语紧密相连。尽管我自己在不同场合，用英语、德语、俄语都做过报告，但到了深层次尤其是独创性的学术思考时，用的还是汉语。再说，中国的国际软实力也不能光靠孔夫子和太极拳，还需要结合现代科学，建立与时俱进的汉语文化。为此，科学家用汉语写高质量的科普作品，就是在现代科学与传统文化之间架筑桥梁。</p><p>　　2020年以来，我陆续发表了《深海浅说》《科坛趣话》《南海演义》等科普作品；从2017年至今，还开设了“科学与文化”“地球春秋”等课程，都是希望通过身体力行，为我国科学与文化的结合尽绵薄之力。本质上这是涉及传统文化前景的重大问题。当前世界科学的通用语是英语，科学研究中英语是必修科目，但这是二战以来美国学术发达的结果。回顾历史，通用语是在变的。牛顿力学用的是拉丁语，爱因斯坦相对论用的是德语，都不是英语。如果中国学术界自己排除汉语，那就堵死了传统文化发展的途径。</p><p>　　回顾自己几十年的深海研究，感慨万千。我发现有两个特点。一是受条件限制起步太晚，进入角色已经是后半生，该下场的年龄反而“粉墨登场”。主持大洋钻探时63岁，已是全船最老；深潜南海时82岁，至少全国最老。二是从显微镜到地球系统，我的视野是逐渐拓宽的，总是“这山望见那山高”，眼睛里永远是新起点。如今大讲“中国学派”“建立地球科学自己的理论”，那都是前瞻几十年、鼓励后人去完成的事。人生苦短，如何唱好这一曲“天鹅之歌”，就是我现在的兴奋中心。</p><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>汪品先</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193774</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193774.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193774.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 走向深海之路（大家谈人生） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

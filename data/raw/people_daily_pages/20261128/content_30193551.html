@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> “创新是深圳的活力所在” </title>
+		<meta name="author" content='第003版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.734248,30.99559925,293.760836,30.99559925,293.760836,153.71286974999998,3.734248,153.71286974999998" shape="polygon" href="content_30193545.html"><Area coords="152.481788,192.299228,152.481788,163.83388175,152.481788,163.83388175,3.734248,163.83388175,3.734248,163.83388175,3.734248,192.299228,3.734248,296.03960674999996,152.481788,296.03960674999996" shape="polygon" href="content_30193546.html"><Area coords="293.760836,192.299228,293.760836,163.83388175,293.760836,163.83388175,163.06216,163.83388175,163.06216,163.83388175,163.06216,192.299228,163.06216,296.03960674999996,293.760836,296.03960674999996" shape="polygon" href="content_30193547.html"><Area coords="304.341204,32.26072575,396.452652,32.26072575,396.452652,377.64026600000005,304.341204,377.64026600000005" shape="polygon" href="content_30193548.html"><Area coords="304.341204,382.700772,396.452652,382.700772,396.452652,471.89219025,304.341204,471.89219025" shape="polygon" href="content_30193549.html"><Area coords="70.950708,306.793182,3.734248,306.793182,3.734248,477.5852595,3.734248,571.2046205,70.950708,571.2046205" shape="polygon" href="content_30193550.html"><Area coords="81.53108,306.793182,293.760836,306.793182,293.760836,571.2046205,81.53108,571.2046205" shape="polygon" href="content_30193551.html"><Area coords="304.341204,482.01320225,396.452652,482.01320225,396.452652,571.2046205,304.341204,571.2046205" shape="polygon" href="content_30193552.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/28/89f993ef-0bd1-4545-827f-326b3ee3a770.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第03版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193545.html"> 全国一盘棋里的巨大潜能（经济新方位·八大重点任务看落实） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193546.html"> 楼上楼下，研发中试加转化 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193547.html"> 城尾乡头，搬不走的好产业 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193548.html"> 几十秒发射，如何让游客多留一晚（创业创富的年轻人） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193549.html"> 细分需求里藏着文旅商机（编辑手记） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193550.html"> 全球交易规模最大的绿电大市场开市 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193551.html"> “创新是深圳的活力所在” </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193552.html"> 支持不同数字身份间互通互认 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月28日
+							Sat</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_05.html">05版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_06.html">06版：科技·新知</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_07.html">07版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/28/node_08.html">08版：文化遗产</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/28/node_03.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30193550.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193552.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　“促进亚太共同繁荣，要激发创新增长动力”“创新是引领发展的第一动力”“以创新聚增长之势”……深圳APEC会议期间，习近平总书记始终关注创新。</p>
+  <p>　　“创新是深圳的活力所在。”从出口加工到自主研发，从“世界工厂”到创新之城，今天的深圳，每年国际专利申请量近2万件，先进制造业和现代服务业比翼齐飞，成为中国集群式创新的前沿。</p>
+  <p>　　行走在深圳，深切感受到科技星火璀璨、创新活力奔涌。光明科学城，深圳合成生物研究重大科技基础设施实验室，正在开展大规模、自动化、高通量技术研究；几十公里外，荣耀公司150米智能产线，每18.5秒就有一部手机下线……</p>
+  <p>　　创新，是深圳鲜明的城市品格。这座敢闯敢试的年轻城市，主动创新求变，推进高水平科技自立自强，为高质量发展注入源源不断活力。</p>
+  <p><strong>　　“从‘世界工厂’到创新之城”</strong></p>
+  <p>　　“要以更大力度、更实举措加强基础研究，提升我国原始创新能力，进一步打牢科技强国建设根基。”</p>
+  <p>　　光明科学城，国家超级计算深圳中心机房里，蓝色机柜整齐排列，构成了一座算力奔腾不息的“超级工厂”。</p>
+  <p>　　当地时间11月17日，新一期全球超算TOP500榜单在美国芝加哥发布，国家超级计算深圳中心“灵晟”超算系统蝉联世界第一。</p>
+  <p>　　“这标志着我国超算领域突破国外技术封锁、构建自主可控软硬件体系的历史性跨越。”国家超级计算深圳中心主任、“灵晟”超算系统总设计师卢宇彤说。</p>
+  <p>　　从以前“有没有”，到现在“能不能引领”，背后是一座城市主动打破路径依赖的创新突破。</p>
+  <p>　　政策的和风，吹暖春水。</p>
+  <p>　　1987年，深圳率先发布《关于鼓励科技人员兴办民间科技企业的暂行规定》的“18号文”，这是中国首份民营科技企业“准生证”。</p>
+  <p>　　1993年，深圳主动放弃加工贸易红利，停止登记“三来一补”企业；1995年，深圳明确以高新技术产业为先导，引导企业建立研发机构提升自主创新能力……一项项改革举措，激荡创新潮涌。</p>
+  <p>　　“40多年来，深圳长期坚持强化企业创新主体地位，形成了企业自主创新的特色格局，这也是其从‘世界工厂’到创新之城的关键密码。”上海交通大学深圳行业研究院、中国发展研究院研究员陈宪说。</p>
+  <p>　　南方科技大学，机器人研究院实验室内，一款全新的变胞机器人正跟着音乐“跳舞”，它既可以蜷成一团钻进狭窄的空间，也能舒展出4只“脚”，灵活地攀爬台阶。</p>
+  <p>　　“灵感源于一个生产线上的香水盒。”南方科技大学机器人研究院院长戴建生说，用数学模型描述折纸盒的轨迹，从而研究出变胞机构，让机器人变形更适应自然条件和工作需求。</p>
+  <p>　　类似变胞足式机器人这样基于产业需求的创新，在深圳遍地开花。华大集团发布多模态片上脑机交互系统，可在芯片上实现神经元细胞“培养—记录—调控”全流程；中国科学院深圳先进技术研究院团队设计了一个小球，通过光照把二氧化碳变成糖和淀粉，人工光合作用领域再迎突破……</p>
+  <p>　　中国（深圳）综合开发研究院公共经济研究所所长汪云兴说，市场牵引科技创新，反向驱动工程、技术与科学，这种模式让深圳迅速崛起为全球产业创新高地。</p>
+  <p>　　“中子就像一个‘穿墙侠’，借助这个探索材料微观世界的‘侦探工具’，科学家可以快速筛选出具有理想结构的材料，极大提高了新材料研发的效率。”深圳材料基因组大科学装置中子谱仪平台负责人韩松柏说，两年来，大科学装置完成1500多个样品的中子表征测试，服务国内外50多家高校、科研院所与企业用户。</p>
+  <p>　　基础研究底盘愈发“壮实”。深圳聚焦信息、生命、材料等重点领域，已建成合成生物研究、脑解析与脑模拟、材料基因组、鹏城实验室等各类创新平台载体超4000家，形成了“国家实验室+全国重点实验室+省实验室+大科学装置”的梯次平台体系。</p>
+  <p>　　建制度基石，锻造强大“硬核”实力。出台《深圳经济特区科技创新条例》，在全国率先以立法形式保障基础研究投入；深圳市自然科学基金委员会揭牌成立，推动构建更加多元开放的基础研究合作模式；加大对基础研究和应用基础研究的投入力度，努力实现更多“从0到1”的原创突破。<br></p>
+  <p>　　深圳全社会研发投入强度达7.1%，位于全国城市前列；国家高新技术企业突破2.6万家，密度居全国第一……深圳创新之城的底色越擦越亮。</p>
+  <p><strong>　　“打造具有全球影响力的产业科技创新中心”</strong></p>
+  <p>　　“要强化企业主体地位，推进创新链产业链资金链人才链深度融合，不断提高科技成果转化和产业化水平，打造具有全球影响力的产业科技创新中心。”</p>
+  <p>　　深圳APEC会议前夕，习近平总书记在广东中山市翠亨新区的湾区未来科技城考察时强调：“下大气力推动科技创新和产业创新深度融合，不断迈出推动高质量发展新步伐。”</p>
+  <p>　　科技创新与产业创新深度融合，关键在打通从实验室到生产线的转化通道。“从1到100”的产业跨越，在深圳，有时只有“一墙之隔”。</p>
+  <p>　　在南山智造红花岭基地，货车沿楼宇间的螺旋盘道直接开到5层厂房门口，深圳市速腾聚创科技有限公司的生产线就在楼里。</p>
+  <p>　　全自动生产线上，100多台设备、覆盖70多道工序，每8秒下线一件激光雷达产品。“有了激光雷达这双‘眼睛’，机器人才能看清周边环境。”市场部总监谢阗地拿起刚下线的新产品演示。</p>
+  <p>　　在寸土寸金的深圳，如何提升产学研的集成效率？“工业上楼”提供了新思路。“楼层平均承重超过1吨，重型设备也能上楼。”基地运营方深汇通公司负责人黄小军说，“这样我们能够把机器人产业链企业装进一个楼，上下楼就是上下游。”</p>
+  <p>　　在地图上俯瞰这条10公里的“机器人谷”产业带，自东向西，上游的南方科技大学、中国科学院深圳先进技术研究院等高校院所，下游的速腾聚创、优必选等200多家制造企业，串珠成链，从研发、中试到生产，车程不过半小时。</p>
+  <p>　　90%以上的研发机构设立在企业、90%以上的研发人员集中在企业、90%以上的职务发明专利出自企业……在深圳的创新舞台上，企业是绝对的主角。</p>
+  <p>　　瞄准未来科技和产业发展制高点，企业为创新筑起新支柱。华为、腾讯提早布局，量子信息产业发展水平居我国第一梯队；比亚迪手握7万多个专利，引领全球新能源汽车风向标；大疆打造核心算法的“飞行密码”，牢牢占据全球消费无人机行业的第一把交椅……今年前三季度，深圳3D打印设备、工业机器人、锂离子电池产量分别增长77.8%、44.1%、38.5%。</p>
+  <p>　　“离开演示环境能否稳定工作？”</p>
+  <p>　　“量产和售后如何解决？”……</p>
+  <p>　　位于南山区的粤海国际化企业服务交流中心内，一场具身智能创业项目路演正在火热进行，5个项目轮番上阵，专家评委点评指导。</p>
+  <p>　　“这里可以说是一个链接全球资源的国际会客厅。”中心工作人员罗琰说，联动各方资源为企业找资金、找人才、享政策、拓市场。</p>
+  <p>　　“强化企业科技创新主体地位”，写在这片每平方公里长出7家上市公司的街道基因里。</p>
+  <p>　　“大企业顶天立地、创新企业开天辟地、中小微企业铺天盖地”的格局愈发凸显。这里不仅有华为、腾讯、中兴等龙头企业引领，还有深耕细分领域的小微企业，以及压茬生长、生机勃勃的初创企业。</p>
+  <p><strong>　　“成为中国集群式创新的前沿”</strong></p>
+  <p>　　“先进制造业和现代服务业比翼齐飞，成为中国集群式创新的前沿。”APEC会议期间，习近平总书记这样介绍深圳。</p>
+  <p>　　今年前三季度，深圳高技术制造业、先进制造业增加值分别增长11.6%、11.9%，呈现集群式爆发态势。</p>
+  <p>　　走进坪山区湾区智联试验场，测试车正驶向百米外的障碍物，驾驶机器人自主转动方向盘，模拟避障的惊险一幕，令人惊叹。</p>
+  <p>　　“用机械控制能更准确地保证行驶精度。”中汽研科技有限公司测试人员说。这样一个试验场，组织起“测试在坪山、制造在坪山、配套在坪山”的产业闭环——2025年，坪山智能网联汽车规上工业产值达1194亿元，同比增长23.2%。</p>
+  <p>　　从南山区“机器人谷”的智能脉动，到龙岗区“数创走廊”的数字浪潮；从坪山区“BT大道”的基因密码，再到盐田区“临港产业带”的蓝色未来……一个个产业集群地标涌现的背后，是深圳创新生态的托举。</p>
+  <p>　　先进制造业和现代服务业不仅比翼齐飞，而且相互赋能，引燃更多集群式创新。在深圳光明区的联想集团南方智能制造基地里，戴盟机器人正在应用基地提供的全流程人工智能改造方案，在基地的转型服务方案下实现两周完成一轮试产，生产效率提升20%，制造成本降低10%。</p>
+  <p>　　“深圳大力发展现代物流、数字服务等现代服务业，通过构建高端制造业与高端服务业协同发展的产业生态，推动产业集群向全球中高端攀升。”深圳大学粤港澳大湾区新兴产业发展研究院院长龚晓峰说。</p>
+  <p>　　“要做好科技金融这篇文章，引导金融资本投早、投小、投长期、投硬科技。”</p>
+  <p>　　资本越有耐心，产业越有耐力。深圳设立全国规模最大的天使类政府引导基金——天使母基金，坚持投早、投小、投长期、投硬科技。截至2025年底，累计签约84只天使子基金，培育专精特新“小巨人”企业137家、国家级高新技术企业794家，助力创新企业聚木成林。</p>
+  <p>　　今年9月，“深圳—香港—广州”创新集群蝉联全球百强创新集群榜首。</p>
+  <p>　　一场跨城创新接力，清晰展现这一集群优势。前海深港青年梦工场内，大乙半导体创始人黄明欣保持着双城往返的节奏：一边在香港大学实验室做芯片热管理仿真研究，一边在深圳跟进样品试制、良率调试。“港大拥有顶尖的科研团队，但缺乏工程化的中试平台和成熟供应链，深圳刚好补上这一环。”黄明欣说。</p>
+  <p>　　这家专攻芯片热管理的企业，把基础研究放在香港，把孵化、中试放在深圳，把量产交付接入珠三角制造体系与汽车供应链，只用两年多，就完成从实验室样品到量产交付的跨越。</p>
+  <p>　　创新集群的纵深，在时空里延展。</p>
+  <p>　　设施跨城联通，广深港澳科技创新走廊上，光明科学城合成生物大设施运行机时超10万小时，与松山湖科学城协同提升湾区科研能力；</p>
+  <p>　　机制跨域相融，西丽湖国际科教城里，香港中文大学（深圳）、深圳理工大学等新型高校与国际学者对话，人才引进机制、知识产权保护不断优化，让全球智力“引得进、留得住、用得好”……</p>
+  <p>　　“一批世界级的企业和产业集群在深崛起，构筑了深圳产业创新发展基本盘。”深圳市发展和改革委员会有关负责人表示，深圳已有超过50种产品占据全球市场份额第一、200多种产品占据全国市场份额第一。</p>
+  <p>　　产业形态几经蝶变，发展能级不断跃升，始终不变的，是深圳人对创新的不懈追求。</p>
+  <p>　　“要坚定不移实施创新驱动发展战略，培育新动能，提升新势能，建设具有全球影响力的科技和产业创新高地。”</p>
+  <p>　　科技日新月异，创新没有止境。锚定科技强国的战略目标，一个矢志创新的深圳必将持续激发创造活力。</p>
+  <p>　　（本报记者武少民、吴齐强、赵展慧、贺林平、喻思南、齐志明、蒋雪鸿，深圳特区报记者吴德群、闻坤、邹媛、尹传刚、徐松、李跃）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-28 00:00:00:0</date><author>本报记者  深圳特区报记者</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193551</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193551.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/28/content_30193551.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “创新是深圳的活力所在” </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> “创新是深圳的活力所在” </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  深圳特区报记者
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月28日</span>&nbsp;第&nbsp;03&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　“促进亚太共同繁荣，要激发创新增长动力”“创新是引领发展的第一动力”“以创新聚增长之势”……深圳APEC会议期间，习近平总书记始终关注创新。</p><p>　　“创新是深圳的活力所在。”从出口加工到自主研发，从“世界工厂”到创新之城，今天的深圳，每年国际专利申请量近2万件，先进制造业和现代服务业比翼齐飞，成为中国集群式创新的前沿。</p><p>　　行走在深圳，深切感受到科技星火璀璨、创新活力奔涌。光明科学城，深圳合成生物研究重大科技基础设施实验室，正在开展大规模、自动化、高通量技术研究；几十公里外，荣耀公司150米智能产线，每18.5秒就有一部手机下线……</p><p>　　创新，是深圳鲜明的城市品格。这座敢闯敢试的年轻城市，主动创新求变，推进高水平科技自立自强，为高质量发展注入源源不断活力。</p><p><strong>　　“从‘世界工厂’到创新之城”</strong></p><p>　　“要以更大力度、更实举措加强基础研究，提升我国原始创新能力，进一步打牢科技强国建设根基。”</p><p>　　光明科学城，国家超级计算深圳中心机房里，蓝色机柜整齐排列，构成了一座算力奔腾不息的“超级工厂”。</p><p>　　当地时间11月17日，新一期全球超算TOP500榜单在美国芝加哥发布，国家超级计算深圳中心“灵晟”超算系统蝉联世界第一。</p><p>　　“这标志着我国超算领域突破国外技术封锁、构建自主可控软硬件体系的历史性跨越。”国家超级计算深圳中心主任、“灵晟”超算系统总设计师卢宇彤说。</p><p>　　从以前“有没有”，到现在“能不能引领”，背后是一座城市主动打破路径依赖的创新突破。</p><p>　　政策的和风，吹暖春水。</p><p>　　1987年，深圳率先发布《关于鼓励科技人员兴办民间科技企业的暂行规定》的“18号文”，这是中国首份民营科技企业“准生证”。</p><p>　　1993年，深圳主动放弃加工贸易红利，停止登记“三来一补”企业；1995年，深圳明确以高新技术产业为先导，引导企业建立研发机构提升自主创新能力……一项项改革举措，激荡创新潮涌。</p><p>　　“40多年来，深圳长期坚持强化企业创新主体地位，形成了企业自主创新的特色格局，这也是其从‘世界工厂’到创新之城的关键密码。”上海交通大学深圳行业研究院、中国发展研究院研究员陈宪说。</p><p>　　南方科技大学，机器人研究院实验室内，一款全新的变胞机器人正跟着音乐“跳舞”，它既可以蜷成一团钻进狭窄的空间，也能舒展出4只“脚”，灵活地攀爬台阶。</p><p>　　“灵感源于一个生产线上的香水盒。”南方科技大学机器人研究院院长戴建生说，用数学模型描述折纸盒的轨迹，从而研究出变胞机构，让机器人变形更适应自然条件和工作需求。</p><p>　　类似变胞足式机器人这样基于产业需求的创新，在深圳遍地开花。华大集团发布多模态片上脑机交互系统，可在芯片上实现神经元细胞“培养—记录—调控”全流程；中国科学院深圳先进技术研究院团队设计了一个小球，通过光照把二氧化碳变成糖和淀粉，人工光合作用领域再迎突破……</p><p>　　中国（深圳）综合开发研究院公共经济研究所所长汪云兴说，市场牵引科技创新，反向驱动工程、技术与科学，这种模式让深圳迅速崛起为全球产业创新高地。</p><p>　　“中子就像一个‘穿墙侠’，借助这个探索材料微观世界的‘侦探工具’，科学家可以快速筛选出具有理想结构的材料，极大提高了新材料研发的效率。”深圳材料基因组大科学装置中子谱仪平台负责人韩松柏说，两年来，大科学装置完成1500多个样品的中子表征测试，服务国内外50多家高校、科研院所与企业用户。</p><p>　　基础研究底盘愈发“壮实”。深圳聚焦信息、生命、材料等重点领域，已建成合成生物研究、脑解析与脑模拟、材料基因组、鹏城实验室等各类创新平台载体超4000家，形成了“国家实验室+全国重点实验室+省实验室+大科学装置”的梯次平台体系。</p><p>　　建制度基石，锻造强大“硬核”实力。出台《深圳经济特区科技创新条例》，在全国率先以立法形式保障基础研究投入；深圳市自然科学基金委员会揭牌成立，推动构建更加多元开放的基础研究合作模式；加大对基础研究和应用基础研究的投入力度，努力实现更多“从0到1”的原创突破。<br></p><p>　　深圳全社会研发投入强度达7.1%，位于全国城市前列；国家高新技术企业突破2.6万家，密度居全国第一……深圳创新之城的底色越擦越亮。</p><p><strong>　　“打造具有全球影响力的产业科技创新中心”</strong></p><p>　　“要强化企业主体地位，推进创新链产业链资金链人才链深度融合，不断提高科技成果转化和产业化水平，打造具有全球影响力的产业科技创新中心。”</p><p>　　深圳APEC会议前夕，习近平总书记在广东中山市翠亨新区的湾区未来科技城考察时强调：“下大气力推动科技创新和产业创新深度融合，不断迈出推动高质量发展新步伐。”</p><p>　　科技创新与产业创新深度融合，关键在打通从实验室到生产线的转化通道。“从1到100”的产业跨越，在深圳，有时只有“一墙之隔”。</p><p>　　在南山智造红花岭基地，货车沿楼宇间的螺旋盘道直接开到5层厂房门口，深圳市速腾聚创科技有限公司的生产线就在楼里。</p><p>　　全自动生产线上，100多台设备、覆盖70多道工序，每8秒下线一件激光雷达产品。“有了激光雷达这双‘眼睛’，机器人才能看清周边环境。”市场部总监谢阗地拿起刚下线的新产品演示。</p><p>　　在寸土寸金的深圳，如何提升产学研的集成效率？“工业上楼”提供了新思路。“楼层平均承重超过1吨，重型设备也能上楼。”基地运营方深汇通公司负责人黄小军说，“这样我们能够把机器人产业链企业装进一个楼，上下楼就是上下游。”</p><p>　　在地图上俯瞰这条10公里的“机器人谷”产业带，自东向西，上游的南方科技大学、中国科学院深圳先进技术研究院等高校院所，下游的速腾聚创、优必选等200多家制造企业，串珠成链，从研发、中试到生产，车程不过半小时。</p><p>　　90%以上的研发机构设立在企业、90%以上的研发人员集中在企业、90%以上的职务发明专利出自企业……在深圳的创新舞台上，企业是绝对的主角。</p><p>　　瞄准未来科技和产业发展制高点，企业为创新筑起新支柱。华为、腾讯提早布局，量子信息产业发展水平居我国第一梯队；比亚迪手握7万多个专利，引领全球新能源汽车风向标；大疆打造核心算法的“飞行密码”，牢牢占据全球消费无人机行业的第一把交椅……今年前三季度，深圳3D打印设备、工业机器人、锂离子电池产量分别增长77.8%、44.1%、38.5%。</p><p>　　“离开演示环境能否稳定工作？”</p><p>　　“量产和售后如何解决？”……</p><p>　　位于南山区的粤海国际化企业服务交流中心内，一场具身智能创业项目路演正在火热进行，5个项目轮番上阵，专家评委点评指导。</p><p>　　“这里可以说是一个链接全球资源的国际会客厅。”中心工作人员罗琰说，联动各方资源为企业找资金、找人才、享政策、拓市场。</p><p>　　“强化企业科技创新主体地位”，写在这片每平方公里长出7家上市公司的街道基因里。</p><p>　　“大企业顶天立地、创新企业开天辟地、中小微企业铺天盖地”的格局愈发凸显。这里不仅有华为、腾讯、中兴等龙头企业引领，还有深耕细分领域的小微企业，以及压茬生长、生机勃勃的初创企业。</p><p><strong>　　“成为中国集群式创新的前沿”</strong></p><p>　　“先进制造业和现代服务业比翼齐飞，成为中国集群式创新的前沿。”APEC会议期间，习近平总书记这样介绍深圳。</p><p>　　今年前三季度，深圳高技术制造业、先进制造业增加值分别增长11.6%、11.9%，呈现集群式爆发态势。</p><p>　　走进坪山区湾区智联试验场，测试车正驶向百米外的障碍物，驾驶机器人自主转动方向盘，模拟避障的惊险一幕，令人惊叹。</p><p>　　“用机械控制能更准确地保证行驶精度。”中汽研科技有限公司测试人员说。这样一个试验场，组织起“测试在坪山、制造在坪山、配套在坪山”的产业闭环——2025年，坪山智能网联汽车规上工业产值达1194亿元，同比增长23.2%。</p><p>　　从南山区“机器人谷”的智能脉动，到龙岗区“数创走廊”的数字浪潮；从坪山区“BT大道”的基因密码，再到盐田区“临港产业带”的蓝色未来……一个个产业集群地标涌现的背后，是深圳创新生态的托举。</p><p>　　先进制造业和现代服务业不仅比翼齐飞，而且相互赋能，引燃更多集群式创新。在深圳光明区的联想集团南方智能制造基地里，戴盟机器人正在应用基地提供的全流程人工智能改造方案，在基地的转型服务方案下实现两周完成一轮试产，生产效率提升20%，制造成本降低10%。</p><p>　　“深圳大力发展现代物流、数字服务等现代服务业，通过构建高端制造业与高端服务业协同发展的产业生态，推动产业集群向全球中高端攀升。”深圳大学粤港澳大湾区新兴产业发展研究院院长龚晓峰说。</p><p>　　“要做好科技金融这篇文章，引导金融资本投早、投小、投长期、投硬科技。”</p><p>　　资本越有耐心，产业越有耐力。深圳设立全国规模最大的天使类政府引导基金——天使母基金，坚持投早、投小、投长期、投硬科技。截至2025年底，累计签约84只天使子基金，培育专精特新“小巨人”企业137家、国家级高新技术企业794家，助力创新企业聚木成林。</p><p>　　今年9月，“深圳—香港—广州”创新集群蝉联全球百强创新集群榜首。</p><p>　　一场跨城创新接力，清晰展现这一集群优势。前海深港青年梦工场内，大乙半导体创始人黄明欣保持着双城往返的节奏：一边在香港大学实验室做芯片热管理仿真研究，一边在深圳跟进样品试制、良率调试。“港大拥有顶尖的科研团队，但缺乏工程化的中试平台和成熟供应链，深圳刚好补上这一环。”黄明欣说。</p><p>　　这家专攻芯片热管理的企业，把基础研究放在香港，把孵化、中试放在深圳，把量产交付接入珠三角制造体系与汽车供应链，只用两年多，就完成从实验室样品到量产交付的跨越。</p><p>　　创新集群的纵深，在时空里延展。</p><p>　　设施跨城联通，广深港澳科技创新走廊上，光明科学城合成生物大设施运行机时超10万小时，与松山湖科学城协同提升湾区科研能力；</p><p>　　机制跨域相融，西丽湖国际科教城里，香港中文大学（深圳）、深圳理工大学等新型高校与国际学者对话，人才引进机制、知识产权保护不断优化，让全球智力“引得进、留得住、用得好”……</p><p>　　“一批世界级的企业和产业集群在深崛起，构筑了深圳产业创新发展基本盘。”深圳市发展和改革委员会有关负责人表示，深圳已有超过50种产品占据全球市场份额第一、200多种产品占据全国市场份额第一。</p><p>　　产业形态几经蝶变，发展能级不断跃升，始终不变的，是深圳人对创新的不懈追求。</p><p>　　“要坚定不移实施创新驱动发展战略，培育新动能，提升新势能，建设具有全球影响力的科技和产业创新高地。”</p><p>　　科技日新月异，创新没有止境。锚定科技强国的战略目标，一个矢志创新的深圳必将持续激发创造活力。</p><p>　　（本报记者武少民、吴齐强、赵展慧、贺林平、喻思南、齐志明、蒋雪鸿，深圳特区报记者吴德群、闻坤、邹媛、尹传刚、徐松、李跃）</p><!--/enpcontent--><!--enpproperty <date>2026-11-28 00:00:00:0</date><author>本报记者  深圳特区报记者</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30193551</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193551.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/28/content_30193551.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “创新是深圳的活力所在” </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> “风味”学院  对味产业（经济聚焦） </title>
+		<meta name="author" content='第010版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.803488,31.570306000000002,297.305864,31.570306000000002,297.305864,302.172919,3.803488,302.172919" shape="polygon" href="content_30193466.html"><Area coords="396.196512,30.926012749999998,308.082408,30.926012749999998,308.082408,74.09357425,308.082408,292.50854325,396.196512,292.50854325" shape="polygon" href="content_30193467.html"><Area coords="3.803488,306.03867275,395.5626,306.03867275,395.5626,572.1312445,3.803488,572.1312445" shape="polygon" href="content_30193468.html"><Area coords="308.082408,297.0185845,396.196512,297.0185845,396.196512,301.52862575,308.082408,301.52862575" shape="polygon" href="content_30193469.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/27/65254e74-0ca9-49e5-aaec-fdde143b908c.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第10版：经济
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193466.html"> “风味”学院  对味产业（经济聚焦） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193467.html"> 不只6G，新一代通信网承载“万物智联”（经济时评） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193468.html"> 鲁花集团参与制定《含花生肽肥料》团体标准 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193469.html"> 本版责编：吴  燕  韩文榕  胡  芊 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月27日
+							Fri</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_11.html">11版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_13.html">13版：记者调查</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_14.html">14版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_17.html">17版：健康</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_18.html">18版：新农村</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/27/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/27/node_10.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193467.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　为推动教育链、人才链与产业链、创新链有机衔接，实行产教融合的人才培养模式，各地建设一批各具特色的产业学院。湖北潜江，龙虾学院与企业携手培育专业人才；湖南岳阳，烧烤学院助力品牌输出、门店扩张；广西柳州，螺蛳粉产业学院牵头制定相关标准……记者在多地探访特色产业学院，看它们如何助一方风味变一方产业。</p>
+  <p>　　——编&nbsp;&nbsp;者</p>
+  <p>　　</p>
+  <p>　　湖北潜江龙虾学院——</p>
+  <p>　　校企携手，学生上岗就是主力</p>
+  <p>　　中午，走进位于湖北潜江生态龙虾城的虾皇旗舰店，大厅里坐了不少前来“嗍虾子”的食客。后厨灶台，20岁的刘宇手持铁锅、手腕轻巧翻转，金黄的米饭和鲜美的虾尾被均匀翻炒，香气扑鼻。</p>
+  <p>　　刘宇就读于江汉艺术职业学院潜江龙虾学院烹饪工艺与营养专业。“来店里跟岗实习了3个多月，不仅手劲儿大了，还能够独立做辣椒炒肉、麻辣虾球等菜品。”刘宇笑着说。</p>
+  <p>　　潜江龙虾学院成立于2017年，是一所专门围绕小龙虾全产业链培养专业技术人才的产业学院。学院立足当地特色产业，通过搭建校企合作平台、创新人才培育体系，为潜江小龙虾产业持续输送高素质、应用型技能人才。</p>
+  <p>　　“为解决职业人才供需脱节难题，从建院之初，我们就与行业企业建立紧密合作关系，保证每个专业至少有一个校企合作项目班。”潜江龙虾学院院长徐健耕介绍，比如烹饪工艺与营养专业和本地餐饮头部企业潜江虾皇餐饮服务有限公司、酒店管理与数字化运营专业与湖北文旅酒店集团、水产养殖技术专业与湖北省小龙虾产业技术研究院有限公司都合作建立了项目班。</p>
+  <p>　　酒店管理与数字化运营专业学生游雅清，就读于湖北文旅酒店集团2024级项目班。“大一、大二期间，我学习了咖啡调酒、茶艺与茶文化、中西餐摆台等理论和实训课，但是真实的工作场景更复杂。”她说，自己曾到湖北文旅酒店集团旗下的洪山宾馆见习了一周，“现实中会遇到多种情况，比如，提前点过菜、没有点菜、点套餐的客人，都需要你主动询问、一一对接需求。”虽然见习期不长，但游雅清成长了不少。</p>
+  <p>　　“我们不只教做虾，还让学生学经营、懂管理、会审美，使更多企业参与人才培养方案的制定，让学生毕业就是骨干、上岗就是主力。”江汉艺术职业学院党委书记李飞表示，潜江龙虾学院年均输送技能人才300多名，烹饪专业整体就业率达到94%以上。</p>
+  <p>　　湖南岳阳烧烤学院——</p>
+  <p>　　输出手艺，也带动产品输送</p>
+  <p>　　洞庭湖畔，岳阳烧烤学院的实训基地里炭火正旺。“凤梨牛肋条需要注意火候”“五花肉的汁水可以保留更多一些”……授课老师罗躲成耐心指导。今年，隶属于岳阳开放大学的二级院校岳阳烧烤学院正式启动招生，首期30个名额吸引了超4000人报名。经过一个月“理论+实操+实战”的系统培训，30名学员顺利毕业。</p>
+  <p>　　来自河北张家口的小伙子秦一非是首期学员之一，由单位选派来岳阳烧烤学院学习。他说：“岳阳烧烤的选料和方法和北方烧烤不一样，很有特色。学院的老师手把手教，收获满满。”</p>
+  <p>　　历经多年发展，岳阳本地烧烤门店数量多，产业体量持续增长，但存在标准模糊、人才短缺、上下游配套松散等痛点。作为聚焦烧烤产业的产教融合学院，岳阳烧烤学院正积极推动岳阳烧烤从传统的“店经济”向“链经济”转型发展。</p>
+  <p>　　岳阳开放大学副校长姜宗福介绍，岳阳市岳阳楼区政府、岳阳开放大学、岳阳市烧烤行业协会三方共建，助力打造覆盖上游供应、中游培训与标准制定、下游品牌扩张的全链条体系。</p>
+  <p>　　上游，聚焦打造标准化供应链基地。学院计划联动本地农业企业与养殖基地，共建烧烤产业园，培育牛羊肉、蔬菜等食材种植养殖基地。</p>
+  <p>　　中游，锚定人才孵化。学院牵头编写《岳阳烧烤技艺》等系统教材，采用“技能+学历”双轨模式，计划3年培养1000名烧烤新匠人。</p>
+  <p>　　下游，立足品牌输出、门店扩张。学院与500余家岳阳烧烤加盟店及头部餐饮企业建立了人才输送合作，学员结业后，可通过学院推荐的加盟店资源在多地创业。</p>
+  <p>　　看中学院的产业链优势，学员彭江从湖北专程到岳阳烧烤学院学习。“学院不局限于传授烧烤配方，也注重全产业链经营知识同步教学，让我们可以快速入门。”彭江说。</p>
+  <p>　　今年11月，“岳阳烧烤师”被认定为岳阳市特色劳务品牌。“人才向外输出的过程，也是产业链同步向外延伸的过程。”岳阳烧烤学院副院长乔彬彬介绍，学员奔赴各地开店，不再只是带走烧烤手艺，还带动岳阳预制调料、特色食材、烧烤设备等配套产品向外输送。岳阳本地烧烤门店超3000家，全产业链产值突破30亿元，带动近10万人就业。岳阳市商务局党组书记潘宏军表示，预计3年内岳阳烧烤产业链总产值将突破100亿元。</p>
+  <p>　　广西柳州螺蛳粉产业学院——</p>
+  <p>　　制定标准，用专业链服务产业链</p>
+  <p>　　走进广西柳州螺蛳粉生产集聚区，车间里机器轰鸣，流水线上一袋袋螺蛳粉整齐下线。2025年，柳州螺蛳粉全产业链销售收入达813.1亿元，同比增长7.03%，品牌价值超150亿元，销往30多个国家和地区。一碗粉能“走”这么远，秘诀在哪儿？</p>
+  <p>　　2022年11月，柳州螺蛳粉全产业链标准体系基本建成，新制修订的84项标准全部发布完毕。其中，柳州螺蛳粉产业学院牵头制定的有10项为重点标准。</p>
+  <p>　　这家2020年成立的柳州螺蛳粉产业学院，是柳州职业技术大学的第一个政校行企共建的赋能型产业学院，从标准、技术、文化、教育四方面赋能柳州螺蛳粉产业高质量发展。</p>
+  <p>　　网络营销与直播电商专业毕业的陈奇林，依托产业学院产教实践平台，大一就开始螺蛳粉直播带货。“产业学院提供了场地、设备和师资支持，让我把课堂学到的新媒体运营、直播电商知识直接对接产业需求，直播多次爆单，积累了创业的第一桶金。”他敏锐捕捉到传统袋装螺蛳粉需水煮、难以满足学生和上班族快速食用需求的痛点，立足成熟产业基础研发免煮螺蛳粉，反复调试米粉口感与汤底配方，推出开水即可冲泡的产品，创立“螺外婆”品牌。2025年该系列销量突破200万袋，企业年销售额达3000万元。</p>
+  <p>　　柳州市将标准化理念贯穿于螺蛳粉全产业链，已创建覆盖全产业链6个子体系573项标准。由柳州螺蛳粉产业学院设计的彩色“柳州螺蛳粉风味轮”，依据柳州市地方标准《柳州螺蛳粉风味轮设计与应用规范》，对米粉、汤底、酸笋等配料按照不同口感、口味、颜色、气味进行分类，仅米粉口感就有6种，将规范可视化，促进产业高质量发展。</p>
+  <p>　　标准涉及领域不止生产。近些年，柳州螺蛳粉产品远销海外，却也遇到不少译写难题。学院制定了地方标准《预包装柳州螺蛳粉外包装英文译写规范》，不仅解决了翻译混乱，更填补了产业空白。</p>
+  <p>　　</p>
+  <p>　　延伸阅读</p>
+  <p>　　“十五五”时期全国技工院校将培养培训超200万高技能人才</p>
+  <p>　　本报北京11月26日电&nbsp;&nbsp;（记者邱超奕）人力资源社会保障部等5部门近日联合印发《关于推进技工教育高质量特色发展的意见》，明确“十五五”时期，全国技工院校在校生规模和职业培训规模力争保持总体稳定，毕业生毕业去向落实率97%以上，累计培养培训高技能人才达到200万人以上。这是首次由5部门联合出台支持技工教育发展的综合性政策文件。</p>
+  <p>　　意见明确，服务高质量充分就业和终身职业技能培训，组织技工院校参与“技能照亮前程”培训行动，拓宽招生服务范围，推进人工智能赋能技工教育。深化工学一体化和校企合作，扩大工学一体化培养覆盖面，推进技工教育联盟（集团）实体化规范化运行，支持龙头企业、社会力量兴办技工教育，提升技工院校职业技能评价能力。</p>
+  <p>　　截至去年底，全国有技工院校2410所，在校生419万人，每年面向社会开展职业技能培训近600万人次。 </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-27 00:00:00:0</date><author>本报记者  范昊天  杨  迅  祝佳祺</author><subtitle></subtitle><introtitle><p> 主打潜江小龙虾、岳阳烧烤、柳州螺蛳粉 </p></introtitle><keyword></keyword><paperarticleid>30193466</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193466.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/27/content_30193466.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “风味”学院  对味产业（经济聚焦） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3><p> 主打潜江小龙虾、岳阳烧烤、柳州螺蛳粉 </p></h3>
+						<h1><p> “风味”学院  对味产业（经济聚焦） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者  范昊天  杨  迅  祝佳祺
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月27日</span>&nbsp;第&nbsp;10&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　为推动教育链、人才链与产业链、创新链有机衔接，实行产教融合的人才培养模式，各地建设一批各具特色的产业学院。湖北潜江，龙虾学院与企业携手培育专业人才；湖南岳阳，烧烤学院助力品牌输出、门店扩张；广西柳州，螺蛳粉产业学院牵头制定相关标准……记者在多地探访特色产业学院，看它们如何助一方风味变一方产业。</p><p>　　——编&nbsp;&nbsp;者</p><p>　　</p><p>　　湖北潜江龙虾学院——</p><p>　　校企携手，学生上岗就是主力</p><p>　　中午，走进位于湖北潜江生态龙虾城的虾皇旗舰店，大厅里坐了不少前来“嗍虾子”的食客。后厨灶台，20岁的刘宇手持铁锅、手腕轻巧翻转，金黄的米饭和鲜美的虾尾被均匀翻炒，香气扑鼻。</p><p>　　刘宇就读于江汉艺术职业学院潜江龙虾学院烹饪工艺与营养专业。“来店里跟岗实习了3个多月，不仅手劲儿大了，还能够独立做辣椒炒肉、麻辣虾球等菜品。”刘宇笑着说。</p><p>　　潜江龙虾学院成立于2017年，是一所专门围绕小龙虾全产业链培养专业技术人才的产业学院。学院立足当地特色产业，通过搭建校企合作平台、创新人才培育体系，为潜江小龙虾产业持续输送高素质、应用型技能人才。</p><p>　　“为解决职业人才供需脱节难题，从建院之初，我们就与行业企业建立紧密合作关系，保证每个专业至少有一个校企合作项目班。”潜江龙虾学院院长徐健耕介绍，比如烹饪工艺与营养专业和本地餐饮头部企业潜江虾皇餐饮服务有限公司、酒店管理与数字化运营专业与湖北文旅酒店集团、水产养殖技术专业与湖北省小龙虾产业技术研究院有限公司都合作建立了项目班。</p><p>　　酒店管理与数字化运营专业学生游雅清，就读于湖北文旅酒店集团2024级项目班。“大一、大二期间，我学习了咖啡调酒、茶艺与茶文化、中西餐摆台等理论和实训课，但是真实的工作场景更复杂。”她说，自己曾到湖北文旅酒店集团旗下的洪山宾馆见习了一周，“现实中会遇到多种情况，比如，提前点过菜、没有点菜、点套餐的客人，都需要你主动询问、一一对接需求。”虽然见习期不长，但游雅清成长了不少。</p><p>　　“我们不只教做虾，还让学生学经营、懂管理、会审美，使更多企业参与人才培养方案的制定，让学生毕业就是骨干、上岗就是主力。”江汉艺术职业学院党委书记李飞表示，潜江龙虾学院年均输送技能人才300多名，烹饪专业整体就业率达到94%以上。</p><p>　　湖南岳阳烧烤学院——</p><p>　　输出手艺，也带动产品输送</p><p>　　洞庭湖畔，岳阳烧烤学院的实训基地里炭火正旺。“凤梨牛肋条需要注意火候”“五花肉的汁水可以保留更多一些”……授课老师罗躲成耐心指导。今年，隶属于岳阳开放大学的二级院校岳阳烧烤学院正式启动招生，首期30个名额吸引了超4000人报名。经过一个月“理论+实操+实战”的系统培训，30名学员顺利毕业。</p><p>　　来自河北张家口的小伙子秦一非是首期学员之一，由单位选派来岳阳烧烤学院学习。他说：“岳阳烧烤的选料和方法和北方烧烤不一样，很有特色。学院的老师手把手教，收获满满。”</p><p>　　历经多年发展，岳阳本地烧烤门店数量多，产业体量持续增长，但存在标准模糊、人才短缺、上下游配套松散等痛点。作为聚焦烧烤产业的产教融合学院，岳阳烧烤学院正积极推动岳阳烧烤从传统的“店经济”向“链经济”转型发展。</p><p>　　岳阳开放大学副校长姜宗福介绍，岳阳市岳阳楼区政府、岳阳开放大学、岳阳市烧烤行业协会三方共建，助力打造覆盖上游供应、中游培训与标准制定、下游品牌扩张的全链条体系。</p><p>　　上游，聚焦打造标准化供应链基地。学院计划联动本地农业企业与养殖基地，共建烧烤产业园，培育牛羊肉、蔬菜等食材种植养殖基地。</p><p>　　中游，锚定人才孵化。学院牵头编写《岳阳烧烤技艺》等系统教材，采用“技能+学历”双轨模式，计划3年培养1000名烧烤新匠人。</p><p>　　下游，立足品牌输出、门店扩张。学院与500余家岳阳烧烤加盟店及头部餐饮企业建立了人才输送合作，学员结业后，可通过学院推荐的加盟店资源在多地创业。</p><p>　　看中学院的产业链优势，学员彭江从湖北专程到岳阳烧烤学院学习。“学院不局限于传授烧烤配方，也注重全产业链经营知识同步教学，让我们可以快速入门。”彭江说。</p><p>　　今年11月，“岳阳烧烤师”被认定为岳阳市特色劳务品牌。“人才向外输出的过程，也是产业链同步向外延伸的过程。”岳阳烧烤学院副院长乔彬彬介绍，学员奔赴各地开店，不再只是带走烧烤手艺，还带动岳阳预制调料、特色食材、烧烤设备等配套产品向外输送。岳阳本地烧烤门店超3000家，全产业链产值突破30亿元，带动近10万人就业。岳阳市商务局党组书记潘宏军表示，预计3年内岳阳烧烤产业链总产值将突破100亿元。</p><p>　　广西柳州螺蛳粉产业学院——</p><p>　　制定标准，用专业链服务产业链</p><p>　　走进广西柳州螺蛳粉生产集聚区，车间里机器轰鸣，流水线上一袋袋螺蛳粉整齐下线。2025年，柳州螺蛳粉全产业链销售收入达813.1亿元，同比增长7.03%，品牌价值超150亿元，销往30多个国家和地区。一碗粉能“走”这么远，秘诀在哪儿？</p><p>　　2022年11月，柳州螺蛳粉全产业链标准体系基本建成，新制修订的84项标准全部发布完毕。其中，柳州螺蛳粉产业学院牵头制定的有10项为重点标准。</p><p>　　这家2020年成立的柳州螺蛳粉产业学院，是柳州职业技术大学的第一个政校行企共建的赋能型产业学院，从标准、技术、文化、教育四方面赋能柳州螺蛳粉产业高质量发展。</p><p>　　网络营销与直播电商专业毕业的陈奇林，依托产业学院产教实践平台，大一就开始螺蛳粉直播带货。“产业学院提供了场地、设备和师资支持，让我把课堂学到的新媒体运营、直播电商知识直接对接产业需求，直播多次爆单，积累了创业的第一桶金。”他敏锐捕捉到传统袋装螺蛳粉需水煮、难以满足学生和上班族快速食用需求的痛点，立足成熟产业基础研发免煮螺蛳粉，反复调试米粉口感与汤底配方，推出开水即可冲泡的产品，创立“螺外婆”品牌。2025年该系列销量突破200万袋，企业年销售额达3000万元。</p><p>　　柳州市将标准化理念贯穿于螺蛳粉全产业链，已创建覆盖全产业链6个子体系573项标准。由柳州螺蛳粉产业学院设计的彩色“柳州螺蛳粉风味轮”，依据柳州市地方标准《柳州螺蛳粉风味轮设计与应用规范》，对米粉、汤底、酸笋等配料按照不同口感、口味、颜色、气味进行分类，仅米粉口感就有6种，将规范可视化，促进产业高质量发展。</p><p>　　标准涉及领域不止生产。近些年，柳州螺蛳粉产品远销海外，却也遇到不少译写难题。学院制定了地方标准《预包装柳州螺蛳粉外包装英文译写规范》，不仅解决了翻译混乱，更填补了产业空白。</p><p>　　</p><p>　　延伸阅读</p><p>　　“十五五”时期全国技工院校将培养培训超200万高技能人才</p><p>　　本报北京11月26日电&nbsp;&nbsp;（记者邱超奕）人力资源社会保障部等5部门近日联合印发《关于推进技工教育高质量特色发展的意见》，明确“十五五”时期，全国技工院校在校生规模和职业培训规模力争保持总体稳定，毕业生毕业去向落实率97%以上，累计培养培训高技能人才达到200万人以上。这是首次由5部门联合出台支持技工教育发展的综合性政策文件。</p><p>　　意见明确，服务高质量充分就业和终身职业技能培训，组织技工院校参与“技能照亮前程”培训行动，拓宽招生服务范围，推进人工智能赋能技工教育。深化工学一体化和校企合作，扩大工学一体化培养覆盖面，推进技工教育联盟（集团）实体化规范化运行，支持龙头企业、社会力量兴办技工教育，提升技工院校职业技能评价能力。</p><p>　　截至去年底，全国有技工院校2410所，在校生419万人，每年面向社会开展职业技能培训近600万人次。 </p><!--/enpcontent--><!--enpproperty <date>2026-11-27 00:00:00:0</date><author>本报记者  范昊天  杨  迅  祝佳祺</author><subtitle></subtitle><introtitle><p> 主打潜江小龙虾、岳阳烧烤、柳州螺蛳粉 </p></introtitle><keyword></keyword><paperarticleid>30193466</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/27/content_30193466.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/27/content_30193466.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> “风味”学院  对味产业（经济聚焦） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

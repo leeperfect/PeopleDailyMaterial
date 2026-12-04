@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 从三张表看开放新图景（活力中国调研行） </title>
+		<meta name="author" content='第001版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="3.52,97.635,194.68,97.635,194.68,375.0725,3.52,375.0725" shape="polygon" href="content_30193781.html"><Area coords="396.48,45.885,396.48,3.565,205.32,3.565,205.32,45.885,205.32,87.055,396.48,87.055" shape="polygon" href="content_30193782.html"><Area coords="205.32,97.635,396.48,97.635,396.48,276.2875,205.32,276.2875" shape="polygon" href="content_30193783.html"><Area coords="205.32,285.7175,396.48,285.7175,396.48,430.3875,205.32,430.3875" shape="polygon" href="content_30193784.html"><Area coords="95.56,398.5899999999999,95.56,384.445,3.52,384.445,3.52,398.5899999999999,3.52,430.3875,95.56,430.3875" shape="polygon" href="content_30193785.html"><Area coords="194.68,398.5899999999999,194.68,384.445,106.2,384.445,106.2,398.5899999999999,106.2,430.3875,194.68,430.3875" shape="polygon" href="content_30193786.html"><Area coords="3.52,440.9100000000001,396.48,440.9100000000001,396.48,571.435,3.52,571.435" shape="polygon" href="content_30193787.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202611/30/fa0f36c7-b6ec-416a-b16b-90693dd13f3b.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第01版：要闻
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30193781.html"> 把法律交给人民  让法治深入人心 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193782.html"> 《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193783.html"> 从三张表看开放新图景（活力中国调研行） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193784.html"> 图片报道 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193785.html"> 前10月电力市场交易电量同比增长18.3% </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193786.html"> 前10月快递业务收入同比增长6.6% </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30193787.html"> “把握好新闻工作的基点” </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年11月30日
+							Mon</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_07.html">07版：读者来信</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_10.html">10版：经济</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_11.html">11版：文化</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_13.html">13版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_14.html">14版：体育</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_17.html">17版：综合</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_18.html">18版：财经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_19.html">19版：科技</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202611/30/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202611/30/node_01.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+								<a class="preart" href="content_30193782.html">
+									<span> 上一篇</span>
+								</a>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30193784.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p>　　中国的发展离不开世界，世界的繁荣也需要中国。</p>
+  <p>　　习近平总书记强调：“要不断扩大高水平对外开放，深度参与全球产业分工和合作，用好国内国际两种资源，拓展中国式现代化的发展空间。”</p>
+  <p>　　从塞上江南到八桂大地，再到南海之滨，中国扩大高水平对外开放的步伐坚定不移——</p>
+  <p>　　今年前10月，宁夏外贸进出口总值222.1亿元，同比增长27.5%；今年前10月，广西外贸进出口总值7244.1亿元，对东盟进出口占外贸总值的50.6%；海南自贸港启动全岛封关运作以来，新增外资企业、新增备案外贸企业数量同比分别增长超过31%、47%……</p>
+  <p>　　宁夏、广西、海南三地立足自身优势，用好国内国际两个市场、两种资源，不断推进制度创新、基础设施互联互通和产业协同发展。一张张时间表、里程表、订单表，记录着开放提速、发展空间拓展、合作深化的足迹，也勾勒出中国与世界互利共赢的新图景。</p>
+  <p><strong>　　时间表，见证开放速度</strong></p>
+  <p>　　观察开放的速度，可以从一张张时间表入手。</p>
+  <p>　　“以前加工增值产品销往内地才能免关税，现在符合条件的产品在岛内销售同样适用，政策优化落地的速度比我们预想的更快。”看着装有加工增值享惠产品的货车驶出厂区，万特制药（海南）有限公司供应链经理何霞说。</p>
+  <p>　　根据加工增值免关税政策，对海南自由贸易港内鼓励类产业企业生产的含进口料件在海南自由贸易港加工增值达到或超过30%的货物，从海南自由贸易港进入内地免征进口关税，照章征收进口环节增值税和消费税。2021年7月，该项政策在洋浦保税港区率先试点；2024年11月，扩大至全岛试点；2025年12月，海南自贸港启动全岛封关运作，政策进一步优化。</p>
+  <p>　　政策适用范围不断拓展，企业享惠空间进一步扩大。政策实施5年来，享惠货物内销货值121.2亿元，免征关税9.2亿元，覆盖11个行业领域。</p>
+  <p>　　政策落地的时间表清晰地标注了海南持续扩大高水平对外开放的步伐。在宁夏和广西，记者也看到了类似的场景。</p>
+  <p>　　在宁夏银川综合保税区，一家农企生产的果蔬萃取汁即将发往海外。货物无需在仓库、卡口之间来回转运，在库即可办结海关手续，通过“一单到底”完成申报，实现非保税货物与保税货物状态“一键切换”。</p>
+  <p>　　变化来自“区内直转”业务。过去，非保税货物与保税货物转换监管状态，需要实货进出卡口，办理下来需要约半天时间；如今，企业通过报关手续直接核增、核减海关账册，无须货物实际进出卡口，20分钟左右即可办结。</p>
+  <p>　　“从仓库到码头，少了等待和搬运，出货安排也更灵活。”该企业相关负责人董元高说，流程简化，提升了货物流转效率，也让企业经营安排更加灵活。</p>
+  <p>　　这张不断压缩的货物流转时间表，见证了出口监管流程的高效运转。而通关查验的时间表里，则蕴藏着技术支撑的智慧协同。</p>
+  <p>　　刷证件、按指纹、人脸识别，后台完成信息核验后，栏杆抬起，车辆顺利通行。“太方便了！现在我们也可以实现快捷通关。”驶出广西凭祥友谊关口岸，越南籍司机阮文雄竖起大拇指。</p>
+  <p>　　“过去人工查验一辆出入境货车及司机信息平均耗时约1分钟，如今最快能在15秒以内。”友谊关边检站执勤二队副队长刘德文介绍，2026年初，边检快捷通关新政策实施，越南籍司机及其驾驶货车提前完成备案等前置环节后，可快速完成边检查验。</p>
+  <p>　　提速的背后，是技术与流程的协同创新。近年来，友谊关口岸搭建起高效快捷通关模式，融合人工智能、生物识别、数据交互等技术，实现证件读取、指纹采集、人脸识别和后台智能比对。截至今年10月上旬，友谊关快捷通关模式累计验放出入境车辆超过260万辆次。</p>
+  <p>　　从政策落地到出口监管、再到快捷通关，时间的每一次压缩，都在为企业打开更大的利润空间和更稳的市场预期。</p>
+  <p><strong>　　里程表，丈量开放广度</strong></p>
+  <p>　　交通运输的里程表，意味着可到达的远方。对中国来说，各式运输的里程表里铺展的是开放的广度。公路、铁路、海路如同血脉，使经过的地方变成开放的前沿。</p>
+  <p>　　看公路，助力宁夏从内陆腹地转变为跨境直达的枢纽。</p>
+  <p>　　近日，一辆装载着鲜花的TIR（国际公路运输系统）运输车辆，从银川综合保税区启程，预计5天后抵达吉尔吉斯斯坦比什凯克。</p>
+  <p>　　TIR运输实行“一次申报、一车到底”，货物途中无需中途换车，可提供门到门运输服务。“与空运相比，这一模式物流成本更低，时效优于铁路，综合物流成本可降低约30%。”银川综保区通关服务中心负责人马丽介绍。</p>
+  <p>　　从2020年宁夏首趟“一带一路”跨境电商国际卡车班列发车，到今年初完成全国首批“TIR+保税”模式运输订单，宁夏不断拓展国际卡车运输应用场景。目前，经银川综合保税区国际公路运输的货物，可以通达欧亚30多个TIR缔约国。</p>
+  <p>　　看铁路，推动广西的制造基地，以最快速度、最优方式融入国际市场。</p>
+  <p>　　走进广西柳州铁路港7号、8号线边仓库，上汽通用五菱汽车股份有限公司生产的发动机、底盘等汽车零部件，即将搭乘铁海联运班列运往海外工厂，重新组装成整车。</p>
+  <p>　　“从海外订单、物料打包到成品发运，我们已经实现全流程作业。”上汽通用五菱宝骏基地物流高级经理梁德重介绍，前置仓投用后，单班最大产能达105箱。</p>
+  <p>　　仓库建到铁路港，生产与物流衔接得更紧密。柳州铁路港已建成7条铁路专用线，集装箱设计作业能力达100万标箱/年，总运量能力达1500万吨/年。南向连接东盟、北向衔接欧亚、东向通达粤港澳大湾区，铁路通道为柳州制造拓展了出海选择。</p>
+  <p>　　数据显示，截至今年10月，西部陆海新通道铁海联运班列年内集装箱运输量突破100万标箱。</p>
+  <p>　　看海路，促进海南的港口航线，密集地向全球发散。</p>
+  <p>　　11月1日，夜幕降临后，洋浦国际集装箱码头灯火通明。随着“舟润浙江”轮平稳驶离，“洋浦—林查班”集装箱航线成功首航。</p>
+  <p>　　“它进一步补齐了洋浦港面向中南半岛的支线运力，让海南自贸港和RCEP国家之间的货物周转更快、物流成本更低。”海南港航国际港务有限公司中控室副主任戴金位站在码头，见证了这一刻。</p>
+  <p>　　这条新航线本次装卸集装箱2436标箱。来自青岛、日照、厦门等地的货物在洋浦港集聚分拨，直抵泰国林查班港；产自东南亚的热带农产品与原料，也可依托这条通道运抵洋浦港。</p>
+  <p>　　航线拓展，离不开港口基础设施的支撑。目前，洋浦国际集装箱码头6个泊位连成一线，岸线总长1970米，可接靠2.4万标箱大型集装箱船舶。截至目前，洲际大型船舶作业已突破100艘次，开通集装箱班轮航线69条。</p>
+  <p>　　通则达，一条条陆海通道将开放的广度从沿海延伸至内陆，从制造业拓展至各行各业。陆海内外联动、东西双向互济，开放的红利依靠这些通道不断释放。</p>
+  <p><strong>　　订单表，镌刻开放深度</strong></p>
+  <p>　　订单，一头连着民生，一头连着市场，牵动着供应链、价值链。如今，订单来源更加多元，市场覆盖面持续扩大，发展空间一步步拓宽。</p>
+  <p>　　循着坚果香，走进广西百色靖西卓越食品有限公司，来自东盟国家的腰果经过清洗、风干、炒制、脱皮等工序，进入包装车间，经过质量检验后发往国内市场。“我们的工厂建在龙邦口岸边上，运输成本低，原料也更新鲜。”企业负责人陈斯福说。</p>
+  <p>　　原料从东盟来，加工在广西完成，产品销往国内市场，跨境贸易与本地产业由此紧密衔接，广西正立足毗邻东盟的区位优势，推动原料供应、生产加工、仓储物流和市场销售协同发展。</p>
+  <p>　　货物贸易的订单表，彰显出跨境原料的价值跃迁。而服务贸易的订单表，则镌刻着外资企业深耕中国市场的坚定信心。</p>
+  <p>　　海口复兴城互联网信息产业园内，海南邓白氏数据科技有限公司的员工正忙着处理企业数据。在这里，平均每3分钟就有一家中小企业申请并获得身份识别码——“邓白氏编码”，为开展出海业务做好准备。</p>
+  <p>　　总部位于美国的邓白氏，是全球知名的信息服务企业。2022年，邓白氏在海口设立全资子公司，将全球商业数据处理业务布局在海南。邓白氏中国区总裁吴广宇介绍，落户海南后，企业成为海南首家通过数据出境安全评估的企业，切身感受到制度型开放带来的发展红利。</p>
+  <p>　　“封关运作以来，企业在海南收到的邓白氏编码申请需求量上涨了超过23%，处理量较封关前增长超40%。”吴广宇说，海南自贸港数据安全有序流动、增值电信业务扩大开放等政策，与企业服务跨境贸易和企业出海的业务特点高度契合，海南正成为连接中国与全球的重要数据节点。</p>
+  <p>　　海南省商务厅公布的服务贸易企业监测数据显示，今年前三季度，海南省服务进出口569.5亿元，同比增长11.7%。</p>
+  <p>　　随着中国智造的国际影响力不断提升，技术出海蓬勃发展，技术合作订单表接踵而来。</p>
+  <p>　　位于吴忠市的宁夏鑫浩源生物科技股份有限公司生产车间，反应罐平稳运转。工作人员取样、检测、记录，牛骨中的胶原经过酶解，逐步变成小分子肽。</p>
+  <p>　　“这套工艺和生产线，很快将在埃及落地。”鑫浩源负责人逯益民说，去年中国—阿拉伯国家博览会技术转移与创新合作交流会上，鑫浩源与一家埃及企业签约，将在埃及建设骨明胶和胶原蛋白肽生产线，计划年产骨明胶3000吨、胶原蛋白肽1000吨。</p>
+  <p>　　技术合作的推进，离不开平台支撑。据了解，中国—阿拉伯国家技术转移中心自2015年成立以来，累计发布1300余项先进实用技术成果，推动签订109项科技合作协议，推动智能节水灌溉、智慧农业、农产品加工等技术在埃及、沙特、阿联酋等国家落地转化。</p>
+  <p>　　三张表，记录着开放的速度、广度与深度，也映照着中国与世界互利共赢的生动实践。以更高水平开放汇聚发展合力，以更深层次合作拓展共赢空间，越来越多的国家、企业和市场参与其中，共同奏响开放合作的“交响乐”，让发展的乐章越唱越响。</p>
+  <p>　　（本报记者刘乐艺、张一琪、李维俊、张文、陈熙芮、钱一彬、曹文轩、董泽扬）</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>本报记者</author><subtitle></subtitle><introtitle><p> 宁夏、广西、海南持续扩大对外开放 </p></introtitle><keyword></keyword><paperarticleid>30193783</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193783.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193783.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 从三张表看开放新图景（活力中国调研行） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3><p> 宁夏、广西、海南持续扩大对外开放 </p></h3>
+						<h1><p> 从三张表看开放新图景（活力中国调研行） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							本报记者
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年11月30日</span>&nbsp;第&nbsp;01&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p>　　中国的发展离不开世界，世界的繁荣也需要中国。</p><p>　　习近平总书记强调：“要不断扩大高水平对外开放，深度参与全球产业分工和合作，用好国内国际两种资源，拓展中国式现代化的发展空间。”</p><p>　　从塞上江南到八桂大地，再到南海之滨，中国扩大高水平对外开放的步伐坚定不移——</p><p>　　今年前10月，宁夏外贸进出口总值222.1亿元，同比增长27.5%；今年前10月，广西外贸进出口总值7244.1亿元，对东盟进出口占外贸总值的50.6%；海南自贸港启动全岛封关运作以来，新增外资企业、新增备案外贸企业数量同比分别增长超过31%、47%……</p><p>　　宁夏、广西、海南三地立足自身优势，用好国内国际两个市场、两种资源，不断推进制度创新、基础设施互联互通和产业协同发展。一张张时间表、里程表、订单表，记录着开放提速、发展空间拓展、合作深化的足迹，也勾勒出中国与世界互利共赢的新图景。</p><p><strong>　　时间表，见证开放速度</strong></p><p>　　观察开放的速度，可以从一张张时间表入手。</p><p>　　“以前加工增值产品销往内地才能免关税，现在符合条件的产品在岛内销售同样适用，政策优化落地的速度比我们预想的更快。”看着装有加工增值享惠产品的货车驶出厂区，万特制药（海南）有限公司供应链经理何霞说。</p><p>　　根据加工增值免关税政策，对海南自由贸易港内鼓励类产业企业生产的含进口料件在海南自由贸易港加工增值达到或超过30%的货物，从海南自由贸易港进入内地免征进口关税，照章征收进口环节增值税和消费税。2021年7月，该项政策在洋浦保税港区率先试点；2024年11月，扩大至全岛试点；2025年12月，海南自贸港启动全岛封关运作，政策进一步优化。</p><p>　　政策适用范围不断拓展，企业享惠空间进一步扩大。政策实施5年来，享惠货物内销货值121.2亿元，免征关税9.2亿元，覆盖11个行业领域。</p><p>　　政策落地的时间表清晰地标注了海南持续扩大高水平对外开放的步伐。在宁夏和广西，记者也看到了类似的场景。</p><p>　　在宁夏银川综合保税区，一家农企生产的果蔬萃取汁即将发往海外。货物无需在仓库、卡口之间来回转运，在库即可办结海关手续，通过“一单到底”完成申报，实现非保税货物与保税货物状态“一键切换”。</p><p>　　变化来自“区内直转”业务。过去，非保税货物与保税货物转换监管状态，需要实货进出卡口，办理下来需要约半天时间；如今，企业通过报关手续直接核增、核减海关账册，无须货物实际进出卡口，20分钟左右即可办结。</p><p>　　“从仓库到码头，少了等待和搬运，出货安排也更灵活。”该企业相关负责人董元高说，流程简化，提升了货物流转效率，也让企业经营安排更加灵活。</p><p>　　这张不断压缩的货物流转时间表，见证了出口监管流程的高效运转。而通关查验的时间表里，则蕴藏着技术支撑的智慧协同。</p><p>　　刷证件、按指纹、人脸识别，后台完成信息核验后，栏杆抬起，车辆顺利通行。“太方便了！现在我们也可以实现快捷通关。”驶出广西凭祥友谊关口岸，越南籍司机阮文雄竖起大拇指。</p><p>　　“过去人工查验一辆出入境货车及司机信息平均耗时约1分钟，如今最快能在15秒以内。”友谊关边检站执勤二队副队长刘德文介绍，2026年初，边检快捷通关新政策实施，越南籍司机及其驾驶货车提前完成备案等前置环节后，可快速完成边检查验。</p><p>　　提速的背后，是技术与流程的协同创新。近年来，友谊关口岸搭建起高效快捷通关模式，融合人工智能、生物识别、数据交互等技术，实现证件读取、指纹采集、人脸识别和后台智能比对。截至今年10月上旬，友谊关快捷通关模式累计验放出入境车辆超过260万辆次。</p><p>　　从政策落地到出口监管、再到快捷通关，时间的每一次压缩，都在为企业打开更大的利润空间和更稳的市场预期。</p><p><strong>　　里程表，丈量开放广度</strong></p><p>　　交通运输的里程表，意味着可到达的远方。对中国来说，各式运输的里程表里铺展的是开放的广度。公路、铁路、海路如同血脉，使经过的地方变成开放的前沿。</p><p>　　看公路，助力宁夏从内陆腹地转变为跨境直达的枢纽。</p><p>　　近日，一辆装载着鲜花的TIR（国际公路运输系统）运输车辆，从银川综合保税区启程，预计5天后抵达吉尔吉斯斯坦比什凯克。</p><p>　　TIR运输实行“一次申报、一车到底”，货物途中无需中途换车，可提供门到门运输服务。“与空运相比，这一模式物流成本更低，时效优于铁路，综合物流成本可降低约30%。”银川综保区通关服务中心负责人马丽介绍。</p><p>　　从2020年宁夏首趟“一带一路”跨境电商国际卡车班列发车，到今年初完成全国首批“TIR+保税”模式运输订单，宁夏不断拓展国际卡车运输应用场景。目前，经银川综合保税区国际公路运输的货物，可以通达欧亚30多个TIR缔约国。</p><p>　　看铁路，推动广西的制造基地，以最快速度、最优方式融入国际市场。</p><p>　　走进广西柳州铁路港7号、8号线边仓库，上汽通用五菱汽车股份有限公司生产的发动机、底盘等汽车零部件，即将搭乘铁海联运班列运往海外工厂，重新组装成整车。</p><p>　　“从海外订单、物料打包到成品发运，我们已经实现全流程作业。”上汽通用五菱宝骏基地物流高级经理梁德重介绍，前置仓投用后，单班最大产能达105箱。</p><p>　　仓库建到铁路港，生产与物流衔接得更紧密。柳州铁路港已建成7条铁路专用线，集装箱设计作业能力达100万标箱/年，总运量能力达1500万吨/年。南向连接东盟、北向衔接欧亚、东向通达粤港澳大湾区，铁路通道为柳州制造拓展了出海选择。</p><p>　　数据显示，截至今年10月，西部陆海新通道铁海联运班列年内集装箱运输量突破100万标箱。</p><p>　　看海路，促进海南的港口航线，密集地向全球发散。</p><p>　　11月1日，夜幕降临后，洋浦国际集装箱码头灯火通明。随着“舟润浙江”轮平稳驶离，“洋浦—林查班”集装箱航线成功首航。</p><p>　　“它进一步补齐了洋浦港面向中南半岛的支线运力，让海南自贸港和RCEP国家之间的货物周转更快、物流成本更低。”海南港航国际港务有限公司中控室副主任戴金位站在码头，见证了这一刻。</p><p>　　这条新航线本次装卸集装箱2436标箱。来自青岛、日照、厦门等地的货物在洋浦港集聚分拨，直抵泰国林查班港；产自东南亚的热带农产品与原料，也可依托这条通道运抵洋浦港。</p><p>　　航线拓展，离不开港口基础设施的支撑。目前，洋浦国际集装箱码头6个泊位连成一线，岸线总长1970米，可接靠2.4万标箱大型集装箱船舶。截至目前，洲际大型船舶作业已突破100艘次，开通集装箱班轮航线69条。</p><p>　　通则达，一条条陆海通道将开放的广度从沿海延伸至内陆，从制造业拓展至各行各业。陆海内外联动、东西双向互济，开放的红利依靠这些通道不断释放。</p><p><strong>　　订单表，镌刻开放深度</strong></p><p>　　订单，一头连着民生，一头连着市场，牵动着供应链、价值链。如今，订单来源更加多元，市场覆盖面持续扩大，发展空间一步步拓宽。</p><p>　　循着坚果香，走进广西百色靖西卓越食品有限公司，来自东盟国家的腰果经过清洗、风干、炒制、脱皮等工序，进入包装车间，经过质量检验后发往国内市场。“我们的工厂建在龙邦口岸边上，运输成本低，原料也更新鲜。”企业负责人陈斯福说。</p><p>　　原料从东盟来，加工在广西完成，产品销往国内市场，跨境贸易与本地产业由此紧密衔接，广西正立足毗邻东盟的区位优势，推动原料供应、生产加工、仓储物流和市场销售协同发展。</p><p>　　货物贸易的订单表，彰显出跨境原料的价值跃迁。而服务贸易的订单表，则镌刻着外资企业深耕中国市场的坚定信心。</p><p>　　海口复兴城互联网信息产业园内，海南邓白氏数据科技有限公司的员工正忙着处理企业数据。在这里，平均每3分钟就有一家中小企业申请并获得身份识别码——“邓白氏编码”，为开展出海业务做好准备。</p><p>　　总部位于美国的邓白氏，是全球知名的信息服务企业。2022年，邓白氏在海口设立全资子公司，将全球商业数据处理业务布局在海南。邓白氏中国区总裁吴广宇介绍，落户海南后，企业成为海南首家通过数据出境安全评估的企业，切身感受到制度型开放带来的发展红利。</p><p>　　“封关运作以来，企业在海南收到的邓白氏编码申请需求量上涨了超过23%，处理量较封关前增长超40%。”吴广宇说，海南自贸港数据安全有序流动、增值电信业务扩大开放等政策，与企业服务跨境贸易和企业出海的业务特点高度契合，海南正成为连接中国与全球的重要数据节点。</p><p>　　海南省商务厅公布的服务贸易企业监测数据显示，今年前三季度，海南省服务进出口569.5亿元，同比增长11.7%。</p><p>　　随着中国智造的国际影响力不断提升，技术出海蓬勃发展，技术合作订单表接踵而来。</p><p>　　位于吴忠市的宁夏鑫浩源生物科技股份有限公司生产车间，反应罐平稳运转。工作人员取样、检测、记录，牛骨中的胶原经过酶解，逐步变成小分子肽。</p><p>　　“这套工艺和生产线，很快将在埃及落地。”鑫浩源负责人逯益民说，去年中国—阿拉伯国家博览会技术转移与创新合作交流会上，鑫浩源与一家埃及企业签约，将在埃及建设骨明胶和胶原蛋白肽生产线，计划年产骨明胶3000吨、胶原蛋白肽1000吨。</p><p>　　技术合作的推进，离不开平台支撑。据了解，中国—阿拉伯国家技术转移中心自2015年成立以来，累计发布1300余项先进实用技术成果，推动签订109项科技合作协议，推动智能节水灌溉、智慧农业、农产品加工等技术在埃及、沙特、阿联酋等国家落地转化。</p><p>　　三张表，记录着开放的速度、广度与深度，也映照着中国与世界互利共赢的生动实践。以更高水平开放汇聚发展合力，以更深层次合作拓展共赢空间，越来越多的国家、企业和市场参与其中，共同奏响开放合作的“交响乐”，让发展的乐章越唱越响。</p><p>　　（本报记者刘乐艺、张一琪、李维俊、张文、陈熙芮、钱一彬、曹文轩、董泽扬）</p><!--/enpcontent--><!--enpproperty <date>2026-11-30 00:00:00:0</date><author>本报记者</author><subtitle></subtitle><introtitle><p> 宁夏、广西、海南持续扩大对外开放 </p></introtitle><keyword></keyword><paperarticleid>30193783</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193783.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202611/30/content_30193783.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 从三张表看开放新图景（活力中国调研行） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>

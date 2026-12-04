@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="Content-Language" content="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	
+		<title> 廉者心安（文思） </title>
+		<meta name="author" content='第020版' />
+
+	<meta name="robots" content="all" />
+	<meta name="copyright" content="" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<META name='filetype' content='1'>
+	<meta name='publishedtype' content='1'>
+	<meta name='pagetype' content='1'>
+	<meta name='catalogs' content='rmrbdzb'>
+	<meta name='contentid' content='rmrbdzb_xxxxxxxx'>
+	<meta name='publishdate' content='2013-07-17'>
+	<!--优先使用 IE 最新版本和 Chrome-->
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<!--360 使用Google Chrome Frame-->
+	<meta name="renderer" content="webkit">
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/default.css" rel="stylesheet">
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/prototype.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/rmrb/mp.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/calendar2.js"></script>
+	<script language=Javascript
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/range.js"></script>
+	<script type="text/javascript"
+		src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/app.js"></script>
+	<script src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.js"></script>
+	<link href="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/swiper.min.css" rel="stylesheet">
+	<script type="text/javascript">
+		function nTabs (tabObj, obj) {
+			var tabList = document.getElementById(tabObj).getElementsByTagName("li");
+			for (i = 0; i < tabList.length; i++) {
+				if (tabList[i].id == obj.id) {
+					document.getElementById(tabObj + "_Title" + i).className = "active";
+					document.getElementById(tabObj + "_Content" + i).style.display = "block";
+				} else {
+					document.getElementById(tabObj + "_Title" + i).className = "normal";
+					document.getElementById(tabObj + "_Content" + i).style.display = "none";
+				}
+			}
+		}
+		function CopyAll () {
+
+			var obj = document.getElementById("articleContent");
+
+			if (obj != null) {
+
+				var content = obj.innerText;
+
+				window.clipboardData.setData("Text", content);
+
+				alert("复制成功");
+
+			}
+
+		}
+
+		function zoomIn () {
+			newZoom = parseInt(ozoom.style.zoom) + 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+		function zoomOut () {
+			newZoom = parseInt(ozoom.style.zoom) - 10 + '%'
+			ozoom.style.zoom = newZoom;
+		}
+
+	</script>
+	<script type="text/javascript">
+		var focus_width = 260;
+		var focus_height = 180;
+		var text_height = 20;
+		var swf_height = focus_height + text_height;
+		var pics = "";
+		var links = "";
+		var texts = "";
+		var resCount = 0;
+		function showArtPics () {
+			if (resCount > 0) {
+				pics = pics.substring(0, pics.length - 1);
+				links = links.substring(0, links.length - 1);
+				texts = texts.substring(0, texts.length - 1);
+				var content = "";
+				content += '<object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://fpdownload.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,0,0" width="' + focus_width + '" height="' + swf_height + '">';
+				content += '<param name="allowScriptAccess" value="sameDomain"><param name="movie" value="../../../tplimg/picflash.swf"><param name="quality" value="high"><param name="bgcolor" value="#ffffff">';
+				content += '<param name="menu" value="false"/><param name="wmode" value="opaque"/>';
+				content += '<param name="FlashVars" value="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '">';
+				content += '<embed src="../../../tplimg/picflash.swf" wmode="opaque" FlashVars="pics=' + pics + '&links=' + links + '&texts=' + texts + '&borderwidth=' + focus_width + '&borderheight=' + focus_height + '&textheight=' + text_height + '" menu="false" bgcolor="#ffffff" quality="high" width="' + focus_width + '" height="' + focus_height + '" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />';
+				content += '<\/object>';
+				document.getElementById("showArtPicsDiv").innerHTML = content;
+			}
+		}
+	</script>
+	<style>
+		body,
+		div {
+			font-family: '宋体';
+		}
+
+		.main .article-box .article h1,
+		.main .article-box .article h2,
+		.main .article-box .article h3 {
+			font-family: Microsoft YaHei, SimSun, sans-serif, '宋体';
+		}
+
+		.main .right-main .title {
+			font-weight: bold;
+		}
+
+		.pci_c {
+			margin: 10px auto;
+			width: 410px
+		}
+
+		table {
+			border-spacing: 0;
+		}
+
+		table td {
+			text-align: center;
+			border-spacing: 0;
+		}
+
+		.pci_c td img {
+			width: auto;
+		}
+
+		.top img {
+			padding-top: 15px;
+			margin-left: 0px;
+		}
+
+		.nav {
+			margin-right: 0;
+		}
+
+		.pci_c td {
+			width: 100%;
+		}
+
+		.pci_c td p {
+			text-align: left;
+			font-size: 14px;
+			width: auto;
+			padding-top: 15px;
+			line-height: 160%;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			text-align: center;
+			background: #d00;
+			color: #fff;
+			width: 19.5%;
+			float: left;
+			margin-bottom: 1px;
+			margin-right: 1px;
+			text-indent: 0;
+			height: 34px;
+			line-height: 34px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide a {
+			color: #fff;
+		}
+
+		.curr-news span {
+			display: inline-block;
+			color: #fff;
+			background: #d00;
+			padding: 5px 15px;
+			font-size: 16px;
+			height: 25px;
+			line-height: 25px;
+		}
+
+		.main .right-main .date-box span {
+			cursor: pointer;
+		}
+
+		.ribao,
+		.zhoubao,
+		.zazhi {
+			background: none;
+			padding: 10px 15px;
+			width: 140px;
+			z-index: 3;
+			position: absolute;
+			top: 60px;
+			left: -30px;
+			display: none;
+		}
+
+		.ribao li,
+		.zhoubao li,
+		.zazhi li {
+			border: 1px solid #e2e2e2;
+			color: #333;
+			padding: 3px 10px;
+			border-top: none;
+			width: 150px;
+			background: #fff;
+		}
+
+		.ribao li:nth-child(1),
+		.zhoubao li:nth-child(1),
+		.zazhi li:nth-child(1) {
+			border-top: 1px solid #e2e2e2;
+		}
+
+		.nav li {
+			cursor: pointer;
+		}
+
+		.ribao li a,
+		.zhoubao li a,
+		.zazhi li a {
+			color: #333;
+		}
+
+		.main .news .news-list li span {
+			font-size: 20px;
+			margin-right: 5px;
+		}
+
+		.main .article-box .art-btn span {
+			padding: 0 15px;
+		}
+
+		.main .article-box .art-btn strong {
+			font-weight: normal;
+			float: right;
+			margin-right: 15px;
+		}
+
+		.main .article-box .art-btn strong span {
+			padding: 0px;
+		}
+
+		.main .swiper-box .swiper-container .swiper-slide {
+			font-size: 12px;
+			width: 24.5%;
+		}
+		#ozoom > p{
+    line-height: 170%;
+    padding: 5px 0;
+}
+
+		/* .main .swiper-box .swiper-container .swiper-slide:nth-child(4){
+        line-height:129%;padding:8px 1% 0 1%;height:36px;width:22.5%
+    } */
+		@media (min-device-width: 320px) and (max-width: 689px),
+		(max-device-width: 480px) {
+			body {
+				overflow: auto;
+			}
+		}
+	</style>
+</head>
+
+
+	<body onLoad="initialize();initMPPage();showArtPics();">
+		<!--题图-->
+		<div class="top">
+			<div class="w1000">
+				<a href="http://www.people.com.cn" target="_blank"><img class="left"
+						src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/logo.png" alt=""></a>
+				<ul class="right nav">
+					<li id="ribao">日报
+						<ul class="ribao" id="ribaobox">
+							<li><a href='http://paper.people.com.cn/rmrb/paperindex.htm' target='_blank'>人民日报</a></li>
+							<li><a href="http://paper.people.com.cn/rmrbhwb/paperindex.htm" target="_blank">人民日报海外版</a>
+							</li>
+							<li><a href="http://www.huanqiu.com/" target="_blank">环球时报</a></li>
+							<li><a href="http://epaper.stcn.com/" target="_blank">证券时报</a></li>
+						</ul>
+					</li>
+					<li id="zhoubao">周报
+						<ul class="zhoubao" id="zhoubaobox">
+							<li><a href="http://paper.people.com.cn/gjjrb/paperindex.htm" target="_blank">国际金融报</a></li>
+							<li><a href="http://paper.people.com.cn/zgnyb/paperindex.htm" target="_blank">中国能源报</a></li>
+							<li><a href="http://paper.people.com.cn/jksb/paperindex.htm" target="_blank">健康时报</a></li>
+							<li><a href="http://paper.people.com.cn/fcyym/paperindex.htm" target="_blank">讽刺与幽默</a></li>
+							<li><a href="http://paper.people.com.cn/zgcsb/paperindex.htm" target="_blank">中国城市报</a></li>
+						</ul>
+
+					</li>
+					<li id="zazhi">杂志
+						<ul class="zazhi" id="zazhibox">
+							<li><a href="http://paper.people.com.cn/xwzx/paperindex.htm" target="_blank">新闻战线</a></li>
+							<li><a href="http://paper.people.com.cn/rmlt/paperindex.htm" target="_blank">人民论坛</a></li>
+							<li><a href="http://paper.people.com.cn/rmzk/paperindex.htm" target="_blank">人民周刊</a></li>
+							<li><a href="http://paper.people.com.cn/zgjjzk/paperindex.htm" target="_blank">中国经济周刊</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/mszk/paperindex.htm" target="_blank">民生周刊</a></li>
+							<li><a href="http://history.people.com.cn/GB/198819/index.html" target="_blank">国家人文历史</a>
+							</li>
+							<li><a href="http://paper.people.com.cn/zgby/paperindex.htm" target="_blank">中国报业</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+		</div>
+		<div class="main w1000">
+			<div class="left paper-box">
+				<div class="paper">
+					<MAP NAME="PagePicMap"><Area coords="6.339144,26.4159715,299.84152,26.4159715,299.84152,229.36793125,6.339144,229.36793125" shape="polygon" href="content_30194189.html"><Area coords="311.885896,25.77167825,396.196512,25.77167825,396.196512,420.7226355,311.885896,420.7226355" shape="polygon" href="content_30194190.html"><Area coords="3.803488,240.3208935,77.971472,240.3208935,77.971472,561.8225755,3.803488,561.8225755" shape="polygon" href="content_30194191.html"><Area coords="88.11410400000001,240.3208935,226.307448,240.3208935,226.307448,347.2733545,147.70206,347.2733545,147.70206,358.87061,88.11410400000001,358.87061" shape="polygon" href="content_30194192.html"><Area coords="240.253564,240.3208935,296.671948,240.3208935,296.671948,396.88383699999997,240.253564,396.88383699999997" shape="polygon" href="content_30194193.html"><Area coords="88.11410400000001,377.55507975,226.307448,377.55507975,226.307448,563.11115625,88.11410400000001,563.11115625" shape="polygon" href="content_30194194.html"><Area coords="237.083992,430.38701699999996,396.196512,430.38701699999996,396.196512,563.11115625,237.083992,563.11115625" shape="polygon" href="content_30194195.html"><Area coords="152.773376,349.20623424999997,222.50396,349.20623424999997,222.50396,373.04503275,152.773376,373.04503275" shape="polygon" href="content_30194196.html"></MAP>
+					<img width="400" height="575" src="../../../pic/202612/02/d9f8ac86-fca7-45bd-aabf-581cd2672418.jpg.2" border="0" USEMAP=#PagePicMap>
+				</div>
+				<div class="paper-bot">
+					<p class="left ban">
+						第20版：副刊
+					</p>
+					<!-- <p class="right btn">PDF下载</p> -->
+				</div>
+				<div class="news">
+					<p class="curr-news"><span>本版新闻</span></p>
+					<!--新样式-->
+					<ul class='news-list'>
+								<li>
+									<span>·</span>
+									<a href="content_30194189.html"> 廉者心安（文思） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194190.html"> 七块碑（寻访·长征路上的故事） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194191.html"> 皂角湾 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194192.html"> 图片报道 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194193.html"> 湖 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194194.html"> 从听不懂到离不开 </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194195.html"> 豆渣香（多味斋） </a>
+								</li>
+								<li>
+									<span>·</span>
+									<a href="content_30194196.html"> 本版责编：张珊珊 </a>
+								</li>
+					</ul>
+				</div>
+
+			</div>
+			<div class="right right-main">
+				<div class="date-box">
+					<p class="date left">
+						人民日报 <span class="newstime">2026年12月02日
+							Wed</span>
+						<span>
+							<img onClick="autoShowDate();"
+								src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/images/down.png"
+								alt="">
+						</span>
+					</p>
+					<p class="right">
+
+					</p>
+					<!-------rqdh版面导航------>
+					<div id=daydh
+						style="display:none; position:absolute; left:140px;top:30px;z-index:1000; filter:alpha(opacity=90);"
+						onmouseover="document.getElementById('daydh').style.display='block';">
+						<form name=CLD style="padding:0px;margin:0px;">
+							<table width="210" border="0" cellpadding="0" cellspacing="1" bordercolor="#007CD2"
+								bgcolor="#e0e0e0">
+								<tr>
+									<td bgcolor="#D8EFFF" style="padding: 3px;">
+										<table cellspacing=0 cellpadding=0 width="100%" align=center border=0
+											bgcolor="#D8EFFF">
+											<tr>
+												<td>
+													<table width="100%" align=center border="0" cellpadding="1"
+														cellspacing="1">
+														<tr class="default" align=center>
+															<td height=15 colspan=7 bgcolor="#FFFFFF">
+																<table width="100%" border="0" cellpadding="2"
+																	cellspacing="0">
+																	<tr align="center">
+																		<td align="left" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SY>
+																				<script language=JavaScript>
+																					for (i = 2006; i < 2051; i++)
+																						document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SY,1)" /></td>
+																		<td align="center" nowrap><img
+																				src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d1.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,0)" /></td>
+																		<td><select class=jumpmenu
+																				onChange=changeMPCld() name=SM>
+																				<script language="JavaScript">
+																					for (i = 1; i < 13; i++) document.write('<option>' + i + '</option>')
+																				</script>
+																			</select>
+																		</td>
+																		<td><img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/d.gif"
+																				width="7" height="11"
+																				style="cursor:hand;"
+																				onClick="turnpage(SM,1)" /></td>
+																		<td align="right" nowrap><strong>
+																				<font id=GZ
+																					fface="Arial, Helvetica, sans-serif">
+																				</font>
+																			</strong></td>
+																	</tr>
+																</table>
+															</td>
+														</tr>
+														<tr align=middle bgcolor="#FFFFFF" class="default">
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">日</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">一</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">二</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">三</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">四</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">五</font>
+																</b></td>
+															<td style="color: #fff;background: #d00;" align="center"
+																class="fontstyle01"><b>
+																	<font face="Arial, Helvetica, sans-serif">六</font>
+																</b> </td>
+														</tr>
+														<script type="text/JavaScript">
+															var gNum;
+															for(i=0;i<6;i++)
+															{
+																document.write('<tr align=center>');
+																for(j=0;j<7;j++)
+																{
+																	gNum = i*7+j;
+																	document.write('<td  bgcolor="#FFFFFF" class="default" align=center id="GD' + gNum +'" style="cursor: default;" width="14%"><a href="" id="CD' + gNum + '"><span class="date" style="font-family:Verdana, Arial;font-size:11px;"><font _onMouseOver="mOvr(' + gNum +')" onMouseOut="mOut()" id="SD' + gNum +'"');
+																	document.write('></font></span></a><br><font id="LD' + gNum + '" size=2 class=pt9 style=display:none></font></td>');
+																}
+																document.write('</tr>');
+															}
+														</script>
+													</table>
+												</td>
+											</tr>
+										</table>
+									</td>
+								</tr>
+								<tr>
+									<td align="center" height="22"><a href="#" onClick="autoShowDate();">关闭</a></td>
+								</tr>
+							</table>
+						</form>
+					</div>
+					<!-------rqdh版面导航END------>
+				</div>
+				<div class="swiper-box">
+					<div class="swiper-container">
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_01.html">01版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_02.html">02版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_03.html">03版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_04.html">04版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_05.html">05版：评论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_06.html">06版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_07.html">07版：要闻</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_08.html">08版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_09.html">09版：理论</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_10.html">10版：社会</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_11.html">11版：生态</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_12.html">12版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_13.html">13版：特别报道</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_14.html">14版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_15.html">15版：国际</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_16.html">16版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_17.html">17版：消费</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_18.html">18版：产经</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_19.html">19版：广告</a>
+							</div>
+							<div class="swiper-slide">
+								<a id="pageLink" href="../../../layout/202612/02/node_20.html">20版：副刊</a>
+							</div>
+					</div>
+					<!-- <div class="swiper-button-prev"></div>
+					<div class="swiper-button-next"></div> -->
+				</div>
+				<div class="article-box">
+					<div class="art-btn">
+						<span>
+							<a href="../../../layout/202612/02/node_20.html">返回目录</a>
+						</span>
+						&nbsp;&nbsp;
+						<a href="#" onclick="zoomIn();">
+							<span class="big">放大</span>
+						</a>
+						<a href="#" onclick="zoomOut();">
+							<span class="small">缩小</span>
+						</a>
+						<a href="#" onclick="CopyAll();">
+							<span>全文复制</span>
+						</a>
+						&nbsp;&nbsp;&nbsp;
+						<strong>
+							&nbsp;&nbsp;
+								<a class="preart" href="content_30194190.html">
+									<span>下一篇 </span>
+								</a>
+						</strong>
+						<div style="display:none" id="articleContent">
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> 　　潘兴嗣给周敦颐写墓志，记过一件事：周敦颐在南昌忽然暴病，昏迷了一天一夜才醒。朋友去看他，家里只有一只旧竹箱，箱里的钱不满百。潘兴嗣在此又特意加了一句：这是我亲眼所见。</p>
+  <p>　　一个做了30多年官的人，家当只有这些。他不是穷，是钱都散出去了：俸禄分给宗族，剩下的用来待客。朱熹后来写他“奉己甚约”，用的是陈述的语气，像在说一件很平常的事。</p>
+  <p>　　后人记住周敦颐，多半因为《爱莲说》。那篇119字的短文，写莲“出淤泥而不染，濯清涟而不妖”。不染是不粘，不妖是不媚。花如此，人亦如此。</p>
+  <p>　　但《爱莲说》是他的结论，不是他的道理。要懂他的“廉”，得看他怎么做事。</p>
+  <p>　　庆历年间，他在南安军任司理参军，管刑狱。有一桩案子，依法不该判死刑，转运使王逵却要重办。王逵是当时有名的酷吏，属下没人敢争。周敦颐一个人与他辩，辩了几回，王逵不听。他把手板一放，回家取出告身交还，转身要走，说：“如此尚可仕乎？杀人以媚人，吾不为也。”王逵愣住，后来反倒醒过神来，那个囚犯得以不死。</p>
+  <p>　　他的廉不是不作为的挡箭牌。在分宁，一桩积案他一问就断，县里人说“老吏不如也”。在合州，事情不经他的手，属吏不敢定。清廉与能干，在他身上是一件事——正因为不图私利，办事才敢较真。</p>
+  <p>　　熙宁三年，他提点广南东路刑狱。到端州，知州杜谘把端溪砚石垄断了，百姓叫他“杜万石”。周敦颐请朝廷立了一条禁令：在端州做官的，取砚不得超过两枚。贪风顿息。</p>
+  <p>　　两枚，这个数字值得琢磨。他没有说“不许取”，说的是“不得超过两枚”。他懂人情，也懂边界。禁令要能执行，才叫禁令。</p>
+  <p>　　他一生做的官不大，知州、通判、提点刑狱。俸禄散给宗族，妻子儿女喝稀粥，他“旷然不以为意”。忘年之交李初平去世，儿子还小，周敦颐护着灵柩送回老家安葬，此后多年一直照应李家。</p>
+  <p>　　宋代的官俸不算薄。周敦颐官阶不高，进项有限，但他把钱分出去，是主动的。这一点常被忽略：他的清贫不是处境，是选择。处境可以抱怨，选择只能自己承担。</p>
+  <p>　　这些事合起来，指向《通书》里的一个字：诚。“诚者，圣人之本。”他又说，“无欲则静虚动直”。没有非分的欲望，心就静，行就直，不必在取与不取之间反复权衡。</p>
+  <p>　　这句话值得细想。一般讲廉洁，讲的是“不能拿”“不敢拿”，靠的是外部约束。周敦颐讲的是“不必拿”。不是压抑，是免去了那个念恋。前者是堤坝，后者是上游没有洪水。</p>
+  <p>　　堤坝要有。但只有堤坝，水一直在涨。这是周敦颐对今天颇有启发的一点：廉洁的最高形态不是克制，是不动心。</p>
+  <p>　　他有一句诗，写给道州老家的亲友：“事冗不知筋力倦，官清赢得梦魂安。”事情多，不觉得累；做官清白，所以睡得安稳。这句诗没有道德优越感，也没有自我感动，只是说了一件很实在的事：清白是有回报的，回报是心安。</p>
+  <p>　　2026年10月，党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）提出：“加强新时代廉洁文化建设，丰富内容和载体，教育引导党员、干部自重自省、慎独慎微，自觉拒腐防变。”同时明确要求，“挖掘用好中华优秀传统文化中讲忠信、尚气节、知廉耻、存戒惧、重自省等道德观念”。</p>
+  <p>　　腐败治理一体推进“三不腐”——不敢腐、不能腐、不想腐，这三者不是并列关系。惩治解决“不敢”，制度解决“不能”，文化解决“不想”。前两者改的是行为，后者改的是动机。行为可以靠监督发现，动机只能靠自己守住。这就是为什么2022年中办印发的《关于加强新时代廉洁文化建设的意见》把廉洁文化建设称为“一体推进不敢腐、不能腐、不想腐的基础性工程”——它不产生直接的震慑，却决定一个人在没人看见的时候怎么选。</p>
+  <p>　　制度能划边界，不能替人做选择。同样的制度环境里，有人守得住，有人守不住。差别往往不在知不知道规矩，而在心里那杆秤怎么排。一个人把什么看得重，遇到事就怎么选。</p>
+  <p>　　这些年查处的案件里，年轻干部“早节不保”的不在少数。原因常常归结为理想信念动摇，这话不错，但太笼统。说得具体一点，是他们的价值排序里，没有一样东西比“得到”更要紧。</p>
+  <p>　　廉洁教育如果只讲后果，培养出来的是计算：值不值，划不划算，会不会被发现。计算是有临界点的——收益足够大、概率足够小，计算就会失灵。所以教育要往前推一步，推到“要不要”，而不是停在“敢不敢”。</p>
+  <p>　　文化起作用的机制，和制度也不一样。制度改变成本，文化改变默认。当一种做法在一个群体里成为默认选项，个人再做选择时，心理成本就变了。廉洁文化建设的难处正在这里：它不能靠一次动员完成，只能靠长期的示范和日常生活的浸润。</p>
+  <p>　　《决定》列的那五个词，在周敦颐身上也能找到体现。讲忠信——俸禄散给族人，答应朋友的事一定做到，李初平的身后事他管了多年。尚气节——南安那一掷，扔掉的是一块手板，也是一条仕途。知廉耻——“杀人以媚人，吾不为也”，这句话的分量落在“媚”字上：他厌恶的不只是杀人，更是为了升迁去杀人。存戒惧——端州的两枚之限，是他给权力划的一条线。重自省——《通书》里专门有一篇讲“过”，说人不怕有过，怕的是知错而不改。</p>
+  <p>　　今天重提周敦颐和他的“廉洁观”，不是把古人请上展板，而是把他解决问题的思路接过来。至少有三件事可做。</p>
+  <p>　　其一，从“清贫”讲到“算法”。讲周敦颐，容易讲成“他过得很苦”。其实他不苦。他有一首诗，算自己的日子：“芋蔬可卒岁，绢布足衣衾。饱煖大富贵，康宁无价金。”一年的菜蔬够吃，几匹布够穿，他把这叫做大富贵。他有自己的一套算法，所以不觉得亏。今天的廉洁教育要给的，正是这套算法。清苦吓不住人，想通了才拦得住人。</p>
+  <p>　　其二，从“案例”讲到“人物”。案例讲的是下场，人物讲的是活法。下场让人怕，活法让人信。</p>
+  <p>　　其三，从“家风”讲到“日常”。周敦颐不置私产，俸禄散给族人，这是他的家风，也是他的政治品格的一部分。今天讲家风，落到个人有关事项报告、廉洁家访这些具体制度上，才不至于虚。</p>
+  <p>　　在九江，周敦颐留下的东西是具体的：一座墓，一池莲，一所书院的旧址，还有一块刻着“吾后世子孙遂为九江濂溪人”的碑。这些年，当地把这些串成了一条廉洁文化线路。这类做法值得提倡，因为文化要靠可感的东西承载——人站在一块1000年的碑前，和读一份文件，感受会有所不一样。</p>
+  <p>　　而“官清赢得梦魂安”这一句，1000年过去，仍然好用。它没有许诺任何好处，只许诺一件事：睡得着。</p>
+  <p>　　廉洁文化的最终效果很具体，很生动，是一个人夜里能安睡。 </p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-12-02 00:00:00:0</date><author>王乙茜</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30194189</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202612/02/content_30194189.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202612/02/content_30194189.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 廉者心安（文思） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+					<div class="article">
+						<h3></h3>
+						<h1><p> 廉者心安（文思） </p></h1>
+						<h2></h2>
+						<p class="sec">
+							<!-- <span class="origin">人民日报</span>
+							<span class="date">(2020年02月06日 01版)</span> -->
+							王乙茜
+							<span class="date">
+								《人民日报》（<span
+									class="newstime">2026年12月02日</span>&nbsp;第&nbsp;20&nbsp;版）
+							</span>
+						</p>
+						<style>
+							.attachment {
+								margin-top: 20px;
+								text-align: center;
+							}
+							.attachment img{
+								margin:0 auto;
+							}
+							.attachment .att-content{
+								text-align:justify;
+								line-height: 140%;
+								width:90%;
+								font-size: 14px;
+								width:400px;
+								margin:10px auto 15px auto;
+							}
+						</style>
+						<div id="ozoom">
+							<!--enpcontent--><p> 　　潘兴嗣给周敦颐写墓志，记过一件事：周敦颐在南昌忽然暴病，昏迷了一天一夜才醒。朋友去看他，家里只有一只旧竹箱，箱里的钱不满百。潘兴嗣在此又特意加了一句：这是我亲眼所见。</p><p>　　一个做了30多年官的人，家当只有这些。他不是穷，是钱都散出去了：俸禄分给宗族，剩下的用来待客。朱熹后来写他“奉己甚约”，用的是陈述的语气，像在说一件很平常的事。</p><p>　　后人记住周敦颐，多半因为《爱莲说》。那篇119字的短文，写莲“出淤泥而不染，濯清涟而不妖”。不染是不粘，不妖是不媚。花如此，人亦如此。</p><p>　　但《爱莲说》是他的结论，不是他的道理。要懂他的“廉”，得看他怎么做事。</p><p>　　庆历年间，他在南安军任司理参军，管刑狱。有一桩案子，依法不该判死刑，转运使王逵却要重办。王逵是当时有名的酷吏，属下没人敢争。周敦颐一个人与他辩，辩了几回，王逵不听。他把手板一放，回家取出告身交还，转身要走，说：“如此尚可仕乎？杀人以媚人，吾不为也。”王逵愣住，后来反倒醒过神来，那个囚犯得以不死。</p><p>　　他的廉不是不作为的挡箭牌。在分宁，一桩积案他一问就断，县里人说“老吏不如也”。在合州，事情不经他的手，属吏不敢定。清廉与能干，在他身上是一件事——正因为不图私利，办事才敢较真。</p><p>　　熙宁三年，他提点广南东路刑狱。到端州，知州杜谘把端溪砚石垄断了，百姓叫他“杜万石”。周敦颐请朝廷立了一条禁令：在端州做官的，取砚不得超过两枚。贪风顿息。</p><p>　　两枚，这个数字值得琢磨。他没有说“不许取”，说的是“不得超过两枚”。他懂人情，也懂边界。禁令要能执行，才叫禁令。</p><p>　　他一生做的官不大，知州、通判、提点刑狱。俸禄散给宗族，妻子儿女喝稀粥，他“旷然不以为意”。忘年之交李初平去世，儿子还小，周敦颐护着灵柩送回老家安葬，此后多年一直照应李家。</p><p>　　宋代的官俸不算薄。周敦颐官阶不高，进项有限，但他把钱分出去，是主动的。这一点常被忽略：他的清贫不是处境，是选择。处境可以抱怨，选择只能自己承担。</p><p>　　这些事合起来，指向《通书》里的一个字：诚。“诚者，圣人之本。”他又说，“无欲则静虚动直”。没有非分的欲望，心就静，行就直，不必在取与不取之间反复权衡。</p><p>　　这句话值得细想。一般讲廉洁，讲的是“不能拿”“不敢拿”，靠的是外部约束。周敦颐讲的是“不必拿”。不是压抑，是免去了那个念恋。前者是堤坝，后者是上游没有洪水。</p><p>　　堤坝要有。但只有堤坝，水一直在涨。这是周敦颐对今天颇有启发的一点：廉洁的最高形态不是克制，是不动心。</p><p>　　他有一句诗，写给道州老家的亲友：“事冗不知筋力倦，官清赢得梦魂安。”事情多，不觉得累；做官清白，所以睡得安稳。这句诗没有道德优越感，也没有自我感动，只是说了一件很实在的事：清白是有回报的，回报是心安。</p><p>　　2026年10月，党的二十届五中全会审议通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》（以下简称《决定》）提出：“加强新时代廉洁文化建设，丰富内容和载体，教育引导党员、干部自重自省、慎独慎微，自觉拒腐防变。”同时明确要求，“挖掘用好中华优秀传统文化中讲忠信、尚气节、知廉耻、存戒惧、重自省等道德观念”。</p><p>　　腐败治理一体推进“三不腐”——不敢腐、不能腐、不想腐，这三者不是并列关系。惩治解决“不敢”，制度解决“不能”，文化解决“不想”。前两者改的是行为，后者改的是动机。行为可以靠监督发现，动机只能靠自己守住。这就是为什么2022年中办印发的《关于加强新时代廉洁文化建设的意见》把廉洁文化建设称为“一体推进不敢腐、不能腐、不想腐的基础性工程”——它不产生直接的震慑，却决定一个人在没人看见的时候怎么选。</p><p>　　制度能划边界，不能替人做选择。同样的制度环境里，有人守得住，有人守不住。差别往往不在知不知道规矩，而在心里那杆秤怎么排。一个人把什么看得重，遇到事就怎么选。</p><p>　　这些年查处的案件里，年轻干部“早节不保”的不在少数。原因常常归结为理想信念动摇，这话不错，但太笼统。说得具体一点，是他们的价值排序里，没有一样东西比“得到”更要紧。</p><p>　　廉洁教育如果只讲后果，培养出来的是计算：值不值，划不划算，会不会被发现。计算是有临界点的——收益足够大、概率足够小，计算就会失灵。所以教育要往前推一步，推到“要不要”，而不是停在“敢不敢”。</p><p>　　文化起作用的机制，和制度也不一样。制度改变成本，文化改变默认。当一种做法在一个群体里成为默认选项，个人再做选择时，心理成本就变了。廉洁文化建设的难处正在这里：它不能靠一次动员完成，只能靠长期的示范和日常生活的浸润。</p><p>　　《决定》列的那五个词，在周敦颐身上也能找到体现。讲忠信——俸禄散给族人，答应朋友的事一定做到，李初平的身后事他管了多年。尚气节——南安那一掷，扔掉的是一块手板，也是一条仕途。知廉耻——“杀人以媚人，吾不为也”，这句话的分量落在“媚”字上：他厌恶的不只是杀人，更是为了升迁去杀人。存戒惧——端州的两枚之限，是他给权力划的一条线。重自省——《通书》里专门有一篇讲“过”，说人不怕有过，怕的是知错而不改。</p><p>　　今天重提周敦颐和他的“廉洁观”，不是把古人请上展板，而是把他解决问题的思路接过来。至少有三件事可做。</p><p>　　其一，从“清贫”讲到“算法”。讲周敦颐，容易讲成“他过得很苦”。其实他不苦。他有一首诗，算自己的日子：“芋蔬可卒岁，绢布足衣衾。饱煖大富贵，康宁无价金。”一年的菜蔬够吃，几匹布够穿，他把这叫做大富贵。他有自己的一套算法，所以不觉得亏。今天的廉洁教育要给的，正是这套算法。清苦吓不住人，想通了才拦得住人。</p><p>　　其二，从“案例”讲到“人物”。案例讲的是下场，人物讲的是活法。下场让人怕，活法让人信。</p><p>　　其三，从“家风”讲到“日常”。周敦颐不置私产，俸禄散给族人，这是他的家风，也是他的政治品格的一部分。今天讲家风，落到个人有关事项报告、廉洁家访这些具体制度上，才不至于虚。</p><p>　　在九江，周敦颐留下的东西是具体的：一座墓，一池莲，一所书院的旧址，还有一块刻着“吾后世子孙遂为九江濂溪人”的碑。这些年，当地把这些串成了一条廉洁文化线路。这类做法值得提倡，因为文化要靠可感的东西承载——人站在一块1000年的碑前，和读一份文件，感受会有所不一样。</p><p>　　而“官清赢得梦魂安”这一句，1000年过去，仍然好用。它没有许诺任何好处，只许诺一件事：睡得着。</p><p>　　廉洁文化的最终效果很具体，很生动，是一个人夜里能安睡。 </p><!--/enpcontent--><!--enpproperty <date>2026-12-02 00:00:00:0</date><author>王乙茜</author><subtitle></subtitle><introtitle></introtitle><keyword></keyword><paperarticleid>30194189</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>http://paper.people.com.cn/rmrb/pc/content/202612/02/content_30194189.html</url><urlpad>http://paper.people.com.cn/rmrb/pad/content/202612/02/content_30194189.html</urlpad><siteid>1</siteid><paperid>1921</paperid><title><p> 廉者心安（文思） </p></title><liability></liability>/enpproperty-->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="bottom">
+			<div class=" clearfix w1000">
+				<div class="copyright">
+					人 民 网 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用<br>
+					Copyright &copy; 1997-2026 by www.people.com.cn all rights reserved
+				</div>
+			</div>
+		</div>
+		<div class="go-top" id="go-top">
+			<img src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/go_top.png" alt="">
+		</div>
+		<script language=JavaScript>
+			document.write("<div id=detail style=position:absolute;width:300px;></div>");
+		</script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/disname2.js"></script>
+		<script language=Javascript
+			src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/new.js"></script>
+		<script>
+			// var swiperBox = document.getElementById('swiperBox').getElementsByTagName('div');
+
+			// if(swiperBox.length <= 4){
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:swiperBox.length,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+
+			//   })
+			// }else{
+			//     var mySwiper = new Swiper('.swiper-container', {
+			//     slidesPerView:4,
+			//     slidesPerColumnFill : 'row',
+			//     spaceBetween : 3,
+			//     navigation: {
+			//         nextEl: '.swiper-button-next',
+			//         prevEl: '.swiper-button-prev',
+			//     },
+			//   })
+			// }
+
+
+			// ; (function () {
+			// 	var _global;
+			// 	let duration = 500;//时间参数
+			// 	var plugin = {
+			// 		tipNav: function (tipmain, tipsub) {
+			// 			tipmain.addEventListener('mouseover', function () {
+			// 				tipsub.style.display = 'block'
+			// 			}, false);
+			// 			tipmain.addEventListener('mouseout', function () {
+			// 				tipsub.style.display = 'none'
+			// 			}, false);
+			// 		},
+			// 		replayTop: function (tipmain) {
+			// 			tipmain.addEventListener('click', function () {
+			// 				let topSzie = document.documentElement.scrollTop;
+			// 				let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+			// 				let st = setInterval(function () {
+			// 					topSzie -= s;
+			// 					if (topSzie <= 0) {
+			// 						topSzie = 0; //当l<=0时，设置l=0
+			// 						clearInterval(st);
+			// 					}
+			// 					document.documentElement.scrollTop = topSzie;
+			// 				}, 25)
+			// 			}, false);
+
+			// 		}
+			// 	}
+			// 	//赋值全局
+			// 	_global = (function () { return this || (0, eval)('this'); }());
+			// 	!('plugin' in _global) && (_global.plugin = plugin);
+
+			// })(window)
+
+
+			// var ribaoButton = document.getElementById('ribao');
+			// var ribaoBox = document.getElementById('ribaobox');
+			// var zhoubaoButton = document.getElementById('zhoubao');
+			// var zhoubaoBox = document.getElementById('zhoubaobox');
+			// var zazhiButton = document.getElementById('zazhi');
+			// var zaizhiBox = document.getElementById('zazhibox');
+			// var goTop = document.getElementById('go-top');
+
+			// plugin.tipNav(ribaoButton, ribaoBox);
+			// plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			// plugin.tipNav(zazhiButton, zaizhiBox);
+			// plugin.replayTop(goTop);
+
+
+		</script>
+		<script>
+			updateMetaRmrb(location.href);
+			function updateMetaRmrb(webLastUrl) {
+				// console.log(webLastUrl)
+				var x = webLastUrl.indexOf('content_');
+				var y = webLastUrl.indexOf('.html');
+				
+				if (x >= 0) {
+					var publishdate = webLastUrl.substring(x-10, x);
+					publishdate = publishdate.substring(0, 4) + '-' + publishdate.substring(4, 6) + '-' + publishdate.substring(7, 9);
+					var contentid = 'rmrbdzb_' + webLastUrl.substring(x + 8, y);
+					showMetaRmrb(publishdate, contentid);
+				}
+			}
+			function showMetaRmrb(publishdate, contentid) {
+				var metas = document.getElementsByTagName('meta');
+				for (var i = 0; i < metas.length; i++) {
+					if ('contentid' == metas[i].name) {
+						metas[i].content = contentid;
+					} else if ('publishdate' == metas[i].name) {
+						metas[i].content = publishdate;
+					}
+				}
+			}
+
+
+			; (function () {
+				var _global;
+				let duration = 500;//时间参数
+				var plugin = {
+					tipNav: function (tipmain, tipsub) {
+						tipmain.addEventListener('mouseover', function () {
+							tipsub.style.display = 'block'
+						}, false);
+						tipmain.addEventListener('mouseout', function () {
+							tipsub.style.display = 'none'
+						}, false);
+					},
+					replayTop: function (tipmain) {
+						tipmain.addEventListener('click', function () {
+							let topSzie = document.documentElement.scrollTop;
+							let s = topSzie / 600 * 25;  //路程/时间=s *25每隔25ms秒 动的路程
+							let st = setInterval(function () {
+								topSzie -= s;
+								if (topSzie <= 0) {
+									topSzie = 0; //当l<=0时，设置l=0
+									clearInterval(st);
+								}
+								document.documentElement.scrollTop = topSzie;
+							}, 25)
+						}, false);
+
+					}
+				}
+				//赋值全局
+				_global = (function () { return this || (0, eval)('this'); }());
+				!('plugin' in _global) && (_global.plugin = plugin);
+
+			})(window)
+
+
+			var ribaoButton = document.getElementById('ribao');
+			var ribaoBox = document.getElementById('ribaobox');
+			var zhoubaoButton = document.getElementById('zhoubao');
+			var zhoubaoBox = document.getElementById('zhoubaobox');
+			var zazhiButton = document.getElementById('zazhi');
+			var zaizhiBox = document.getElementById('zazhibox');
+			var goTop = document.getElementById('go-top');
+
+			plugin.tipNav(ribaoButton, ribaoBox);
+			plugin.tipNav(zhoubaoButton, zhoubaoBox);
+			plugin.tipNav(zazhiButton, zaizhiBox);
+			plugin.replayTop(goTop);
+
+
+		</script>
+		<script language=Javascript src="../../../../../../testx/template/amucsite/projectPaper/rmPaper/files/webdig_test.js"></script>
+		<input type="hidden" id="paperID" value="1,921">
+		<input type="hidden" id="siteID" value="1">
+	</body>
+
+
+</html>
