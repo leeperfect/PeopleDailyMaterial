@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-24'
+registered_at: '2026-11-25T13:52:26'
+article: .local/penny/06-technology-20261124/二润工作稿.md
+topic: 二润工作稿
+article_number: 540eb4
+asset_root: .local/penny/06-technology-20261124/figures
+manifest_path: data/analysis/2026-11-24/manual-figures-540eb4/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-能做什么
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![技术能做什么、不能做什么：三个价值与四个风险](figures/fig-01-能做什么.png)'
+      anchor_before: 数字形式主义：重复填报、多头打卡，增加指尖负担。
+      anchor_after: 三条原则
+      context_after: '>E市上线“非现场监管”系统，接入7000路监控进行AI识别，可自动抓拍未戴厨师帽、垃圾桶未盖、地面油污等问题。系统运行半年，识别违规3200余起，但也暴露出不'
+    - id: fig-02-人机闭环
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![非现场监管的正确闭环：AI 初筛 → 人工复核 → 专家会审 → 整改回访](figures/fig-02-人机闭环.png)'
+      anchor_before: AI 巡查 → 预警推送 → 商户整改 → 复核销号 → 数据回访
+      anchor_after: 四、材料长什么样
+      context_after: '>E市上线“非现场监管”系统，接入7000路监控进行AI识别，可自动抓拍未戴厨师帽、垃圾桶未盖、地面油污等问题。系统运行半年，识别违规3200余起，但也暴露出不'
+    updated_at: '2026-11-25T13:52:26'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-25T13:52:27'
+  body_hash: 5e52141db36a594fd9441aed196a8d387c9a961eb47a633822ac5f93fc3cbfe9
+  plan_fingerprint: fbb76f203c4fdee600d23b1e9c90642f9e44cf8ffd9318c0662ac63b6bfd69dc
+figures:
+- id: fig-01-能做什么
+  kind: inline_markdown
+  file: .local/penny/06-technology-20261124/figures/fig-01-能做什么.png
+  width_px: 2400
+  height_px: 1600
+  sha256: 70e407ee70238194708d55ce679b0861bcdd59035a34f6afbb03bded962a77ea
+  title: 技术能做什么、不能做什么：三个价值与四个风险
+  caption: 技术能做什么、不能做什么：三个价值与四个风险
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:26'
+- id: fig-02-人机闭环
+  kind: inline_markdown
+  file: .local/penny/06-technology-20261124/figures/fig-02-人机闭环.png
+  width_px: 2400
+  height_px: 1600
+  sha256: dd0320dc468393b3f06a13256421553f0fb33e74fb97917d9d2dad6e541513a1
+  title: 非现场监管的正确闭环：AI 初筛 → 人工复核 → 专家会审 → 整改回访
+  caption: 非现场监管的正确闭环：AI 初筛 → 人工复核 → 专家会审 → 整改回访
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:26'
+updated_at: '2026-11-25T13:52:27'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-25T13:52:26'

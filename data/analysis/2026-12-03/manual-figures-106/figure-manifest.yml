@@ -1,0 +1,97 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-12-03'
+registered_at: '2026-12-03T17:10:37'
+article: data/articles/人民日报系列/106-《人民日报》深度分析【县域文旅“长红”】：一边是剑门关背诗出圈，一边是花149万买歌被通报，差距在哪.md
+topic: 县域文旅“长红”与流量经济辩证治理
+article_number: '106'
+asset_root: media/images/2026-12-03-article-106
+manifest_path: data/analysis/2026-12-03/manual-figures-106/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-106-01
+      before_heading: '## 二、为什么很多县“有客无留”：缺的不是风景，是承接场景'
+      inline_marker: '![县域文旅正反账：假繁荣与真出圈对照](media/images/2026-12-03-article-106/fig-106-01.png)'
+      anchor_before: '---'
+      anchor_after: 二、为什么很多县“有客无留”：缺的不是风景，是承接场景
+      context_after: 拿到第一波流量只是开头，县域文旅最怕掉进“拍照五分钟，消费零元”的坑。绵阳市游仙区魏城镇铁炉村就吃过这个亏。缓坡上立着126座保存完好的传统夯土民居，村子去年刚
+    - id: fig-106-02
+      before_heading: '## 三、反面警示：昭觉县149万元买歌，踩中了哪三条红线？'
+      inline_marker: '![破解“有客无留”：流量变“留量”三段承接链](media/images/2026-12-03-article-106/fig-106-02.png)'
+      anchor_before: '---'
+      anchor_after: 三、反面警示：昭觉县149万元买歌，踩中了哪三条红线？
+      context_after: 看过剑阁、铁炉村、松潘和三星堆的案例，再回头看昭觉县那149万元的文旅宣传歌曲，症结一下子就清晰了。为什么同样搞文旅宣传，这件事会被公开通报？因为它踩中了县域发
+    - id: fig-106-03
+      before_heading: '## 六、国考省考申论面试应用指南'
+      inline_marker: '![县域文旅“长红”的四维合力](media/images/2026-12-03-article-106/fig-106-03.png)'
+      anchor_before: 因此，判断一个县文旅能否“长红”，不能只看短视频播放量，更要看其是否将文化审美、市场运营、财政约束和群众增收有机统一。
+      anchor_after: 六、国考省考申论面试应用指南
+      context_after: 这组2026年四川文旅正反对照案例，精准契合近5年申论和面试的超高频主题（如2025江苏A卷“流量经济健康发展”、2025河南县级以下卷“尝鲜·长鲜”短评、20
+    updated_at: '2026-12-03T17:10:37'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-12-03T17:10:39'
+  body_hash: a1362978f2dfb1426542dea0d794b5b9029e20f8ae36edc7a837fdd27170919a
+  plan_fingerprint: 4fb0e34155f9416cfc886760eb515b541bf6bf0e3afc1dd69cfa54375ad8b4c8
+figures:
+- id: fig-106-01
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-106/fig-106-01.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 5bf8aa9ad068d0cec0fbed78471cec579c104a96754dcc8709402fd7891dc986
+  title: 县域文旅正反账：假繁荣与真出圈对照
+  caption: 县域文旅正反账：假繁荣与真出圈对照
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 二、为什么很多县“有客无留”：缺的不是风景，是承接场景附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:37'
+- id: fig-106-02
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-106/fig-106-02.png
+  width_px: 2400
+  height_px: 1350
+  sha256: fd1ec32a506aa4b5b9b1ccd5949f2cd4efbf446529135c3302354317f080a347
+  title: 破解“有客无留”：流量变“留量”三段承接链
+  caption: 破解“有客无留”：流量变“留量”三段承接链
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 三、反面警示：昭觉县149万元买歌，踩中了哪三条红线？附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:37'
+- id: fig-106-03
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-106/fig-106-03.png
+  width_px: 2400
+  height_px: 1350
+  sha256: d66daa187061695f5b26ea79754711353e78e3e31e9fcac1bcf023a553118abb
+  title: 县域文旅“长红”的四维合力
+  caption: 县域文旅“长红”的四维合力
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 六、国考省考申论面试应用指南附近（按正文内链接精确定位）'
+  article_order: 3
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:37'
+updated_at: '2026-12-03T17:10:39'
+placement_mode: inline_markdown
+inline_markdown_count: 3
+inline_imported_at: '2026-12-03T17:10:37'

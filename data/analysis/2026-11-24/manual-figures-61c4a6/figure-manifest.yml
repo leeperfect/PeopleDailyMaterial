@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-24'
+registered_at: '2026-11-25T13:52:24'
+article: .local/penny/05-streets-20261124/二润工作稿.md
+topic: 二润工作稿
+article_number: 61c4a6
+asset_root: .local/penny/05-streets-20261124/figures
+manifest_path: data/analysis/2026-11-24/manual-figures-61c4a6/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-三对矛盾
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![三对矛盾与三剂药方：市容与民生、秩序与活力、管理与共治](figures/fig-01-三对矛盾.png)'
+      anchor_before: 管理与共治：只靠执法队员“单打独斗”，管不过来。
+      anchor_after: 三个原则
+      context_after: 西宁某商圈过去常有摊贩占道，执法队员一来，摊贩就跑；队员一走，又摆出来。后来，城管部门在重点路段设置“潮汐摊位”，规定早晚两个时段、划线经营，摊贩登记后可在指定
+    - id: fig-02-五个动作
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![五个动作：给空间、定规则、建档案、组队伍、守底线](figures/fig-02-五个动作.png)'
+      anchor_before: 柔性劝导 + 严格底线（交通、消防、噪声、食品安全）
+      anchor_after: 一条底线
+      context_after: 西宁某商圈过去常有摊贩占道，执法队员一来，摊贩就跑；队员一走，又摆出来。后来，城管部门在重点路段设置“潮汐摊位”，规定早晚两个时段、划线经营，摊贩登记后可在指定
+    updated_at: '2026-11-25T13:52:24'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-25T13:52:26'
+  body_hash: 682b793d2a76080ff255df8cc42aeedf0c8ce820c48216d7c2761dca51dd3cce
+  plan_fingerprint: 34d474ccd2524625be7681ab7573d152c1a94df8033a7e14bc02b0d5e931aa12
+figures:
+- id: fig-01-三对矛盾
+  kind: inline_markdown
+  file: .local/penny/05-streets-20261124/figures/fig-01-三对矛盾.png
+  width_px: 2400
+  height_px: 1600
+  sha256: a95022c04e416badc1a812dac5f8bc41e6c53824e1ed982a47e4d297f3ddf823
+  title: 三对矛盾与三剂药方：市容与民生、秩序与活力、管理与共治
+  caption: 三对矛盾与三剂药方：市容与民生、秩序与活力、管理与共治
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:24'
+- id: fig-02-五个动作
+  kind: inline_markdown
+  file: .local/penny/05-streets-20261124/figures/fig-02-五个动作.png
+  width_px: 2400
+  height_px: 1600
+  sha256: 61930187a2410feb18657cfe0caf811ba9ee1f4b74a02387a176f24776ae6453
+  title: 五个动作：给空间、定规则、建档案、组队伍、守底线
+  caption: 五个动作：给空间、定规则、建档案、组队伍、守底线
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:24'
+updated_at: '2026-11-25T13:52:26'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-25T13:52:24'

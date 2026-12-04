@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-27'
+registered_at: '2026-11-27T23:05:19'
+article: .local/penny/shuibuzhao-20261127/二润工作稿.md
+topic: 二润工作稿
+article_number: a40781
+asset_root: .local/penny/shuibuzhao-20261127/figures
+manifest_path: data/analysis/2026-11-27/manual-figures-a40781/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-今晚流程
+      before_heading: '## 今晚四件绝对不能做的事'
+      inline_marker: '![今晚八点以后的流程：写下来 → 不看新题 → 放手机 → 热水澡 → 困了再躺](figures/fig-01-今晚流程.png)'
+      anchor_before: 给个能照着做的流程。
+      anchor_after: 八点，把担心的事写下来：证件、文具、准考证、路线、闹钟、几点出门。一条条写在纸上，放到门口。写这个动作本身就在告诉大脑"存好了，不用再盯着"，比躺在床上反复确认有用得多。
+      context_after: -**不要提前上床。**平时十一点睡，今晚九点半躺下，结果多半是熬到十二点还没睡着，还会把床和清醒绑得更紧。-**不要喝一口酒。**酒能让你快睡着，但会打断深睡
+    - id: fig-02-四件不能做
+      before_heading: '## 真躺不着，就做这三个动作'
+      inline_marker: '![今晚四件绝对不能做的事：提前上床、喝酒、第一次吃药、白天猛睡](figures/fig-02-四件不能做.png)'
+      anchor_before: 今晚四件绝对不能做的事
+      anchor_after: 不要提前上床。 平时十一点睡，今晚九点半躺下，结果多半是熬到十二点还没睡着，还会把床和清醒绑得更紧。
+      context_after: '**第一，4-7-8呼吸。**鼻子吸气数四秒，屏住数七秒，用嘴慢慢呼气数八秒，呼气时发出一点声音。做四轮。要点是呼气比吸气长，这个比例本身就把你从战斗状态往下拉'
+    updated_at: '2026-11-27T23:05:19'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-27T23:05:21'
+  body_hash: c84ee43b2d08be252aa9c666aa7e48c8422967802b25daeb233756a2083e58d2
+  plan_fingerprint: 3c1c31550feba4d40eb7271611d3fde0776709a3c6baaa771f44ecfa13b0620c
+figures:
+- id: fig-01-今晚流程
+  kind: inline_markdown
+  file: .local/penny/shuibuzhao-20261127/figures/fig-01-今晚流程.png
+  width_px: 2400
+  height_px: 1600
+  sha256: b7968723db0f2fac9254da282ab9885a623723aa31b07a6d739b27c5dd5ee610
+  title: 今晚八点以后的流程：写下来 → 不看新题 → 放手机 → 热水澡 → 困了再躺
+  caption: 今晚八点以后的流程：写下来 → 不看新题 → 放手机 → 热水澡 → 困了再躺
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 今晚四件绝对不能做的事附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-27T23:05:19'
+- id: fig-02-四件不能做
+  kind: inline_markdown
+  file: .local/penny/shuibuzhao-20261127/figures/fig-02-四件不能做.png
+  width_px: 2400
+  height_px: 1600
+  sha256: cd79ac7f09cc919892a3ec00dcea15b6c2646e7fd1636be92a43a1e934b9771e
+  title: 今晚四件绝对不能做的事：提前上床、喝酒、第一次吃药、白天猛睡
+  caption: 今晚四件绝对不能做的事：提前上床、喝酒、第一次吃药、白天猛睡
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 真躺不着，就做这三个动作附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-27T23:05:19'
+updated_at: '2026-11-27T23:05:21'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-27T23:05:19'

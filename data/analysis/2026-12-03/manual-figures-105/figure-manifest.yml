@@ -1,0 +1,97 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-12-03'
+registered_at: '2026-12-03T17:10:33'
+article: data/articles/人民日报系列/105-《人民日报》深度分析【川渝基层协同】：打破省界，毗邻县乡怎样把“分界线”变成“共同体”.md
+topic: 川渝基层协同与跨行政区微治理
+article_number: '105'
+asset_root: media/images/2026-12-03-article-105
+manifest_path: data/analysis/2026-12-03/manual-figures-105/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-105-01
+      before_heading: '## 二、第一步：规划共绘，先拿“一张蓝图”把堵点摊在桌上'
+      inline_marker: '![省界治理对照：从“各管一摊”到“一张蓝图”](media/images/2026-12-03-article-105/fig-105-01.png)'
+      anchor_before: 说到底，不是没资源，也不是不想干，而是规划标准不一、财权事权分割、本位思维作祟，让好资源在省界线上白白闲置了多年。
+      anchor_after: 二、第一步：规划共绘，先拿“一张蓝图”把堵点摊在桌上
+      context_after: 跨省合作最怕“头疼医头、脚痛医脚”：这边刚修一段路，那边接不上；这边想建景区，却缺乏用地依据。孔雀村和茨竹村跳出单打独斗的模式，第一件事不是急着招商，而是先把图
+    - id: fig-105-02
+      before_heading: '## 五、从“各吹各号”到“一盘棋”，县乡协同得过三道关'
+      inline_marker: '![川渝基层协同三步走：规划共绘、服务互通、机制共管](media/images/2026-12-03-article-105/fig-105-02.png)'
+      anchor_before: 把这几件事放一起看很清楚：好机制就一条铁律——哪里容易出现治理真空，机制就往哪里多迈一步。
+      anchor_after: 五、从“各吹各号”到“一盘棋”，县乡协同得过三道关
+      context_after: 川渝交界处的做法值得全国毗邻县乡参考，是因为它实打实迈过了三道坎：-**利益怎么分，别只靠喊风格高**。安岳出地、大足出钱建游客中心，遂宁和潼南共建产业基地，都
+    - id: fig-105-03
+      before_heading: '## 六、国考省考申论面试怎么用'
+      inline_marker: '![县乡跨界协同必须迈过的三道关](media/images/2026-12-03-article-105/fig-105-03.png)'
+      anchor_before: 群众怎么进，别只靠干部热。回乡建民宿的蒋达光，坐20路往返双城的工人和老人，只有普通人亲眼见到路通了、钱赚了、看病省事了，协同才算长出内生动力。
+      anchor_after: 六、国考省考申论面试怎么用
+      context_after: 这篇关于川渝基层协同的完整案例群，直接对应近5年申论和面试中的高频母题（如2025年青海“‘分’与‘合’”、2025年河北县级“汇聚力量形成合力”、2023年河
+    updated_at: '2026-12-03T17:10:33'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-12-03T17:10:35'
+  body_hash: c37fd61d1cad1dd566beb56d22e7445f37b32bed9d4392643f3c6c769b8feff4
+  plan_fingerprint: bbe5b63a2443f731b1f8895e6d5aa52ab225414b19614cef078763d89321214e
+figures:
+- id: fig-105-01
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-105/fig-105-01.png
+  width_px: 2400
+  height_px: 1350
+  sha256: f918bda6abb34cd30d9f3c5ea834b951701fb5b151fb42399440ea98d05eeb90
+  title: 省界治理对照：从“各管一摊”到“一张蓝图”
+  caption: 省界治理对照：从“各管一摊”到“一张蓝图”
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 二、第一步：规划共绘，先拿“一张蓝图”把堵点摊在桌上附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:33'
+- id: fig-105-02
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-105/fig-105-02.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 2f5d0d38132f014bdbeec5fe0ea17add2d9a651cb49577dc475f84aadb1f0898
+  title: 川渝基层协同三步走：规划共绘、服务互通、机制共管
+  caption: 川渝基层协同三步走：规划共绘、服务互通、机制共管
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 五、从“各吹各号”到“一盘棋”，县乡协同得过三道关附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:33'
+- id: fig-105-03
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-105/fig-105-03.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 4394d07c055734f859d7a8121bda667013bc9c80dbcc4387658eb84813ad4b52
+  title: 县乡跨界协同必须迈过的三道关
+  caption: 县乡跨界协同必须迈过的三道关
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 六、国考省考申论面试怎么用附近（按正文内链接精确定位）'
+  article_order: 3
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:33'
+updated_at: '2026-12-03T17:10:35'
+placement_mode: inline_markdown
+inline_markdown_count: 3
+inline_imported_at: '2026-12-03T17:10:33'

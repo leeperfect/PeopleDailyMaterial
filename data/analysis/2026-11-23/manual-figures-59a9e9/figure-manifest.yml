@@ -1,0 +1,53 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-23'
+registered_at: '2026-11-22T21:41:17'
+article: data/articles/申论方法系列/行政执法冲刺1-规范涉企检查.md
+topic: 行政执法冲刺1-规范涉企检查
+article_number: 59a9e9
+asset_root: media/images/2026-11-23-shenlun-enforcement-01
+manifest_path: data/analysis/2026-11-23/manual-figures-59a9e9/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-01
+      before_heading: '## 四、三个作文方向'
+      inline_marker: '![一张图：五道闸门、两个办法、一条底线](media/images/2026-11-23-shenlun-enforcement-01/fig-01-01.png)'
+      anchor_before: 一条底线，管的是“什么必须查”——重点领域应查必查。
+      anchor_after: （一）五道闸门
+      context_after: '###方向一：规范与活力**可能题干**：“规范涉企执法，会不会影响市场活力？”或“管得住与放得活”。**立意**：规范不是束缚，而是给市场稳定预期；活力不是放'
+    updated_at: '2026-11-22T21:45:51'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-22T21:46:06'
+  body_hash: 13cf3864623bc3ff5ca6bf42517c5f4e9e25d23fa5283229e8d037bfcf5058f3
+  plan_fingerprint: d9a29d69291781acb40fe8aab8c54dc0f0133e5ad7290dae07f0db4f5e1b0dfb
+figures:
+- id: fig-01-01
+  kind: inline_markdown
+  file: media/images/2026-11-23-shenlun-enforcement-01/fig-01-01.png
+  width_px: 720
+  height_px: 1600
+  sha256: af1baa40305f06c7fd5451152013f68fbbddb5ef0784127d05754771377abe9d
+  title: 一张图：五道闸门、两个办法、一条底线
+  caption: 一张图：五道闸门、两个办法、一条底线
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、三个作文方向附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: low_resolution_warning
+  registered_at: '2026-11-22T21:45:51'
+updated_at: '2026-11-22T21:46:06'
+placement_mode: inline_markdown
+inline_markdown_count: 1
+inline_imported_at: '2026-11-22T21:45:51'

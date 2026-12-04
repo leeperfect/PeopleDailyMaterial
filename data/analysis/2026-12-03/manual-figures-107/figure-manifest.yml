@@ -1,0 +1,97 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-12-03'
+registered_at: '2026-12-03T17:10:40'
+article: data/articles/人民日报系列/107-《人民日报》深度分析【县域劳务品牌与青年返乡】：从“川字号”工匠到家门口创业陪跑，怎样让年轻人留下来.md
+topic: 县域劳务品牌、创业陪跑与青年返乡就业
+article_number: '107'
+asset_root: media/images/2026-12-03-article-107
+manifest_path: data/analysis/2026-12-03/manual-figures-107/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-107-01
+      before_heading: '## 一、劳务品牌给溢价：把“卖力气”做成“卖手艺”'
+      inline_marker: '![县乡引才留人：一次性发钱与全周期生态托举对照](media/images/2026-12-03-article-107/fig-107-01.png)'
+      anchor_before: 2026年，《人民日报》报道了不少四川一线的真事：带动超600万人就业的60个“川字号”特色劳务品牌、社区里的“创业陪跑”空间、靠银花丝老手艺端稳新饭碗的“新匠人”，还有在宣汉田埂上走了29年的农机推广员。把这些串起来看，县域怎么稳就业、留住人，账本一下子就清楚了。
+      anchor_after: 一、劳务品牌给溢价：把“卖力气”做成“卖手艺”
+      context_after: 四川是劳务输出大省。早些年，县乡务工人员出门找活，多靠老乡带老乡、在路边等吆喝，不仅“窝工”时间长，工钱也涨不动。四川给出的破局之道，是依托各地传统优势培育出6
+    - id: fig-107-03
+      before_heading: '## 四、评价导向认实绩：让“长在田里”的本事被看见'
+      inline_marker: '![老手艺如何长出年轻人的“新饭碗”](media/images/2026-12-03-article-107/fig-107-03.png)'
+      anchor_before: 老手艺并非过时包袱，只要结合现代设计与短视频传播，照样能在乡村培育出留住年轻人的新产业。
+      anchor_after: 四、评价导向认实绩：让“长在田里”的本事被看见
+      context_after: 能否留住人才，关键看评价指挥棒的导向。如果干实事的人评不上职称、拿不到机会，大家自然会用脚投票。达州市宣汉县农机推广站站长程维森，在丘陵山区的田埂上坚守了29年
+    - id: fig-107-02
+      before_heading: '## 六、国考省考申论面试怎么用'
+      inline_marker: '![让年轻人留在县乡的四把钥匙](media/images/2026-12-03-article-107/fig-107-02.png)'
+      anchor_before: 只看“纸面材料”，不看“田间实效”：把人才评价权适当交给市场、用人单位和群众口碑，才能让懂经营、懂技术、沾泥土的实用人才脱颖而出。
+      anchor_after: 六、国考省考申论面试怎么用
+      context_after: 这组2026年四川样本，精准覆盖近5年申论与面试的三大高频考点：**年轻人返乡就业增多**（2025天津）、**传统工艺该不该丢**（2026国考副省）、**县
+    updated_at: '2026-12-03T17:10:40'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-12-03T17:10:42'
+  body_hash: c14fd19f8e65d5628591e572fd378ec059986ee85144566832aa8b42a3a6bb0e
+  plan_fingerprint: cacdf1dd88f4d31d1e780736b398ab34ae0f942b1f8d6df57521d9a8c797cf0b
+figures:
+- id: fig-107-01
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-107/fig-107-01.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 679d926f96c502aad4b726aeda2f5da5ceb464c67000a2f620a9135c1b74fd65
+  title: 县乡引才留人：一次性发钱与全周期生态托举对照
+  caption: 县乡引才留人：一次性发钱与全周期生态托举对照
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 一、劳务品牌给溢价：把“卖力气”做成“卖手艺”附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:40'
+- id: fig-107-03
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-107/fig-107-03.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 0e346733439f6bc9aeedd47704d9d2188daa2ef8959958200810e837a8950bd2
+  title: 老手艺如何长出年轻人的“新饭碗”
+  caption: 老手艺如何长出年轻人的“新饭碗”
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、评价导向认实绩：让“长在田里”的本事被看见附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:40'
+- id: fig-107-02
+  kind: inline_markdown
+  file: media/images/2026-12-03-article-107/fig-107-02.png
+  width_px: 2400
+  height_px: 1350
+  sha256: 0f7862be52adb3490ce39c330752b98fe2e025b5dca7bf344450c8f56a9679dd
+  title: 让年轻人留在县乡的四把钥匙
+  caption: 让年轻人留在县乡的四把钥匙
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 六、国考省考申论面试怎么用附近（按正文内链接精确定位）'
+  article_order: 3
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-12-03T17:10:40'
+updated_at: '2026-12-03T17:10:42'
+placement_mode: inline_markdown
+inline_markdown_count: 3
+inline_imported_at: '2026-12-03T17:10:40'

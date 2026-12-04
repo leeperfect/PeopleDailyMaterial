@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-24'
+registered_at: '2026-11-25T13:52:28'
+article: .local/penny/07-business-environment-20261124/二润工作稿.md
+topic: 二润工作稿
+article_number: 108e34
+asset_root: .local/penny/07-business-environment-20261124/figures
+manifest_path: data/analysis/2026-11-24/manual-figures-108e34/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-三个维度
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![好的营商环境三个维度：稳定、公平、透明](figures/fig-01-三个维度.png)'
+      anchor_before: 透明：检查有清单、处罚有依据、结果可查询。
+      anchor_after: 四个抓手
+      context_after: '>厦门一家连锁餐饮企业负责人，用手机扫了扫执法人员出示的“检查码”，本次检查的部门、事项、依据、人员、结果一目了然。过去，多个部门轮流上门，同样的材料要交好几遍'
+    - id: fig-02-四个抓手
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![优化营商环境四个抓手：放到位、管到位、服务到位、数字赋能](figures/fig-02-四个抓手.png)'
+      anchor_before: 数字赋能：一网通办、一网统管；同时防“指尖负担”。
+      anchor_after: 一个评价
+      context_after: '>厦门一家连锁餐饮企业负责人，用手机扫了扫执法人员出示的“检查码”，本次检查的部门、事项、依据、人员、结果一目了然。过去，多个部门轮流上门，同样的材料要交好几遍'
+    updated_at: '2026-11-25T13:52:28'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-25T13:52:29'
+  body_hash: 8562f83f2382af5491295ba6b76e7d4c4513547df89a4dfa6f167ca74b51c18f
+  plan_fingerprint: 768f2b3e3629442364242149a71d9dc4c4f779151333289af716967910852bf8
+figures:
+- id: fig-01-三个维度
+  kind: inline_markdown
+  file: .local/penny/07-business-environment-20261124/figures/fig-01-三个维度.png
+  width_px: 2400
+  height_px: 1600
+  sha256: d05c6fa79f223da3afb8599dac764796568defed0fae80ae58bdb555f21a3276
+  title: 好的营商环境三个维度：稳定、公平、透明
+  caption: 好的营商环境三个维度：稳定、公平、透明
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:28'
+- id: fig-02-四个抓手
+  kind: inline_markdown
+  file: .local/penny/07-business-environment-20261124/figures/fig-02-四个抓手.png
+  width_px: 2400
+  height_px: 1600
+  sha256: fc4b5652946027ed0ee73b751293e3235b5be6139d870bb2cbff54d1478698a0
+  title: 优化营商环境四个抓手：放到位、管到位、服务到位、数字赋能
+  caption: 优化营商环境四个抓手：放到位、管到位、服务到位、数字赋能
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:28'
+updated_at: '2026-11-25T13:52:29'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-25T13:52:28'

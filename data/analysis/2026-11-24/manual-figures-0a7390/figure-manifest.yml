@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-24'
+registered_at: '2026-11-25T13:52:17'
+article: .local/penny/03-supervision-20261124/二润工作稿.md
+topic: 二润工作稿
+article_number: 0a7390
+asset_root: .local/penny/03-supervision-20261124/figures
+manifest_path: data/analysis/2026-11-24/manual-figures-0a7390/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-01-五层骨架
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![监督执法的五层骨架：现象 → 根源 → 手段 → 闭环 → 边界](figures/fig-01-五层骨架.png)'
+      anchor_before: 监督类题目，可按“现象 — 根源 — 手段 — 闭环 — 边界”五层逻辑搭建。
+      anchor_after: 七种乱象
+      context_after: '>2025年4月，山东某市政府行政执法监督局在案卷评查中发现，某县级市综合行政执法局对外地某种业经营部作出行政处罚，涉嫌违规异地执法。由于案件涉及与相关领域上级'
+    - id: fig-02-材料逻辑
+      before_heading: '## 五、背这一页'
+      inline_marker: '![一块案卷牵出四级监督：案卷评查 → 提级监督 → 整改问责 → 制度固化](figures/fig-02-材料逻辑.png)'
+      anchor_before: 2025年4月，山东某市政府行政执法监督局在案卷评查中发现，某县级市综合行政执法局对外地某种业经营部作出行政处罚，涉嫌违规异地执法。由于案件涉及与相关领域上级部门及其他地市有关部门的沟通联系，该市政府行政执法监督局决定依法提级监督。经核查，该执法行为不仅违反管辖权规定，还可能引发“选择性执法”“重复处罚”等连锁问题，加
+      anchor_after: 提点示范
+      context_after: '**5句金句**1.让监督“长出牙齿”。2.监督不能代替执法、包办执法。3.办理一案、治理一类、影响一域。4.把权力关进制度的笼子，也让**权力在阳光下运行**'
+    updated_at: '2026-11-25T13:52:17'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-25T13:52:19'
+  body_hash: 92d818ed9ea785df7c460839e05d66b0b9c06f223125535fee4c3bc1dc806e4d
+  plan_fingerprint: 6053be756a7857dd753226a6c3a031297fd8970931b9412d43e6cddc68590609
+figures:
+- id: fig-01-五层骨架
+  kind: inline_markdown
+  file: .local/penny/03-supervision-20261124/figures/fig-01-五层骨架.png
+  width_px: 2400
+  height_px: 1600
+  sha256: f7d6014e38216180895fd9210e20cde65c9188e7931ee53350032e4f481bc7eb
+  title: 监督执法的五层骨架：现象 → 根源 → 手段 → 闭环 → 边界
+  caption: 监督执法的五层骨架：现象 → 根源 → 手段 → 闭环 → 边界
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:17'
+- id: fig-02-材料逻辑
+  kind: inline_markdown
+  file: .local/penny/03-supervision-20261124/figures/fig-02-材料逻辑.png
+  width_px: 2400
+  height_px: 1600
+  sha256: 5cc4158cfba2a346e1c6fe44c21e17882ed37b0ba2ca6b3108ab718e5151adab
+  title: 一块案卷牵出四级监督：案卷评查 → 提级监督 → 整改问责 → 制度固化
+  caption: 一块案卷牵出四级监督：案卷评查 → 提级监督 → 整改问责 → 制度固化
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 五、背这一页附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:17'
+updated_at: '2026-11-25T13:52:19'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-25T13:52:17'

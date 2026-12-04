@@ -1,0 +1,75 @@
+schema_version: 2
+type: inline_markdown_figure_manifest
+date: '2026-11-24'
+registered_at: '2026-11-25T13:52:22'
+article: .local/penny/04-service-20261124/二润工作稿.md
+topic: 二润工作稿
+article_number: c09bfc
+asset_root: .local/penny/04-service-20261124/figures
+manifest_path: data/analysis/2026-11-24/manual-figures-c09bfc/figure-manifest.yml
+plans:
+  shared:
+    items:
+    - id: fig-02-两个误区
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![两个误区与一个正解：松垮不管、生硬罚人，正解是执法为民](figures/fig-02-两个误区.png)'
+      anchor_before: 生硬罚人：把执法理解成开单子、扣东西、一罚了之。
+      anchor_after: 一个理念
+      context_after: '>浙江义乌一家酒店准备改造，负责人担心方案不合规，通过“义企通”平台提交了“预约式”行政指导服务申请。综合执法队迅速上门，根据需求逐一排查客房、大堂、餐饮区等重'
+    - id: fig-01-三段服务
+      before_heading: '## 四、材料长什么样'
+      inline_marker: '![服务型执法的完整服务链：事前预防 → 事中审慎 → 事后回访](figures/fig-01-三段服务.png)'
+      anchor_before: 事后回访：提供整改指导、信用修复、“三书同达”及回访评价，防止“罚了又犯”。
+      anchor_after: 四个载体
+      context_after: '>浙江义乌一家酒店准备改造，负责人担心方案不合规，通过“义企通”平台提交了“预约式”行政指导服务申请。综合执法队迅速上门，根据需求逐一排查客房、大堂、餐饮区等重'
+    updated_at: '2026-11-25T13:52:22'
+  wechat:
+    inherit: shared
+    items: null
+    updated_at: null
+  toutiao:
+    inherit: shared
+    items: null
+    updated_at: null
+confirmation:
+  status: confirmed
+  confirmed_at: '2026-11-25T13:52:24'
+  body_hash: f4764431b028b7f4f89f702e26810839da440c2a1415e255bec3bdc7bc2a127b
+  plan_fingerprint: f457a55f9c60cf15ef16e9ac75c3ec938c5fb55490175874dde4accaa43578fe
+figures:
+- id: fig-02-两个误区
+  kind: inline_markdown
+  file: .local/penny/04-service-20261124/figures/fig-02-两个误区.png
+  width_px: 2400
+  height_px: 1600
+  sha256: 0768cc9b4d70fb5bdf134093d4dd3abfe09e9c4f4bd6d699c881c332c2442d7f
+  title: 两个误区与一个正解：松垮不管、生硬罚人，正解是执法为民
+  caption: 两个误区与一个正解：松垮不管、生硬罚人，正解是执法为民
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 1
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:22'
+- id: fig-01-三段服务
+  kind: inline_markdown
+  file: .local/penny/04-service-20261124/figures/fig-01-三段服务.png
+  width_px: 2400
+  height_px: 1600
+  sha256: 6f4dc7009bc9e2c4c41834c0cd61ccc0999bfb65c8993a01765185d4402630ee
+  title: 服务型执法的完整服务链：事前预防 → 事中审慎 → 事后回访
+  caption: 服务型执法的完整服务链：事前预防 → 事中审慎 → 事后回访
+  wechat_status: selected
+  used_in_wechat: true
+  article_position: '## 四、材料长什么样附近（按正文内链接精确定位）'
+  article_order: 2
+  source_tool: obsidian_article_image_paste
+  publication_status: manual_review_confirmed
+  quality_status: ok
+  registered_at: '2026-11-25T13:52:22'
+updated_at: '2026-11-25T13:52:24'
+placement_mode: inline_markdown
+inline_markdown_count: 2
+inline_imported_at: '2026-11-25T13:52:22'
