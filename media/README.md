@@ -30,4 +30,4 @@ media/video/2026-06-06-new-quality-productivity-short-video/
 - 小红书图片、公众号配图、PPTX、视频、音频、压缩包放在 `media/`。
 - 每新建一组多媒体资产，在 `_index.md` 里补一行，方便人和 AI 找到。
 - 如果已经上传网盘，在 `_index.md` 里记录网盘文件夹名或分享链接。
-- Markdown 文章里尽量记录“媒体位置”，不要直接嵌入大图片。
+- 正式公众号成稿可在 Markdown 正文中使用项目相对路径插入配图（如 `media/images/YYYY-MM-DD-article-编号/fig-...`），由双平台同步流程自动登记上传；普通阅读笔记与分析稿只需在文内记录 `media/` 路径，不必嵌入大体积媒体。

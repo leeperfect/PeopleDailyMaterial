@@ -4,6 +4,10 @@
 
 | 日期 | 主题 | 类型 | 本地位置 | 网盘位置 | 关联文本/说明 |
 |---|---|---|---|---|---|
+| 2026-12-03 | 四川县乡申论备考参考：7 大四川本土热点（热点10） | 公众号配图 | `media/images/2026-12-03-article-hot10/` | 待上传 | `data/articles/热点系列/热点10-四川县乡申论备考参考：对照近5年现象类考点，拆透2026《人民日报》7大四川热点.md`；含 3 张小米橙 fresh 线描配图 |
+| 2026-12-03 | 105｜川渝基层协同：把“分界线”变成“共同体” | 公众号配图 | `media/images/2026-12-03-article-105/` | 待上传 | `data/articles/人民日报系列/105-《人民日报》深度分析【川渝基层协同】：打破省界，毗邻县乡怎样把“分界线”变成“共同体”.md`；含 3 张小米橙 fresh 线描配图 |
+| 2026-12-03 | 106｜县域文旅“长红”：剑门关背诗出圈 vs 149万买歌通报 | 公众号配图 | `media/images/2026-12-03-article-106/` | 待上传 | `data/articles/人民日报系列/106-《人民日报》深度分析【县域文旅“长红”】：一边是剑门关背诗出圈，一边是花149万买歌被通报，差距在哪.md`；含 3 张小米橙 fresh 线描配图 |
+| 2026-12-03 | 107｜县域劳务品牌与青年返乡：“川字号”工匠与创业陪跑 | 公众号配图 | `media/images/2026-12-03-article-107/` | 待上传 | `data/articles/人民日报系列/107-《人民日报》深度分析【县域劳务品牌与青年返乡】：从“川字号”工匠到家门口创业陪跑，怎样让年轻人留下来.md`；含 3 张小米橙 fresh 线描配图 |
 | 2026-07-20 | 教育科技人才创新链 | 公众号配图 | `media/images/article-41-innovation-chain.png` | 待上传 | `data/articles/往期文章/人民日报系列/41-人民日报讲教育科技人才一体发展：不是三个词并列，而是一条创新链.md`；信息图，展示五环节创新链逻辑架构 |
 | 2026-07-16 | 乡村文化振兴：农家书屋提质五步法 | 公众号配图 | `media/images/article-42-rural-reading-room-five-steps.png` | 待上传 | `data/articles/往期文章/人民日报系列/42-人民日报讲乡村文化振兴：农家书屋不能只“有书”，关键要“有人来、有用处”.md`；手绘风信息图，展示五步法核心行动链条 |
 | 2026-07-04 | 公众号写作工作流固定头图 | 公众号封面 | `media/images/wechat-fixed-covers/` | 待上传 | `hotspot-header.png` 用于热点系列，`people-daily-header.png` 用于人民日报系列；由草稿同步流程自动选择 |
@@ -109,6 +113,11 @@
 | 2026-11-16 | 申论方法：“加强监管”这四个字，正在扣你的分（封面 v5 候选） | 公众号封面候选 | `media/images/2026-11-16-jiaqiang-jianguan/cover-v5-*.png` | 待上传 | 借鉴 Adobe 品牌指南配色与版式（Adobe red #EB1000 / 黑 / 白；标题最粗、字距 -0.02em、紧行距、左上对齐；副标题 Regular；左下签名 LeePerfect），未用 Adobe logo 与字体；red（红底白字）/ white（白底黑标题，“加强监管”与签名用红），各含 21x9（1880×800）与 1x1；字体思源黑体 CN Heavy / Regular；生成脚本 `preview/cover-v5-build.py`，缩略图 `preview/cover-v5-thumbs-360.png`；选定后 `.local/penny/replace_draft_cover.py <red|white> --execute` 替换草稿封面 |
 | 2026-11-16 | 申论方法：“加强监管”这四个字，正在扣你的分（封面 v5b 候选） | 公众号封面候选 | `media/images/2026-11-16-jiaqiang-jianguan/cover-v5b-*.png` | 待上传 | v5 调整版：按 guizang-social-card-skill `references/production-workflow.md` 行高标准，标题行高 0.98→1.16（标准 1.08–1.22）、字距 -0.02em→+0.02em，副标题行高 1.3→1.5（标准 1.35–1.55）、字距 +0.04em；签名改 PerfectAcademy（字重/位置不变）；red / white 各含 21x9 与 1x1；脚本 `preview/cover-v5b-build.py`，缩略图 `preview/cover-v5b-thumbs-360.png`；选定后 `.local/penny/replace_draft_cover.py <red-b|white-b> --execute` |
 | 2026-06-14 | 通过 AI 高效备课资料包 | 打包交付 | `media/packages/通过 AI 高效备课资料包.zip` | 待上传 | 原存 `data/`，2026-11-18 按"非文本成品进 media/"规则移入 `media/packages/` |
+| 2026-07-12 | 政绩考核（Napkin 视觉概念图） | 公众号配图 | `media/images/2026-07-12-performance-assessment-napkin/` | 待上传 | `data/articles/往期文章/人民日报系列/45-人民日报讲政绩考核：不是考得多，而是分类考、精准考、看长效.md`；含 7 张 Napkin 视觉图与设计说明 |
+| 2026-08-29 | 企业信用修复（正文单图） | 公众号配图 | `media/images/2026-08-29-article-86/` | 待上传 | `data/articles/人民日报系列/86-《人民日报》深度分析【企业信用修复】：不良记录不是“一删了之”，而是纠错、履责、退出惩戒.md`；含 `fig-86-01.png` |
+| 2026-11-16 | 104｜人民城市（红白色系历史排版存档） | 公众号排版 HTML | `media/wechat-html/` | 待上传 | `data/articles/人民日报系列/104-《人民日报》深度分析【人民城市】：为了谁、依靠谁、谁评价.md`；旧红白色系排版成品留档 |
+| 2026-11-17 | 考前同城订房与踩点指南配图及封面 | 公众号配图 / 封面 | `media/images/2026-11-17-tongcheng/` | 待上传 | 含砖红色系时间线、三步法、考点周边配图及 v7 21:9/1:1 封面 |
+| 2026-11-23 | 行政执法冲刺1-规范涉企检查 | 双平台手动配图 | `media/images/2026-11-23-shenlun-enforcement-01/` | 待上传 | `data/articles/申论方法系列/行政执法冲刺1-规范涉企检查.md`；含封面与正文线描配图 |
 
 ## 类型写法
 
